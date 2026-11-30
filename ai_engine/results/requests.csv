@@ -1,0 +1,1001 @@
+request_id,service_id,service_name,city,latitude,longitude
+1,2,Electrical,Ludhiana,30.897481,75.8467
+2,4,Cleaning,Amritsar,31.65957,74.845517
+3,6,AC Repair,Jalandhar,31.347749,75.582355
+4,3,Carpentry,Patiala,30.349094,76.363519
+5,6,AC Repair,Jalandhar,31.347947,75.597581
+6,6,AC Repair,Patiala,30.324476,76.389614
+7,9,Pest Control,Phagwara,31.209253,75.754514
+8,7,Appliance Repair,Ludhiana,30.875491,75.874807
+9,3,Carpentry,Ludhiana,30.935474,75.882993
+10,4,Cleaning,Jalandhar,31.308477,75.590998
+11,5,Painting,Amritsar,31.633262,74.87772
+12,2,Electrical,Amritsar,31.625262,74.842586
+13,6,AC Repair,Amritsar,31.635093,74.856776
+14,1,Plumbing,Amritsar,31.665518,74.86021
+15,6,AC Repair,Ludhiana,30.917165,75.854391
+16,7,Appliance Repair,Ludhiana,30.921697,75.85014
+17,5,Painting,Jalandhar,31.32563,75.563801
+18,8,Gardening,Phagwara,31.227312,75.744942
+19,1,Plumbing,Phagwara,31.251591,75.789158
+20,1,Plumbing,Ludhiana,30.909833,75.880869
+21,8,Gardening,Ludhiana,30.93106,75.833359
+22,3,Carpentry,Ludhiana,30.935429,75.852246
+23,5,Painting,Phagwara,31.200128,75.801091
+24,6,AC Repair,Ludhiana,30.911821,75.839827
+25,4,Cleaning,Jalandhar,31.294625,75.584992
+26,1,Plumbing,Amritsar,31.644884,74.886559
+27,4,Cleaning,Jalandhar,31.324376,75.550489
+28,6,AC Repair,Patiala,30.352399,76.35255
+29,3,Carpentry,Ludhiana,30.935171,75.851862
+30,2,Electrical,Amritsar,31.603958,74.864115
+31,3,Carpentry,Ludhiana,30.887935,75.883969
+32,3,Carpentry,Amritsar,31.653142,74.890021
+33,3,Carpentry,Jalandhar,31.295789,75.58063
+34,3,Carpentry,Amritsar,31.623583,74.852214
+35,4,Cleaning,Amritsar,31.642125,74.868267
+36,2,Electrical,Ludhiana,30.928762,75.832101
+37,7,Appliance Repair,Patiala,30.355901,76.376507
+38,2,Electrical,Phagwara,31.244375,75.753145
+39,5,Painting,Jalandhar,31.329738,75.583201
+40,5,Painting,Ludhiana,30.925352,75.868388
+41,7,Appliance Repair,Jalandhar,31.327242,75.576867
+42,4,Cleaning,Phagwara,31.234232,75.790666
+43,2,Electrical,Amritsar,31.626012,74.854176
+44,6,AC Repair,Patiala,30.367011,76.352745
+45,7,Appliance Repair,Phagwara,31.198239,75.796057
+46,8,Gardening,Phagwara,31.227245,75.747894
+47,5,Painting,Ludhiana,30.867168,75.827027
+48,7,Appliance Repair,Jalandhar,31.293788,75.545433
+49,7,Appliance Repair,Patiala,30.324854,76.401784
+50,9,Pest Control,Amritsar,31.648127,74.84307
+51,5,Painting,Patiala,30.347923,76.371323
+52,3,Carpentry,Ludhiana,30.901791,75.836524
+53,2,Electrical,Patiala,30.327673,76.392951
+54,4,Cleaning,Phagwara,31.237907,75.786897
+55,2,Electrical,Ludhiana,30.883114,75.887024
+56,3,Carpentry,Amritsar,31.641861,74.841152
+57,1,Plumbing,Ludhiana,30.866887,75.831905
+58,9,Pest Control,Jalandhar,31.325749,75.565469
+59,5,Painting,Phagwara,31.200687,75.744685
+60,7,Appliance Repair,Ludhiana,30.92,75.824355
+61,2,Electrical,Phagwara,31.22567,75.754206
+62,8,Gardening,Amritsar,31.630864,74.862509
+63,2,Electrical,Patiala,30.316482,76.362912
+64,9,Pest Control,Patiala,30.351988,76.359973
+65,4,Cleaning,Ludhiana,30.869083,75.882705
+66,3,Carpentry,Ludhiana,30.899024,75.849109
+67,9,Pest Control,Jalandhar,31.356181,75.601224
+68,6,AC Repair,Amritsar,31.614716,74.854678
+69,2,Electrical,Phagwara,31.24682,75.775808
+70,4,Cleaning,Patiala,30.351933,76.355587
+71,2,Electrical,Patiala,30.373499,76.418686
+72,5,Painting,Amritsar,31.659622,74.891447
+73,6,AC Repair,Phagwara,31.195047,75.767772
+74,4,Cleaning,Jalandhar,31.311412,75.596116
+75,4,Cleaning,Amritsar,31.624779,74.90533
+76,1,Plumbing,Patiala,30.358034,76.369059
+77,1,Plumbing,Amritsar,31.600674,74.875208
+78,5,Painting,Phagwara,31.189102,75.781811
+79,7,Appliance Repair,Ludhiana,30.880364,75.891118
+80,3,Carpentry,Amritsar,31.666283,74.905379
+81,9,Pest Control,Phagwara,31.195512,75.800289
+82,2,Electrical,Amritsar,31.648059,74.863374
+83,7,Appliance Repair,Patiala,30.31149,76.361246
+84,3,Carpentry,Ludhiana,30.907433,75.82666
+85,7,Appliance Repair,Jalandhar,31.311417,75.600764
+86,2,Electrical,Phagwara,31.211264,75.754837
+87,2,Electrical,Jalandhar,31.300528,75.59511
+88,6,AC Repair,Jalandhar,31.298396,75.57267
+89,4,Cleaning,Amritsar,31.607452,74.86238
+90,2,Electrical,Amritsar,31.620582,74.855851
+91,1,Plumbing,Ludhiana,30.877033,75.870324
+92,2,Electrical,Jalandhar,31.349515,75.564146
+93,1,Plumbing,Jalandhar,31.358788,75.568937
+94,1,Plumbing,Phagwara,31.207212,75.805147
+95,9,Pest Control,Amritsar,31.658822,74.876217
+96,3,Carpentry,Jalandhar,31.297631,75.548334
+97,4,Cleaning,Ludhiana,30.866837,75.880426
+98,2,Electrical,Jalandhar,31.304869,75.569241
+99,2,Electrical,Patiala,30.345828,76.41612
+100,8,Gardening,Ludhiana,30.935801,75.836143
+101,6,AC Repair,Jalandhar,31.297439,75.600509
+102,3,Carpentry,Ludhiana,30.868989,75.85457
+103,8,Gardening,Patiala,30.335121,76.40261
+104,6,AC Repair,Ludhiana,30.892791,75.852166
+105,8,Gardening,Jalandhar,31.354581,75.560449
+106,4,Cleaning,Jalandhar,31.293425,75.584542
+107,8,Gardening,Phagwara,31.223922,75.797595
+108,7,Appliance Repair,Ludhiana,30.872141,75.849111
+109,4,Cleaning,Jalandhar,31.335986,75.597004
+110,6,AC Repair,Patiala,30.360439,76.421158
+111,9,Pest Control,Amritsar,31.637116,74.871228
+112,6,AC Repair,Phagwara,31.216187,75.748387
+113,5,Painting,Patiala,30.320131,76.414604
+114,6,AC Repair,Ludhiana,30.922606,75.855318
+115,2,Electrical,Patiala,30.374772,76.420079
+116,1,Plumbing,Jalandhar,31.336981,75.559857
+117,7,Appliance Repair,Jalandhar,31.331298,75.609987
+118,3,Carpentry,Phagwara,31.254464,75.805208
+119,6,AC Repair,Jalandhar,31.307559,75.56346
+120,3,Carpentry,Patiala,30.306774,76.400939
+121,8,Gardening,Patiala,30.371186,76.410469
+122,2,Electrical,Patiala,30.326434,76.386231
+123,9,Pest Control,Ludhiana,30.882284,75.837617
+124,4,Cleaning,Amritsar,31.599048,74.901553
+125,6,AC Repair,Jalandhar,31.314853,75.553622
+126,3,Carpentry,Ludhiana,30.867534,75.863363
+127,2,Electrical,Ludhiana,30.925254,75.882547
+128,2,Electrical,Phagwara,31.238318,75.78215
+129,3,Carpentry,Phagwara,31.210124,75.745352
+130,6,AC Repair,Amritsar,31.654429,74.904546
+131,6,AC Repair,Jalandhar,31.340503,75.580538
+132,7,Appliance Repair,Jalandhar,31.337587,75.598212
+133,3,Carpentry,Phagwara,31.24038,75.756416
+134,7,Appliance Repair,Ludhiana,30.932415,75.888709
+135,4,Cleaning,Patiala,30.307067,76.394067
+136,6,AC Repair,Patiala,30.312088,76.386633
+137,3,Carpentry,Ludhiana,30.88266,75.891067
+138,6,AC Repair,Ludhiana,30.923516,75.869202
+139,2,Electrical,Amritsar,31.599798,74.851978
+140,1,Plumbing,Phagwara,31.206966,75.743362
+141,3,Carpentry,Ludhiana,30.893016,75.873581
+142,9,Pest Control,Amritsar,31.633516,74.86381
+143,4,Cleaning,Amritsar,31.6061,74.870864
+144,1,Plumbing,Jalandhar,31.32259,75.597144
+145,2,Electrical,Phagwara,31.190405,75.754079
+146,3,Carpentry,Ludhiana,30.889927,75.884455
+147,2,Electrical,Ludhiana,30.904293,75.885169
+148,8,Gardening,Phagwara,31.230582,75.778755
+149,7,Appliance Repair,Ludhiana,30.896193,75.868054
+150,4,Cleaning,Jalandhar,31.294749,75.564377
+151,9,Pest Control,Amritsar,31.647804,74.887843
+152,2,Electrical,Phagwara,31.235242,75.756618
+153,8,Gardening,Ludhiana,30.893503,75.860776
+154,2,Electrical,Jalandhar,31.294815,75.541467
+155,8,Gardening,Phagwara,31.246673,75.779556
+156,5,Painting,Jalandhar,31.297789,75.555687
+157,7,Appliance Repair,Ludhiana,30.89915,75.830386
+158,2,Electrical,Amritsar,31.633237,74.883573
+159,7,Appliance Repair,Patiala,30.331927,76.377871
+160,8,Gardening,Phagwara,31.202061,75.738923
+161,1,Plumbing,Amritsar,31.617438,74.895896
+162,2,Electrical,Jalandhar,31.343656,75.587923
+163,4,Cleaning,Phagwara,31.245573,75.764779
+164,9,Pest Control,Patiala,30.309069,76.378997
+165,8,Gardening,Amritsar,31.666594,74.885395
+166,2,Electrical,Patiala,30.366516,76.385238
+167,9,Pest Control,Amritsar,31.662194,74.887301
+168,3,Carpentry,Patiala,30.367832,76.407932
+169,3,Carpentry,Ludhiana,30.932448,75.853733
+170,7,Appliance Repair,Jalandhar,31.347592,75.550033
+171,3,Carpentry,Ludhiana,30.93518,75.852778
+172,2,Electrical,Patiala,30.322852,76.415656
+173,6,AC Repair,Ludhiana,30.893167,75.850115
+174,1,Plumbing,Phagwara,31.225378,75.800001
+175,2,Electrical,Patiala,30.34593,76.406618
+176,2,Electrical,Amritsar,31.609475,74.876962
+177,5,Painting,Ludhiana,30.905388,75.829369
+178,5,Painting,Patiala,30.36641,76.413353
+179,8,Gardening,Amritsar,31.644835,74.877342
+180,7,Appliance Repair,Ludhiana,30.878054,75.850508
+181,4,Cleaning,Ludhiana,30.893705,75.883827
+182,6,AC Repair,Ludhiana,30.918202,75.886758
+183,5,Painting,Ludhiana,30.889651,75.877856
+184,2,Electrical,Phagwara,31.247999,75.795876
+185,8,Gardening,Jalandhar,31.300407,75.609395
+186,2,Electrical,Phagwara,31.207859,75.764974
+187,7,Appliance Repair,Jalandhar,31.32192,75.60514
+188,1,Plumbing,Amritsar,31.652165,74.898003
+189,9,Pest Control,Patiala,30.360204,76.356493
+190,1,Plumbing,Amritsar,31.608495,74.896891
+191,1,Plumbing,Jalandhar,31.304493,75.599505
+192,6,AC Repair,Jalandhar,31.293315,75.544739
+193,9,Pest Control,Jalandhar,31.310178,75.598845
+194,1,Plumbing,Amritsar,31.643479,74.845971
+195,3,Carpentry,Jalandhar,31.317073,75.582783
+196,3,Carpentry,Amritsar,31.640082,74.861783
+197,5,Painting,Phagwara,31.241427,75.78402
+198,4,Cleaning,Ludhiana,30.89306,75.833704
+199,5,Painting,Jalandhar,31.336317,75.588639
+200,1,Plumbing,Amritsar,31.63493,74.897824
+201,1,Plumbing,Amritsar,31.662806,74.882616
+202,5,Painting,Jalandhar,31.308667,75.597556
+203,6,AC Repair,Phagwara,31.218666,75.762153
+204,9,Pest Control,Amritsar,31.61664,74.869969
+205,9,Pest Control,Patiala,30.332601,76.359062
+206,5,Painting,Phagwara,31.228302,75.777364
+207,6,AC Repair,Phagwara,31.236909,75.769522
+208,5,Painting,Phagwara,31.233842,75.796104
+209,4,Cleaning,Phagwara,31.202185,75.772011
+210,7,Appliance Repair,Ludhiana,30.92238,75.878465
+211,8,Gardening,Phagwara,31.236653,75.78629
+212,7,Appliance Repair,Phagwara,31.20716,75.7651
+213,4,Cleaning,Ludhiana,30.906812,75.891933
+214,9,Pest Control,Phagwara,31.239858,75.751365
+215,9,Pest Control,Amritsar,31.662457,74.884331
+216,9,Pest Control,Phagwara,31.248179,75.794645
+217,5,Painting,Jalandhar,31.311565,75.574155
+218,6,AC Repair,Patiala,30.358204,76.364715
+219,5,Painting,Ludhiana,30.881558,75.837933
+220,5,Painting,Amritsar,31.654166,74.860492
+221,8,Gardening,Patiala,30.325384,76.411485
+222,2,Electrical,Ludhiana,30.926648,75.86315
+223,7,Appliance Repair,Amritsar,31.66126,74.872333
+224,3,Carpentry,Patiala,30.325685,76.355684
+225,8,Gardening,Jalandhar,31.360464,75.565187
+226,2,Electrical,Jalandhar,31.313147,75.591297
+227,6,AC Repair,Amritsar,31.622284,74.906365
+228,3,Carpentry,Ludhiana,30.86633,75.841447
+229,2,Electrical,Patiala,30.358314,76.38617
+230,7,Appliance Repair,Jalandhar,31.334014,75.585544
+231,1,Plumbing,Amritsar,31.666573,74.864132
+232,1,Plumbing,Patiala,30.318759,76.378017
+233,1,Plumbing,Phagwara,31.241979,75.772972
+234,6,AC Repair,Ludhiana,30.909868,75.839718
+235,5,Painting,Phagwara,31.198025,75.762649
+236,5,Painting,Jalandhar,31.29557,75.5444
+237,6,AC Repair,Amritsar,31.649948,74.879046
+238,6,AC Repair,Amritsar,31.661158,74.906983
+239,7,Appliance Repair,Amritsar,31.624148,74.85049
+240,3,Carpentry,Ludhiana,30.881989,75.873202
+241,3,Carpentry,Jalandhar,31.342385,75.582478
+242,1,Plumbing,Ludhiana,30.891661,75.867838
+243,9,Pest Control,Amritsar,31.660358,74.855205
+244,2,Electrical,Patiala,30.308201,76.421528
+245,8,Gardening,Ludhiana,30.869376,75.830405
+246,3,Carpentry,Amritsar,31.607652,74.854992
+247,5,Painting,Jalandhar,31.339663,75.585322
+248,5,Painting,Amritsar,31.645317,74.883674
+249,2,Electrical,Patiala,30.347194,76.361501
+250,2,Electrical,Patiala,30.355114,76.360141
+251,5,Painting,Ludhiana,30.900842,75.86493
+252,7,Appliance Repair,Patiala,30.372918,76.376955
+253,4,Cleaning,Phagwara,31.200226,75.77417
+254,2,Electrical,Amritsar,31.622142,74.837492
+255,3,Carpentry,Ludhiana,30.924466,75.869132
+256,2,Electrical,Ludhiana,30.920567,75.827553
+257,5,Painting,Phagwara,31.234104,75.767773
+258,3,Carpentry,Phagwara,31.221499,75.742787
+259,6,AC Repair,Ludhiana,30.925657,75.847515
+260,1,Plumbing,Amritsar,31.650698,74.84395
+261,3,Carpentry,Ludhiana,30.92564,75.868735
+262,5,Painting,Phagwara,31.214027,75.76644
+263,2,Electrical,Ludhiana,30.892084,75.846291
+264,7,Appliance Repair,Amritsar,31.627018,74.869258
+265,3,Carpentry,Amritsar,31.654993,74.882719
+266,3,Carpentry,Ludhiana,30.875276,75.873149
+267,8,Gardening,Ludhiana,30.895122,75.863653
+268,1,Plumbing,Jalandhar,31.333793,75.595742
+269,7,Appliance Repair,Jalandhar,31.324816,75.575369
+270,6,AC Repair,Amritsar,31.602218,74.855613
+271,4,Cleaning,Ludhiana,30.91532,75.869755
+272,2,Electrical,Phagwara,31.225337,75.783977
+273,6,AC Repair,Amritsar,31.64532,74.8547
+274,1,Plumbing,Amritsar,31.609406,74.895151
+275,8,Gardening,Ludhiana,30.911038,75.833285
+276,8,Gardening,Amritsar,31.659859,74.842541
+277,1,Plumbing,Phagwara,31.205862,75.80371
+278,7,Appliance Repair,Patiala,30.320389,76.396932
+279,8,Gardening,Jalandhar,31.296518,75.572293
+280,2,Electrical,Ludhiana,30.925961,75.853595
+281,7,Appliance Repair,Amritsar,31.651167,74.838544
+282,2,Electrical,Amritsar,31.601508,74.875737
+283,9,Pest Control,Patiala,30.372222,76.396528
+284,6,AC Repair,Patiala,30.31928,76.398903
+285,8,Gardening,Phagwara,31.246772,75.792961
+286,8,Gardening,Phagwara,31.228211,75.779183
+287,4,Cleaning,Phagwara,31.239114,75.743782
+288,5,Painting,Ludhiana,30.889895,75.880392
+289,1,Plumbing,Patiala,30.341339,76.401047
+290,7,Appliance Repair,Jalandhar,31.32547,75.598729
+291,2,Electrical,Ludhiana,30.8838,75.836015
+292,4,Cleaning,Amritsar,31.614091,74.895019
+293,2,Electrical,Phagwara,31.196544,75.764813
+294,9,Pest Control,Amritsar,31.631017,74.878552
+295,1,Plumbing,Jalandhar,31.35847,75.541504
+296,8,Gardening,Patiala,30.370272,76.410617
+297,3,Carpentry,Patiala,30.359476,76.415613
+298,6,AC Repair,Jalandhar,31.298249,75.587227
+299,4,Cleaning,Patiala,30.366497,76.381207
+300,5,Painting,Phagwara,31.216851,75.7598
+301,9,Pest Control,Amritsar,31.655336,74.846973
+302,6,AC Repair,Phagwara,31.248015,75.774146
+303,5,Painting,Patiala,30.349081,76.365962
+304,3,Carpentry,Phagwara,31.253483,75.745087
+305,2,Electrical,Patiala,30.342774,76.396481
+306,7,Appliance Repair,Phagwara,31.22836,75.776596
+307,1,Plumbing,Patiala,30.324815,76.411211
+308,1,Plumbing,Patiala,30.312253,76.378561
+309,3,Carpentry,Ludhiana,30.879993,75.874813
+310,1,Plumbing,Phagwara,31.236837,75.74605
+311,6,AC Repair,Phagwara,31.20328,75.773682
+312,9,Pest Control,Amritsar,31.606174,74.898062
+313,4,Cleaning,Jalandhar,31.342969,75.580489
+314,5,Painting,Patiala,30.359702,76.407818
+315,6,AC Repair,Ludhiana,30.930854,75.849429
+316,4,Cleaning,Patiala,30.308566,76.403957
+317,8,Gardening,Patiala,30.365619,76.412131
+318,6,AC Repair,Jalandhar,31.354804,75.590524
+319,4,Cleaning,Patiala,30.343063,76.394137
+320,2,Electrical,Phagwara,31.220417,75.804642
+321,2,Electrical,Jalandhar,31.358373,75.592656
+322,5,Painting,Amritsar,31.601844,74.856838
+323,1,Plumbing,Jalandhar,31.302265,75.600421
+324,1,Plumbing,Phagwara,31.221643,75.801425
+325,5,Painting,Jalandhar,31.356004,75.582982
+326,2,Electrical,Amritsar,31.654294,74.875811
+327,9,Pest Control,Phagwara,31.225778,75.802789
+328,9,Pest Control,Ludhiana,30.921038,75.833456
+329,4,Cleaning,Patiala,30.333039,76.376358
+330,9,Pest Control,Phagwara,31.212175,75.75635
+331,1,Plumbing,Amritsar,31.668764,74.894958
+332,4,Cleaning,Ludhiana,30.912826,75.853497
+333,2,Electrical,Ludhiana,30.913779,75.844766
+334,1,Plumbing,Amritsar,31.616961,74.887978
+335,9,Pest Control,Patiala,30.362348,76.378147
+336,4,Cleaning,Amritsar,31.633076,74.85805
+337,3,Carpentry,Phagwara,31.224973,75.802175
+338,4,Cleaning,Patiala,30.342124,76.395785
+339,2,Electrical,Jalandhar,31.351547,75.570895
+340,7,Appliance Repair,Jalandhar,31.328643,75.590392
+341,8,Gardening,Ludhiana,30.918282,75.833063
+342,3,Carpentry,Phagwara,31.191652,75.740927
+343,4,Cleaning,Phagwara,31.228066,75.776047
+344,7,Appliance Repair,Phagwara,31.217534,75.767379
+345,2,Electrical,Amritsar,31.621148,74.864565
+346,2,Electrical,Patiala,30.305213,76.40232
+347,6,AC Repair,Patiala,30.307986,76.411278
+348,5,Painting,Patiala,30.312229,76.406982
+349,8,Gardening,Patiala,30.310855,76.405469
+350,8,Gardening,Amritsar,31.626658,74.883551
+351,7,Appliance Repair,Jalandhar,31.328343,75.550747
+352,5,Painting,Patiala,30.325448,76.396283
+353,9,Pest Control,Phagwara,31.256017,75.736581
+354,7,Appliance Repair,Jalandhar,31.299626,75.541552
+355,4,Cleaning,Patiala,30.343127,76.357859
+356,9,Pest Control,Phagwara,31.203822,75.799194
+357,5,Painting,Jalandhar,31.302267,75.556655
+358,1,Plumbing,Jalandhar,31.299024,75.588168
+359,5,Painting,Patiala,30.337089,76.390377
+360,8,Gardening,Ludhiana,30.883548,75.836119
+361,4,Cleaning,Phagwara,31.214,75.782791
+362,4,Cleaning,Ludhiana,30.88596,75.827187
+363,5,Painting,Phagwara,31.22301,75.758784
+364,6,AC Repair,Patiala,30.315468,76.39158
+365,4,Cleaning,Amritsar,31.610805,74.859225
+366,6,AC Repair,Amritsar,31.618368,74.862464
+367,5,Painting,Amritsar,31.631399,74.862412
+368,2,Electrical,Amritsar,31.637617,74.849604
+369,9,Pest Control,Phagwara,31.24911,75.7456
+370,2,Electrical,Jalandhar,31.309426,75.603244
+371,1,Plumbing,Ludhiana,30.928447,75.881771
+372,4,Cleaning,Patiala,30.345323,76.405744
+373,9,Pest Control,Ludhiana,30.904612,75.860343
+374,7,Appliance Repair,Amritsar,31.644774,74.847704
+375,5,Painting,Jalandhar,31.353401,75.582472
+376,7,Appliance Repair,Jalandhar,31.323529,75.576929
+377,3,Carpentry,Phagwara,31.224152,75.782187
+378,3,Carpentry,Patiala,30.314626,76.363046
+379,8,Gardening,Amritsar,31.664742,74.840129
+380,1,Plumbing,Jalandhar,31.2954,75.56706
+381,7,Appliance Repair,Jalandhar,31.327252,75.596602
+382,1,Plumbing,Amritsar,31.663253,74.899009
+383,5,Painting,Phagwara,31.196226,75.803591
+384,7,Appliance Repair,Phagwara,31.229504,75.775711
+385,2,Electrical,Amritsar,31.624571,74.883034
+386,4,Cleaning,Patiala,30.322411,76.419987
+387,6,AC Repair,Patiala,30.333209,76.409107
+388,1,Plumbing,Amritsar,31.654486,74.899402
+389,4,Cleaning,Patiala,30.366542,76.382693
+390,3,Carpentry,Ludhiana,30.902018,75.841957
+391,2,Electrical,Jalandhar,31.302015,75.583341
+392,2,Electrical,Jalandhar,31.320023,75.564316
+393,3,Carpentry,Amritsar,31.646266,74.870831
+394,3,Carpentry,Amritsar,31.600571,74.84032
+395,3,Carpentry,Jalandhar,31.335068,75.543943
+396,9,Pest Control,Ludhiana,30.877644,75.886871
+397,1,Plumbing,Amritsar,31.640955,74.876752
+398,8,Gardening,Phagwara,31.255308,75.750962
+399,3,Carpentry,Amritsar,31.61094,74.895425
+400,9,Pest Control,Patiala,30.362232,76.364632
+401,8,Gardening,Phagwara,31.200741,75.783791
+402,7,Appliance Repair,Patiala,30.346142,76.367987
+403,9,Pest Control,Jalandhar,31.2986,75.555364
+404,3,Carpentry,Amritsar,31.656856,74.879686
+405,9,Pest Control,Amritsar,31.662113,74.879287
+406,3,Carpentry,Patiala,30.357467,76.358423
+407,7,Appliance Repair,Patiala,30.34255,76.351984
+408,9,Pest Control,Patiala,30.334248,76.413138
+409,7,Appliance Repair,Amritsar,31.615064,74.893461
+410,2,Electrical,Phagwara,31.230233,75.787698
+411,4,Cleaning,Amritsar,31.608372,74.8707
+412,7,Appliance Repair,Ludhiana,30.885829,75.883674
+413,1,Plumbing,Phagwara,31.202231,75.78544
+414,7,Appliance Repair,Patiala,30.341378,76.388283
+415,6,AC Repair,Jalandhar,31.339144,75.563313
+416,5,Painting,Ludhiana,30.876835,75.86791
+417,6,AC Repair,Phagwara,31.248848,75.765449
+418,4,Cleaning,Patiala,30.324089,76.399542
+419,3,Carpentry,Amritsar,31.637647,74.876329
+420,5,Painting,Phagwara,31.228137,75.769663
+421,3,Carpentry,Patiala,30.328905,76.401285
+422,3,Carpentry,Ludhiana,30.918347,75.853562
+423,6,AC Repair,Ludhiana,30.881012,75.850339
+424,1,Plumbing,Patiala,30.347782,76.39982
+425,2,Electrical,Jalandhar,31.318237,75.585711
+426,2,Electrical,Jalandhar,31.324017,75.583217
+427,1,Plumbing,Ludhiana,30.884416,75.848258
+428,9,Pest Control,Amritsar,31.664148,74.865345
+429,3,Carpentry,Phagwara,31.238812,75.777623
+430,9,Pest Control,Amritsar,31.629728,74.85142
+431,9,Pest Control,Phagwara,31.202632,75.790677
+432,1,Plumbing,Patiala,30.353691,76.394963
+433,3,Carpentry,Phagwara,31.205748,75.73582
+434,6,AC Repair,Ludhiana,30.935777,75.876877
+435,1,Plumbing,Amritsar,31.627382,74.851322
+436,9,Pest Control,Ludhiana,30.930342,75.860771
+437,5,Painting,Patiala,30.329167,76.41933
+438,7,Appliance Repair,Jalandhar,31.333445,75.554817
+439,9,Pest Control,Patiala,30.305126,76.364152
+440,6,AC Repair,Ludhiana,30.905104,75.857522
+441,9,Pest Control,Ludhiana,30.922206,75.88927
+442,7,Appliance Repair,Patiala,30.32231,76.382894
+443,6,AC Repair,Patiala,30.338654,76.368929
+444,1,Plumbing,Amritsar,31.646712,74.900057
+445,4,Cleaning,Amritsar,31.607139,74.842029
+446,6,AC Repair,Jalandhar,31.347011,75.57007
+447,5,Painting,Patiala,30.342296,76.400957
+448,6,AC Repair,Jalandhar,31.31111,75.569125
+449,6,AC Repair,Ludhiana,30.904819,75.834794
+450,3,Carpentry,Phagwara,31.2043,75.77596
+451,4,Cleaning,Jalandhar,31.32593,75.555177
+452,4,Cleaning,Phagwara,31.203475,75.749994
+453,2,Electrical,Patiala,30.329722,76.406426
+454,1,Plumbing,Ludhiana,30.913307,75.86874
+455,6,AC Repair,Patiala,30.37186,76.411261
+456,5,Painting,Patiala,30.326879,76.414768
+457,9,Pest Control,Amritsar,31.611801,74.890798
+458,3,Carpentry,Phagwara,31.216852,75.788312
+459,9,Pest Control,Ludhiana,30.902801,75.851922
+460,3,Carpentry,Ludhiana,30.901173,75.84986
+461,8,Gardening,Amritsar,31.667356,74.886177
+462,4,Cleaning,Phagwara,31.237245,75.736627
+463,5,Painting,Amritsar,31.639671,74.860081
+464,8,Gardening,Jalandhar,31.329399,75.5578
+465,7,Appliance Repair,Patiala,30.328817,76.364774
+466,6,AC Repair,Jalandhar,31.320337,75.593854
+467,3,Carpentry,Amritsar,31.618574,74.849892
+468,5,Painting,Patiala,30.352821,76.408893
+469,4,Cleaning,Jalandhar,31.329874,75.601142
+470,8,Gardening,Jalandhar,31.347003,75.592898
+471,9,Pest Control,Ludhiana,30.878363,75.857272
+472,5,Painting,Patiala,30.355239,76.406873
+473,7,Appliance Repair,Phagwara,31.22835,75.775548
+474,5,Painting,Ludhiana,30.914338,75.826503
+475,6,AC Repair,Amritsar,31.657728,74.844041
+476,5,Painting,Phagwara,31.214267,75.775025
+477,4,Cleaning,Phagwara,31.190388,75.744287
+478,3,Carpentry,Patiala,30.345113,76.397339
+479,8,Gardening,Phagwara,31.213858,75.782923
+480,5,Painting,Amritsar,31.661274,74.863975
+481,3,Carpentry,Amritsar,31.64322,74.847439
+482,7,Appliance Repair,Phagwara,31.218527,75.778662
+483,6,AC Repair,Ludhiana,30.871538,75.846354
+484,7,Appliance Repair,Phagwara,31.234711,75.78553
+485,6,AC Repair,Phagwara,31.251138,75.790468
+486,3,Carpentry,Patiala,30.341265,76.38342
+487,4,Cleaning,Jalandhar,31.350795,75.549953
+488,2,Electrical,Phagwara,31.254831,75.784849
+489,2,Electrical,Jalandhar,31.302684,75.548411
+490,7,Appliance Repair,Amritsar,31.63739,74.839146
+491,5,Painting,Patiala,30.35835,76.357728
+492,7,Appliance Repair,Patiala,30.315669,76.397738
+493,8,Gardening,Phagwara,31.205055,75.787432
+494,1,Plumbing,Jalandhar,31.300189,75.599896
+495,6,AC Repair,Ludhiana,30.912448,75.882526
+496,5,Painting,Amritsar,31.631704,74.898263
+497,9,Pest Control,Patiala,30.335939,76.419768
+498,7,Appliance Repair,Jalandhar,31.332358,75.573158
+499,6,AC Repair,Patiala,30.349585,76.389265
+500,8,Gardening,Amritsar,31.636777,74.89363
+501,5,Painting,Phagwara,31.214605,75.753986
+502,3,Carpentry,Ludhiana,30.866006,75.879377
+503,8,Gardening,Phagwara,31.209073,75.773257
+504,5,Painting,Amritsar,31.619973,74.890911
+505,6,AC Repair,Patiala,30.320985,76.352405
+506,7,Appliance Repair,Jalandhar,31.319822,75.580439
+507,7,Appliance Repair,Jalandhar,31.302429,75.592798
+508,4,Cleaning,Amritsar,31.614441,74.842845
+509,5,Painting,Patiala,30.358318,76.415597
+510,5,Painting,Phagwara,31.234392,75.773036
+511,3,Carpentry,Amritsar,31.61216,74.842092
+512,8,Gardening,Phagwara,31.196725,75.767674
+513,6,AC Repair,Phagwara,31.238033,75.77024
+514,1,Plumbing,Ludhiana,30.87665,75.89018
+515,3,Carpentry,Jalandhar,31.359063,75.560948
+516,3,Carpentry,Amritsar,31.649897,74.853597
+517,5,Painting,Ludhiana,30.900551,75.846234
+518,1,Plumbing,Amritsar,31.668857,74.869758
+519,3,Carpentry,Phagwara,31.194616,75.78834
+520,9,Pest Control,Ludhiana,30.884655,75.84977
+521,5,Painting,Amritsar,31.611712,74.899999
+522,4,Cleaning,Amritsar,31.656978,74.845837
+523,1,Plumbing,Amritsar,31.652986,74.868307
+524,9,Pest Control,Jalandhar,31.323258,75.59517
+525,5,Painting,Jalandhar,31.324098,75.588901
+526,9,Pest Control,Phagwara,31.200103,75.786777
+527,5,Painting,Patiala,30.31335,76.385586
+528,4,Cleaning,Jalandhar,31.31623,75.544846
+529,1,Plumbing,Ludhiana,30.882518,75.852691
+530,7,Appliance Repair,Jalandhar,31.346607,75.582129
+531,8,Gardening,Jalandhar,31.291625,75.54414
+532,4,Cleaning,Patiala,30.315649,76.405856
+533,6,AC Repair,Jalandhar,31.325994,75.589216
+534,9,Pest Control,Ludhiana,30.870184,75.86742
+535,9,Pest Control,Ludhiana,30.874808,75.838587
+536,4,Cleaning,Phagwara,31.245387,75.76651
+537,3,Carpentry,Ludhiana,30.914247,75.847372
+538,8,Gardening,Phagwara,31.251906,75.769771
+539,4,Cleaning,Patiala,30.32543,76.400693
+540,8,Gardening,Patiala,30.317864,76.376237
+541,9,Pest Control,Phagwara,31.249736,75.777708
+542,5,Painting,Jalandhar,31.295821,75.552052
+543,9,Pest Control,Phagwara,31.226912,75.767586
+544,6,AC Repair,Amritsar,31.650356,74.899105
+545,9,Pest Control,Patiala,30.321515,76.40237
+546,9,Pest Control,Amritsar,31.612291,74.885126
+547,6,AC Repair,Jalandhar,31.333913,75.563782
+548,1,Plumbing,Ludhiana,30.872738,75.868422
+549,2,Electrical,Jalandhar,31.303505,75.543389
+550,7,Appliance Repair,Amritsar,31.612413,74.839527
+551,5,Painting,Amritsar,31.635807,74.886392
+552,2,Electrical,Ludhiana,30.891645,75.864717
+553,8,Gardening,Ludhiana,30.931115,75.836912
+554,6,AC Repair,Ludhiana,30.898764,75.867024
+555,6,AC Repair,Patiala,30.356843,76.41423
+556,1,Plumbing,Ludhiana,30.923655,75.840907
+557,4,Cleaning,Ludhiana,30.924412,75.827755
+558,9,Pest Control,Patiala,30.311598,76.402662
+559,4,Cleaning,Amritsar,31.612262,74.874133
+560,9,Pest Control,Patiala,30.348573,76.364423
+561,6,AC Repair,Amritsar,31.651228,74.89094
+562,2,Electrical,Amritsar,31.648179,74.867195
+563,9,Pest Control,Jalandhar,31.346472,75.579698
+564,8,Gardening,Phagwara,31.235027,75.773173
+565,6,AC Repair,Phagwara,31.252174,75.774306
+566,6,AC Repair,Phagwara,31.217864,75.780127
+567,7,Appliance Repair,Patiala,30.321651,76.390094
+568,8,Gardening,Patiala,30.36963,76.369686
+569,1,Plumbing,Amritsar,31.666188,74.837314
+570,5,Painting,Phagwara,31.230703,75.772033
+571,6,AC Repair,Ludhiana,30.887023,75.837832
+572,5,Painting,Ludhiana,30.920007,75.888334
+573,3,Carpentry,Patiala,30.340589,76.391847
+574,3,Carpentry,Ludhiana,30.868642,75.847196
+575,4,Cleaning,Phagwara,31.214696,75.776551
+576,7,Appliance Repair,Phagwara,31.245775,75.742233
+577,6,AC Repair,Patiala,30.369052,76.403299
+578,2,Electrical,Amritsar,31.611103,74.895099
+579,7,Appliance Repair,Patiala,30.349758,76.354516
+580,6,AC Repair,Ludhiana,30.920609,75.886831
+581,2,Electrical,Phagwara,31.250585,75.766201
+582,1,Plumbing,Jalandhar,31.343338,75.600663
+583,6,AC Repair,Amritsar,31.602789,74.874007
+584,4,Cleaning,Patiala,30.344344,76.374778
+585,7,Appliance Repair,Jalandhar,31.294536,75.592411
+586,2,Electrical,Amritsar,31.651699,74.877568
+587,3,Carpentry,Jalandhar,31.321235,75.596246
+588,1,Plumbing,Jalandhar,31.314532,75.57451
+589,9,Pest Control,Patiala,30.332743,76.357856
+590,3,Carpentry,Amritsar,31.653168,74.846426
+591,4,Cleaning,Amritsar,31.638151,74.87145
+592,4,Cleaning,Patiala,30.34792,76.403397
+593,6,AC Repair,Jalandhar,31.296015,75.595574
+594,7,Appliance Repair,Patiala,30.311072,76.398922
+595,1,Plumbing,Phagwara,31.213382,75.758252
+596,8,Gardening,Phagwara,31.200848,75.76028
+597,4,Cleaning,Patiala,30.315007,76.355041
+598,2,Electrical,Jalandhar,31.338975,75.552119
+599,3,Carpentry,Ludhiana,30.917771,75.839313
+600,2,Electrical,Phagwara,31.189961,75.784366
+601,4,Cleaning,Phagwara,31.220504,75.737392
+602,5,Painting,Patiala,30.319631,76.39015
+603,3,Carpentry,Patiala,30.338612,76.402995
+604,9,Pest Control,Ludhiana,30.892362,75.885723
+605,4,Cleaning,Ludhiana,30.883882,75.826508
+606,1,Plumbing,Patiala,30.32379,76.384447
+607,6,AC Repair,Ludhiana,30.893205,75.841292
+608,7,Appliance Repair,Ludhiana,30.867335,75.883019
+609,2,Electrical,Jalandhar,31.359585,75.576798
+610,2,Electrical,Phagwara,31.222926,75.777597
+611,9,Pest Control,Jalandhar,31.304921,75.608875
+612,5,Painting,Ludhiana,30.868783,75.886859
+613,1,Plumbing,Phagwara,31.223295,75.787907
+614,5,Painting,Phagwara,31.236902,75.760676
+615,5,Painting,Jalandhar,31.36072,75.609701
+616,1,Plumbing,Ludhiana,30.909805,75.883807
+617,6,AC Repair,Patiala,30.371238,76.367691
+618,7,Appliance Repair,Amritsar,31.644985,74.843446
+619,4,Cleaning,Patiala,30.372042,76.394771
+620,5,Painting,Amritsar,31.615825,74.847992
+621,4,Cleaning,Patiala,30.32785,76.389856
+622,4,Cleaning,Jalandhar,31.331672,75.589083
+623,9,Pest Control,Jalandhar,31.31263,75.59056
+624,3,Carpentry,Jalandhar,31.321105,75.60483
+625,9,Pest Control,Patiala,30.368998,76.374125
+626,6,AC Repair,Patiala,30.371202,76.360187
+627,7,Appliance Repair,Jalandhar,31.341896,75.59478
+628,5,Painting,Amritsar,31.620234,74.889493
+629,3,Carpentry,Jalandhar,31.345538,75.548674
+630,5,Painting,Ludhiana,30.919371,75.865139
+631,4,Cleaning,Patiala,30.344493,76.368064
+632,8,Gardening,Jalandhar,31.339116,75.566348
+633,6,AC Repair,Jalandhar,31.326163,75.58353
+634,3,Carpentry,Jalandhar,31.350649,75.575601
+635,1,Plumbing,Jalandhar,31.304528,75.543456
+636,4,Cleaning,Phagwara,31.255514,75.751379
+637,8,Gardening,Jalandhar,31.29563,75.606097
+638,8,Gardening,Patiala,30.339096,76.374643
+639,7,Appliance Repair,Jalandhar,31.320929,75.595535
+640,9,Pest Control,Phagwara,31.216591,75.80154
+641,1,Plumbing,Patiala,30.349698,76.401188
+642,1,Plumbing,Patiala,30.312452,76.383883
+643,1,Plumbing,Jalandhar,31.327309,75.568893
+644,1,Plumbing,Patiala,30.331918,76.405461
+645,5,Painting,Jalandhar,31.311383,75.569063
+646,1,Plumbing,Phagwara,31.221294,75.765372
+647,8,Gardening,Patiala,30.368057,76.384351
+648,9,Pest Control,Ludhiana,30.916585,75.830222
+649,1,Plumbing,Jalandhar,31.318515,75.563842
+650,4,Cleaning,Jalandhar,31.322758,75.603963
+651,3,Carpentry,Amritsar,31.605313,74.859985
+652,6,AC Repair,Ludhiana,30.872383,75.871736
+653,9,Pest Control,Ludhiana,30.902667,75.849186
+654,7,Appliance Repair,Patiala,30.371283,76.378408
+655,3,Carpentry,Ludhiana,30.919778,75.886158
+656,1,Plumbing,Jalandhar,31.351817,75.553721
+657,8,Gardening,Amritsar,31.620564,74.888411
+658,3,Carpentry,Phagwara,31.232852,75.744029
+659,1,Plumbing,Jalandhar,31.291247,75.594778
+660,1,Plumbing,Amritsar,31.633834,74.872205
+661,8,Gardening,Patiala,30.366589,76.368551
+662,1,Plumbing,Amritsar,31.627711,74.842858
+663,9,Pest Control,Jalandhar,31.352752,75.560668
+664,6,AC Repair,Jalandhar,31.294424,75.551578
+665,5,Painting,Ludhiana,30.876176,75.82457
+666,7,Appliance Repair,Phagwara,31.253427,75.739232
+667,9,Pest Control,Jalandhar,31.302293,75.561107
+668,6,AC Repair,Jalandhar,31.358641,75.593653
+669,6,AC Repair,Ludhiana,30.872519,75.843251
+670,9,Pest Control,Amritsar,31.656419,74.890391
+671,5,Painting,Ludhiana,30.886498,75.831718
+672,4,Cleaning,Phagwara,31.225894,75.772525
+673,9,Pest Control,Patiala,30.308873,76.391896
+674,5,Painting,Ludhiana,30.899856,75.870506
+675,9,Pest Control,Amritsar,31.641619,74.859454
+676,3,Carpentry,Patiala,30.374452,76.37667
+677,8,Gardening,Patiala,30.344184,76.388279
+678,4,Cleaning,Amritsar,31.655559,74.899156
+679,1,Plumbing,Phagwara,31.257548,75.735911
+680,4,Cleaning,Amritsar,31.642782,74.845555
+681,6,AC Repair,Patiala,30.374729,76.380883
+682,1,Plumbing,Phagwara,31.228229,75.780425
+683,2,Electrical,Jalandhar,31.339301,75.559009
+684,1,Plumbing,Phagwara,31.21002,75.7743
+685,1,Plumbing,Ludhiana,30.914009,75.846195
+686,8,Gardening,Jalandhar,31.304581,75.599568
+687,8,Gardening,Amritsar,31.654808,74.882496
+688,9,Pest Control,Jalandhar,31.334904,75.603644
+689,1,Plumbing,Phagwara,31.221373,75.792792
+690,6,AC Repair,Patiala,30.325754,76.402647
+691,6,AC Repair,Patiala,30.342312,76.366478
+692,1,Plumbing,Phagwara,31.193635,75.746251
+693,3,Carpentry,Phagwara,31.257853,75.779656
+694,2,Electrical,Patiala,30.347198,76.365017
+695,1,Plumbing,Phagwara,31.238369,75.757815
+696,4,Cleaning,Phagwara,31.217971,75.770594
+697,4,Cleaning,Phagwara,31.220633,75.802351
+698,1,Plumbing,Patiala,30.325962,76.359756
+699,1,Plumbing,Jalandhar,31.354935,75.572264
+700,6,AC Repair,Amritsar,31.662347,74.848085
+701,6,AC Repair,Amritsar,31.650271,74.873954
+702,9,Pest Control,Jalandhar,31.344864,75.548078
+703,7,Appliance Repair,Jalandhar,31.305363,75.543759
+704,1,Plumbing,Patiala,30.312909,76.373669
+705,1,Plumbing,Patiala,30.365831,76.37523
+706,5,Painting,Ludhiana,30.90244,75.868429
+707,4,Cleaning,Ludhiana,30.906429,75.84415
+708,9,Pest Control,Phagwara,31.203039,75.75586
+709,5,Painting,Phagwara,31.243095,75.782779
+710,9,Pest Control,Jalandhar,31.302025,75.549212
+711,9,Pest Control,Patiala,30.311966,76.389877
+712,5,Painting,Phagwara,31.207974,75.801829
+713,6,AC Repair,Patiala,30.321938,76.356887
+714,8,Gardening,Patiala,30.335855,76.361005
+715,7,Appliance Repair,Ludhiana,30.873415,75.826066
+716,8,Gardening,Amritsar,31.611529,74.879028
+717,4,Cleaning,Patiala,30.329694,76.375163
+718,8,Gardening,Patiala,30.310298,76.416495
+719,8,Gardening,Patiala,30.314026,76.4088
+720,8,Gardening,Ludhiana,30.897891,75.870213
+721,5,Painting,Amritsar,31.615219,74.852966
+722,6,AC Repair,Phagwara,31.216445,75.784773
+723,8,Gardening,Phagwara,31.22073,75.737918
+724,3,Carpentry,Ludhiana,30.890601,75.854587
+725,3,Carpentry,Phagwara,31.242756,75.778111
+726,2,Electrical,Patiala,30.312005,76.409129
+727,5,Painting,Phagwara,31.22793,75.740765
+728,4,Cleaning,Patiala,30.337068,76.393238
+729,8,Gardening,Patiala,30.321858,76.363031
+730,7,Appliance Repair,Amritsar,31.603624,74.851877
+731,4,Cleaning,Amritsar,31.638705,74.861254
+732,8,Gardening,Jalandhar,31.337383,75.546653
+733,9,Pest Control,Ludhiana,30.907451,75.854704
+734,7,Appliance Repair,Ludhiana,30.923542,75.834632
+735,7,Appliance Repair,Ludhiana,30.907878,75.870286
+736,2,Electrical,Phagwara,31.223601,75.782012
+737,1,Plumbing,Jalandhar,31.348192,75.603308
+738,5,Painting,Jalandhar,31.337262,75.572908
+739,4,Cleaning,Amritsar,31.64209,74.868601
+740,5,Painting,Phagwara,31.209981,75.791404
+741,2,Electrical,Amritsar,31.649245,74.901358
+742,7,Appliance Repair,Patiala,30.305368,76.42095
+743,9,Pest Control,Jalandhar,31.350675,75.545569
+744,6,AC Repair,Ludhiana,30.866059,75.861502
+745,4,Cleaning,Ludhiana,30.926287,75.882898
+746,6,AC Repair,Amritsar,31.648156,74.864899
+747,4,Cleaning,Amritsar,31.627422,74.867763
+748,7,Appliance Repair,Jalandhar,31.324241,75.554376
+749,3,Carpentry,Phagwara,31.247797,75.746599
+750,3,Carpentry,Jalandhar,31.291812,75.586587
+751,3,Carpentry,Amritsar,31.645055,74.905548
+752,8,Gardening,Ludhiana,30.875605,75.878716
+753,8,Gardening,Patiala,30.369922,76.395527
+754,7,Appliance Repair,Patiala,30.334489,76.409305
+755,1,Plumbing,Phagwara,31.204802,75.765534
+756,9,Pest Control,Patiala,30.339671,76.403064
+757,6,AC Repair,Phagwara,31.217759,75.774032
+758,6,AC Repair,Ludhiana,30.934476,75.86207
+759,2,Electrical,Ludhiana,30.906619,75.889622
+760,5,Painting,Jalandhar,31.342113,75.578049
+761,2,Electrical,Amritsar,31.635186,74.873935
+762,2,Electrical,Jalandhar,31.324072,75.593118
+763,1,Plumbing,Patiala,30.360667,76.373775
+764,8,Gardening,Phagwara,31.226452,75.736555
+765,6,AC Repair,Patiala,30.368224,76.392078
+766,5,Painting,Amritsar,31.623704,74.905743
+767,5,Painting,Phagwara,31.200726,75.784454
+768,3,Carpentry,Patiala,30.323031,76.395951
+769,1,Plumbing,Patiala,30.308413,76.421226
+770,2,Electrical,Phagwara,31.222933,75.744677
+771,5,Painting,Phagwara,31.206644,75.778906
+772,3,Carpentry,Phagwara,31.189994,75.743608
+773,6,AC Repair,Patiala,30.356528,76.398041
+774,8,Gardening,Jalandhar,31.309288,75.590254
+775,6,AC Repair,Jalandhar,31.346956,75.601541
+776,3,Carpentry,Ludhiana,30.933714,75.863988
+777,7,Appliance Repair,Amritsar,31.651693,74.866206
+778,3,Carpentry,Jalandhar,31.337247,75.59202
+779,1,Plumbing,Jalandhar,31.331443,75.600128
+780,3,Carpentry,Phagwara,31.241884,75.74392
+781,9,Pest Control,Amritsar,31.626912,74.858396
+782,8,Gardening,Jalandhar,31.317586,75.590593
+783,1,Plumbing,Phagwara,31.19916,75.796719
+784,6,AC Repair,Phagwara,31.253906,75.767217
+785,9,Pest Control,Patiala,30.352601,76.354771
+786,5,Painting,Phagwara,31.255933,75.766025
+787,5,Painting,Phagwara,31.207923,75.791962
+788,4,Cleaning,Patiala,30.332181,76.406021
+789,3,Carpentry,Patiala,30.358735,76.388297
+790,2,Electrical,Phagwara,31.227333,75.782896
+791,8,Gardening,Ludhiana,30.894787,75.859068
+792,4,Cleaning,Phagwara,31.204359,75.755631
+793,4,Cleaning,Ludhiana,30.867659,75.828736
+794,2,Electrical,Patiala,30.349466,76.401465
+795,3,Carpentry,Ludhiana,30.925951,75.831394
+796,8,Gardening,Ludhiana,30.914696,75.840034
+797,5,Painting,Ludhiana,30.910715,75.886889
+798,6,AC Repair,Amritsar,31.647456,74.884031
+799,1,Plumbing,Phagwara,31.200338,75.74098
+800,5,Painting,Amritsar,31.626201,74.907017
+801,4,Cleaning,Phagwara,31.201455,75.740658
+802,2,Electrical,Patiala,30.332284,76.397084
+803,2,Electrical,Jalandhar,31.328844,75.571388
+804,2,Electrical,Amritsar,31.649078,74.84453
+805,8,Gardening,Ludhiana,30.905994,75.839842
+806,1,Plumbing,Ludhiana,30.928756,75.83272
+807,6,AC Repair,Ludhiana,30.912522,75.840951
+808,8,Gardening,Amritsar,31.639225,74.873377
+809,2,Electrical,Amritsar,31.629524,74.896383
+810,8,Gardening,Patiala,30.320609,76.37881
+811,6,AC Repair,Ludhiana,30.905707,75.887753
+812,2,Electrical,Phagwara,31.236729,75.763843
+813,2,Electrical,Phagwara,31.226424,75.803065
+814,4,Cleaning,Amritsar,31.652232,74.857597
+815,4,Cleaning,Jalandhar,31.329813,75.608926
+816,6,AC Repair,Phagwara,31.237712,75.798552
+817,4,Cleaning,Amritsar,31.60494,74.881595
+818,4,Cleaning,Jalandhar,31.293499,75.542976
+819,5,Painting,Amritsar,31.626214,74.892792
+820,8,Gardening,Amritsar,31.636376,74.895698
+821,1,Plumbing,Ludhiana,30.868593,75.826224
+822,9,Pest Control,Amritsar,31.607273,74.893797
+823,9,Pest Control,Amritsar,31.664806,74.898214
+824,2,Electrical,Jalandhar,31.342874,75.557509
+825,1,Plumbing,Ludhiana,30.917482,75.856523
+826,4,Cleaning,Amritsar,31.662503,74.880586
+827,5,Painting,Jalandhar,31.292006,75.585486
+828,2,Electrical,Ludhiana,30.897933,75.834248
+829,4,Cleaning,Ludhiana,30.873993,75.863948
+830,7,Appliance Repair,Ludhiana,30.922312,75.852135
+831,9,Pest Control,Phagwara,31.197456,75.783686
+832,4,Cleaning,Jalandhar,31.313511,75.608728
+833,2,Electrical,Ludhiana,30.907516,75.845785
+834,6,AC Repair,Phagwara,31.198887,75.764861
+835,1,Plumbing,Patiala,30.31635,76.368955
+836,7,Appliance Repair,Jalandhar,31.297998,75.600516
+837,1,Plumbing,Jalandhar,31.292094,75.575288
+838,5,Painting,Ludhiana,30.878559,75.82854
+839,8,Gardening,Amritsar,31.647545,74.892757
+840,9,Pest Control,Jalandhar,31.305431,75.585988
+841,1,Plumbing,Amritsar,31.627842,74.902966
+842,2,Electrical,Patiala,30.3174,76.386892
+843,4,Cleaning,Phagwara,31.21335,75.73612
+844,2,Electrical,Jalandhar,31.299226,75.578314
+845,9,Pest Control,Patiala,30.330133,76.405179
+846,4,Cleaning,Patiala,30.320149,76.405823
+847,3,Carpentry,Phagwara,31.192715,75.743688
+848,1,Plumbing,Amritsar,31.633826,74.848483
+849,7,Appliance Repair,Ludhiana,30.91114,75.842255
+850,8,Gardening,Phagwara,31.212401,75.792161
+851,9,Pest Control,Ludhiana,30.873309,75.825972
+852,9,Pest Control,Jalandhar,31.302063,75.543235
+853,8,Gardening,Ludhiana,30.87096,75.838771
+854,6,AC Repair,Patiala,30.345383,76.381235
+855,2,Electrical,Jalandhar,31.345528,75.564029
+856,7,Appliance Repair,Jalandhar,31.342642,75.602092
+857,1,Plumbing,Jalandhar,31.296147,75.582156
+858,8,Gardening,Amritsar,31.609146,74.902252
+859,4,Cleaning,Jalandhar,31.318113,75.550748
+860,3,Carpentry,Phagwara,31.257289,75.749955
+861,3,Carpentry,Ludhiana,30.914455,75.826476
+862,3,Carpentry,Ludhiana,30.925616,75.854401
+863,3,Carpentry,Phagwara,31.20439,75.756461
+864,9,Pest Control,Patiala,30.36819,76.392369
+865,8,Gardening,Jalandhar,31.297053,75.601188
+866,5,Painting,Jalandhar,31.332411,75.599789
+867,4,Cleaning,Ludhiana,30.917101,75.873833
+868,3,Carpentry,Jalandhar,31.313911,75.581763
+869,1,Plumbing,Patiala,30.367678,76.381144
+870,9,Pest Control,Ludhiana,30.935389,75.873643
+871,2,Electrical,Ludhiana,30.895799,75.849902
+872,1,Plumbing,Amritsar,31.63367,74.843116
+873,5,Painting,Amritsar,31.665495,74.84659
+874,8,Gardening,Jalandhar,31.336335,75.547551
+875,1,Plumbing,Phagwara,31.200326,75.76795
+876,7,Appliance Repair,Amritsar,31.631463,74.847004
+877,8,Gardening,Jalandhar,31.34629,75.567129
+878,6,AC Repair,Ludhiana,30.926227,75.827249
+879,5,Painting,Patiala,30.30709,76.381713
+880,2,Electrical,Patiala,30.34277,76.407514
+881,1,Plumbing,Patiala,30.366459,76.403403
+882,1,Plumbing,Patiala,30.370973,76.399126
+883,1,Plumbing,Ludhiana,30.892807,75.854875
+884,2,Electrical,Phagwara,31.21465,75.781172
+885,6,AC Repair,Patiala,30.354454,76.36623
+886,4,Cleaning,Jalandhar,31.328774,75.586633
+887,9,Pest Control,Jalandhar,31.313432,75.604055
+888,6,AC Repair,Amritsar,31.6184,74.841736
+889,2,Electrical,Amritsar,31.633036,74.874168
+890,9,Pest Control,Amritsar,31.648688,74.884782
+891,2,Electrical,Phagwara,31.220638,75.76157
+892,2,Electrical,Jalandhar,31.353433,75.573251
+893,2,Electrical,Amritsar,31.661856,74.857486
+894,3,Carpentry,Ludhiana,30.877534,75.830142
+895,1,Plumbing,Amritsar,31.609535,74.851598
+896,3,Carpentry,Phagwara,31.218158,75.783568
+897,1,Plumbing,Amritsar,31.623269,74.86837
+898,4,Cleaning,Phagwara,31.202234,75.737343
+899,6,AC Repair,Patiala,30.349927,76.380718
+900,9,Pest Control,Phagwara,31.22303,75.78241
+901,3,Carpentry,Patiala,30.335968,76.373186
+902,8,Gardening,Phagwara,31.201022,75.754001
+903,1,Plumbing,Phagwara,31.256951,75.789682
+904,3,Carpentry,Jalandhar,31.315718,75.573115
+905,5,Painting,Patiala,30.369489,76.401727
+906,3,Carpentry,Jalandhar,31.359124,75.599953
+907,6,AC Repair,Jalandhar,31.307653,75.544081
+908,3,Carpentry,Patiala,30.313653,76.370129
+909,6,AC Repair,Jalandhar,31.330374,75.543628
+910,3,Carpentry,Phagwara,31.199356,75.76719
+911,7,Appliance Repair,Patiala,30.325909,76.41633
+912,6,AC Repair,Amritsar,31.652796,74.903645
+913,9,Pest Control,Jalandhar,31.291301,75.592895
+914,5,Painting,Phagwara,31.234307,75.756489
+915,8,Gardening,Patiala,30.351482,76.40787
+916,1,Plumbing,Phagwara,31.23724,75.787015
+917,1,Plumbing,Jalandhar,31.338461,75.549381
+918,6,AC Repair,Amritsar,31.642227,74.852726
+919,4,Cleaning,Ludhiana,30.888846,75.864871
+920,5,Painting,Patiala,30.34165,76.40659
+921,8,Gardening,Jalandhar,31.292578,75.578889
+922,8,Gardening,Ludhiana,30.934309,75.84991
+923,1,Plumbing,Phagwara,31.231222,75.771609
+924,7,Appliance Repair,Phagwara,31.216829,75.785917
+925,6,AC Repair,Phagwara,31.216028,75.736653
+926,9,Pest Control,Phagwara,31.210566,75.76699
+927,7,Appliance Repair,Ludhiana,30.881099,75.884446
+928,7,Appliance Repair,Amritsar,31.619204,74.893697
+929,2,Electrical,Amritsar,31.60877,74.878403
+930,9,Pest Control,Jalandhar,31.305545,75.574423
+931,7,Appliance Repair,Phagwara,31.193628,75.803007
+932,5,Painting,Ludhiana,30.866463,75.867016
+933,3,Carpentry,Amritsar,31.611243,74.869648
+934,9,Pest Control,Jalandhar,31.30402,75.567924
+935,5,Painting,Amritsar,31.601956,74.895137
+936,1,Plumbing,Amritsar,31.63815,74.869742
+937,8,Gardening,Ludhiana,30.876782,75.843312
+938,7,Appliance Repair,Ludhiana,30.911767,75.884788
+939,4,Cleaning,Jalandhar,31.325432,75.589349
+940,2,Electrical,Ludhiana,30.874355,75.841705
+941,7,Appliance Repair,Patiala,30.35699,76.392575
+942,2,Electrical,Phagwara,31.23296,75.769123
+943,5,Painting,Phagwara,31.224877,75.776068
+944,8,Gardening,Jalandhar,31.331716,75.55143
+945,6,AC Repair,Jalandhar,31.316017,75.544902
+946,1,Plumbing,Amritsar,31.643537,74.904161
+947,2,Electrical,Phagwara,31.209416,75.780526
+948,2,Electrical,Patiala,30.318367,76.395862
+949,6,AC Repair,Patiala,30.357484,76.38996
+950,6,AC Repair,Phagwara,31.208002,75.784658
+951,3,Carpentry,Ludhiana,30.903409,75.846914
+952,8,Gardening,Ludhiana,30.875586,75.841999
+953,2,Electrical,Amritsar,31.622822,74.901055
+954,4,Cleaning,Jalandhar,31.301819,75.556678
+955,9,Pest Control,Patiala,30.34774,76.410099
+956,2,Electrical,Patiala,30.354678,76.401059
+957,3,Carpentry,Amritsar,31.631234,74.842648
+958,6,AC Repair,Ludhiana,30.899566,75.84411
+959,9,Pest Control,Jalandhar,31.348193,75.603481
+960,2,Electrical,Phagwara,31.201055,75.757128
+961,4,Cleaning,Jalandhar,31.30001,75.589797
+962,2,Electrical,Phagwara,31.197774,75.744915
+963,2,Electrical,Amritsar,31.647357,74.892182
+964,1,Plumbing,Ludhiana,30.920228,75.875313
+965,9,Pest Control,Jalandhar,31.298547,75.596714
+966,5,Painting,Patiala,30.308949,76.360225
+967,2,Electrical,Ludhiana,30.870637,75.869031
+968,4,Cleaning,Ludhiana,30.930407,75.836678
+969,3,Carpentry,Jalandhar,31.337942,75.543248
+970,3,Carpentry,Phagwara,31.255415,75.760149
+971,9,Pest Control,Patiala,30.359456,76.394807
+972,1,Plumbing,Patiala,30.309584,76.409271
+973,5,Painting,Patiala,30.31999,76.365308
+974,2,Electrical,Jalandhar,31.354116,75.578799
+975,8,Gardening,Jalandhar,31.355433,75.600791
+976,2,Electrical,Phagwara,31.237869,75.748759
+977,7,Appliance Repair,Jalandhar,31.349432,75.609891
+978,6,AC Repair,Jalandhar,31.326998,75.56973
+979,8,Gardening,Ludhiana,30.898613,75.858681
+980,1,Plumbing,Phagwara,31.238331,75.774799
+981,5,Painting,Ludhiana,30.888968,75.830401
+982,8,Gardening,Amritsar,31.641027,74.85914
+983,7,Appliance Repair,Jalandhar,31.329774,75.561541
+984,8,Gardening,Jalandhar,31.350974,75.603833
+985,8,Gardening,Phagwara,31.201551,75.805711
+986,2,Electrical,Ludhiana,30.893746,75.858886
+987,2,Electrical,Ludhiana,30.876036,75.850344
+988,6,AC Repair,Jalandhar,31.29553,75.609465
+989,2,Electrical,Jalandhar,31.332647,75.610546
+990,5,Painting,Jalandhar,31.349668,75.591964
+991,7,Appliance Repair,Patiala,30.346355,76.404841
+992,7,Appliance Repair,Phagwara,31.222308,75.778022
+993,8,Gardening,Amritsar,31.634799,74.847616
+994,4,Cleaning,Ludhiana,30.874553,75.856554
+995,2,Electrical,Jalandhar,31.293081,75.592846
+996,7,Appliance Repair,Amritsar,31.646468,74.905345
+997,2,Electrical,Patiala,30.352344,76.362592
+998,8,Gardening,Ludhiana,30.912276,75.858696
+999,8,Gardening,Amritsar,31.613135,74.883647
+1000,9,Pest Control,Patiala,30.323117,76.375953

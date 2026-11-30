@@ -1,0 +1,9 @@
+metric,proposed,baseline
+total_requests,1000,1000
+accepted_requests,1000,1000
+unmatched_requests,0,0
+request_coverage_percent,100.0,100.0
+offer_acceptance_rate_percent,68.82,68.63
+mean_travel_distance_km,8.24,4.62
+total_offers_sent,1453,1457
+jain_fairness_index,0.2481,0.2793

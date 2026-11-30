@@ -1,0 +1,1001 @@
+algorithm,request_id,service_name,status,worker_id,offers_sent,distance_km
+Baseline,1,Electrical,accepted,194,3,2.2
+Baseline,2,Cleaning,accepted,81,3,78.57
+Baseline,3,AC Repair,accepted,17,1,1.23
+Baseline,4,Carpentry,accepted,114,2,3.22
+Baseline,5,AC Repair,accepted,159,3,18.56
+Baseline,6,AC Repair,accepted,105,4,4.52
+Baseline,7,Pest Control,accepted,140,1,1.1
+Baseline,8,Appliance Repair,accepted,14,1,2.15
+Baseline,9,Carpentry,accepted,1,2,8.51
+Baseline,10,Cleaning,accepted,81,2,5.78
+Baseline,11,Painting,accepted,19,1,1.31
+Baseline,12,Electrical,accepted,174,1,1.29
+Baseline,13,AC Repair,accepted,190,1,1.65
+Baseline,14,Plumbing,accepted,190,1,4.57
+Baseline,15,AC Repair,accepted,42,3,2.81
+Baseline,16,Appliance Repair,accepted,78,1,1.32
+Baseline,17,Painting,accepted,163,1,1.92
+Baseline,18,Gardening,accepted,180,1,1.48
+Baseline,19,Plumbing,accepted,91,1,1.35
+Baseline,20,Plumbing,accepted,199,1,0.55
+Baseline,21,Gardening,accepted,147,2,1.94
+Baseline,22,Carpentry,accepted,1,2,7.59
+Baseline,23,Painting,accepted,184,1,2.24
+Baseline,24,AC Repair,accepted,28,2,2.44
+Baseline,25,Cleaning,accepted,81,2,7.37
+Baseline,26,Plumbing,accepted,190,1,2.71
+Baseline,27,Cleaning,accepted,165,1,5.8
+Baseline,28,AC Repair,accepted,105,1,0.55
+Baseline,29,Carpentry,accepted,90,3,28.76
+Baseline,30,Electrical,accepted,174,1,3.16
+Baseline,31,Carpentry,accepted,171,1,0.81
+Baseline,32,Carpentry,accepted,117,1,2.43
+Baseline,33,Carpentry,accepted,43,1,6.01
+Baseline,34,Carpentry,accepted,57,1,1.84
+Baseline,35,Cleaning,accepted,72,1,0.59
+Baseline,36,Electrical,accepted,179,1,1.42
+Baseline,37,Appliance Repair,accepted,54,3,2.47
+Baseline,38,Electrical,accepted,189,2,1.82
+Baseline,39,Painting,accepted,6,1,2.49
+Baseline,40,Painting,accepted,199,2,2.38
+Baseline,41,Appliance Repair,accepted,24,1,1.76
+Baseline,42,Cleaning,accepted,140,2,5.11
+Baseline,43,Electrical,accepted,45,2,4.33
+Baseline,44,AC Repair,accepted,97,2,4.01
+Baseline,45,Appliance Repair,accepted,90,1,0.98
+Baseline,46,Gardening,accepted,180,1,1.54
+Baseline,47,Painting,accepted,175,2,5.34
+Baseline,48,Appliance Repair,accepted,163,1,2.11
+Baseline,49,Appliance Repair,accepted,61,2,4.63
+Baseline,50,Pest Control,accepted,177,1,0.57
+Baseline,51,Painting,accepted,95,1,1.69
+Baseline,52,Carpentry,accepted,1,1,3.82
+Baseline,53,Electrical,accepted,61,2,4.04
+Baseline,54,Cleaning,accepted,140,2,5.02
+Baseline,55,Electrical,accepted,166,2,1.69
+Baseline,56,Carpentry,accepted,57,2,4.03
+Baseline,57,Plumbing,accepted,58,1,3.72
+Baseline,58,Pest Control,accepted,24,1,2.34
+Baseline,59,Painting,accepted,140,2,1.28
+Baseline,60,Appliance Repair,accepted,147,1,1.01
+Baseline,61,Electrical,accepted,5,1,2.88
+Baseline,62,Gardening,accepted,72,1,1.94
+Baseline,63,Electrical,accepted,1,8,79.04
+Baseline,64,Pest Control,accepted,105,1,0.34
+Baseline,65,Cleaning,accepted,127,1,2.26
+Baseline,66,Carpentry,accepted,171,1,3.1
+Baseline,67,Pest Control,accepted,6,1,0.92
+Baseline,68,AC Repair,accepted,136,1,0.71
+Baseline,69,Electrical,accepted,189,2,1.44
+Baseline,70,Cleaning,accepted,146,1,0.6
+Baseline,71,Electrical,accepted,55,1,4.36
+Baseline,72,Painting,accepted,31,2,3.05
+Baseline,73,AC Repair,accepted,104,4,5.14
+Baseline,74,Cleaning,accepted,81,2,5.43
+Baseline,75,Cleaning,accepted,19,1,3.51
+Baseline,76,Plumbing,accepted,128,2,1.03
+Baseline,77,Plumbing,accepted,136,1,2.03
+Baseline,78,Painting,accepted,52,1,0.83
+Baseline,79,Appliance Repair,accepted,127,1,0.82
+Baseline,80,Carpentry,accepted,170,2,6.28
+Baseline,81,Pest Control,accepted,140,3,5.71
+Baseline,82,Electrical,accepted,174,1,2.07
+Baseline,83,Appliance Repair,accepted,61,1,0.55
+Baseline,84,Carpentry,accepted,1,1,4.64
+Baseline,85,Appliance Repair,accepted,165,1,4.02
+Baseline,86,Electrical,accepted,5,1,1.33
+Baseline,87,Electrical,accepted,165,1,5.3
+Baseline,88,AC Repair,accepted,154,1,6.63
+Baseline,89,Cleaning,accepted,88,7,121.16
+Baseline,90,Electrical,accepted,174,1,1.18
+Baseline,91,Plumbing,accepted,192,1,1.39
+Baseline,92,Electrical,accepted,82,1,1.84
+Baseline,93,Plumbing,accepted,82,1,0.97
+Baseline,94,Plumbing,accepted,80,1,2.39
+Baseline,95,Pest Control,accepted,24,3,75.39
+Baseline,96,Carpentry,accepted,43,1,6.75
+Baseline,97,Cleaning,accepted,127,1,2.58
+Baseline,98,Electrical,accepted,6,1,5.55
+Baseline,99,Electrical,accepted,95,1,3.66
+Baseline,100,Gardening,accepted,21,1,1.47
+Baseline,101,AC Repair,accepted,154,2,7.17
+Baseline,102,Carpentry,accepted,1,1,1.25
+Baseline,103,Gardening,accepted,101,2,2.6
+Baseline,104,AC Repair,accepted,14,1,2.22
+Baseline,105,Gardening,accepted,109,1,1.23
+Baseline,106,Cleaning,accepted,165,1,6.32
+Baseline,107,Gardening,accepted,167,2,6.79
+Baseline,108,Appliance Repair,accepted,14,1,0.33
+Baseline,109,Cleaning,accepted,165,1,1.49
+Baseline,110,AC Repair,accepted,164,1,2.33
+Baseline,111,Pest Control,accepted,177,1,2.81
+Baseline,112,AC Repair,accepted,116,2,3.3
+Baseline,113,Painting,accepted,95,4,3.68
+Baseline,114,AC Repair,accepted,28,1,1.78
+Baseline,115,Electrical,accepted,55,1,4.49
+Baseline,116,Plumbing,accepted,109,1,1.41
+Baseline,117,Appliance Repair,accepted,165,1,1.85
+Baseline,118,Carpentry,accepted,80,1,6.82
+Baseline,119,AC Repair,accepted,154,1,5.71
+Baseline,120,Carpentry,accepted,148,1,1.61
+Baseline,121,Gardening,accepted,164,1,3.64
+Baseline,122,Electrical,accepted,95,1,1.1
+Baseline,123,Pest Control,accepted,87,1,1.42
+Baseline,124,Cleaning,accepted,81,3,71.03
+Baseline,125,AC Repair,accepted,17,2,5.57
+Baseline,126,Carpentry,accepted,171,2,3.49
+Baseline,127,Electrical,accepted,88,1,1.98
+Baseline,128,Electrical,accepted,104,1,0.15
+Baseline,129,Carpentry,accepted,80,2,3.98
+Baseline,130,AC Repair,accepted,19,1,2.82
+Baseline,131,AC Repair,accepted,154,1,2.03
+Baseline,132,Appliance Repair,accepted,154,3,3.19
+Baseline,133,Carpentry,accepted,90,3,6.84
+Baseline,134,Appliance Repair,accepted,34,1,0.73
+Baseline,135,Cleaning,accepted,10,4,4.53
+Baseline,136,AC Repair,accepted,164,3,4.42
+Baseline,137,Carpentry,accepted,90,3,35.28
+Baseline,138,AC Repair,accepted,42,1,2.79
+Baseline,139,Electrical,accepted,45,2,7.24
+Baseline,140,Plumbing,accepted,140,1,0.58
+Baseline,141,Carpentry,accepted,171,1,0.76
+Baseline,142,Pest Control,accepted,177,1,2.58
+Baseline,143,Cleaning,accepted,19,1,4.36
+Baseline,144,Plumbing,accepted,138,1,2.75
+Baseline,145,Electrical,accepted,176,1,0.36
+Baseline,146,Carpentry,accepted,171,1,0.63
+Baseline,147,Electrical,accepted,171,1,1.11
+Baseline,148,Gardening,accepted,180,1,3.92
+Baseline,149,Appliance Repair,accepted,78,1,2.03
+Baseline,150,Cleaning,accepted,165,1,7.02
+Baseline,151,Pest Control,accepted,24,3,73.85
+Baseline,152,Electrical,accepted,189,2,2.53
+Baseline,153,Gardening,accepted,58,1,1.74
+Baseline,154,Electrical,accepted,6,1,8.0
+Baseline,155,Gardening,accepted,167,1,4.19
+Baseline,156,Painting,accepted,163,1,1.65
+Baseline,157,Appliance Repair,accepted,70,3,2.23
+Baseline,158,Electrical,accepted,174,1,2.78
+Baseline,159,Appliance Repair,accepted,128,1,2.34
+Baseline,160,Gardening,accepted,180,1,1.39
+Baseline,161,Plumbing,accepted,190,1,2.62
+Baseline,162,Electrical,accepted,165,2,1.7
+Baseline,163,Cleaning,accepted,157,1,0.67
+Baseline,164,Pest Control,accepted,69,2,2.15
+Baseline,165,Gardening,accepted,62,2,3.58
+Baseline,166,Electrical,accepted,55,1,1.42
+Baseline,167,Pest Control,accepted,177,1,3.97
+Baseline,168,Carpentry,accepted,142,1,1.27
+Baseline,169,Carpentry,accepted,171,1,4.94
+Baseline,170,Appliance Repair,accepted,109,1,0.1
+Baseline,171,Carpentry,accepted,171,1,5.24
+Baseline,172,Electrical,accepted,95,1,3.65
+Baseline,173,AC Repair,accepted,14,1,2.28
+Baseline,174,Plumbing,accepted,80,2,3.62
+Baseline,175,Electrical,accepted,54,3,5.46
+Baseline,176,Electrical,accepted,117,2,6.5
+Baseline,177,Painting,accepted,175,1,1.1
+Baseline,178,Painting,accepted,95,3,4.74
+Baseline,179,Gardening,accepted,72,1,0.81
+Baseline,180,Appliance Repair,accepted,14,1,0.62
+Baseline,181,Cleaning,accepted,127,1,1.05
+Baseline,182,AC Repair,accepted,42,1,2.43
+Baseline,183,Painting,accepted,199,1,1.77
+Baseline,184,Electrical,accepted,104,1,1.63
+Baseline,185,Gardening,accepted,6,1,5.47
+Baseline,186,Electrical,accepted,5,1,0.93
+Baseline,187,Appliance Repair,accepted,165,1,2.83
+Baseline,188,Plumbing,accepted,136,2,6.3
+Baseline,189,Pest Control,accepted,105,1,0.66
+Baseline,190,Plumbing,accepted,190,1,3.17
+Baseline,191,Plumbing,accepted,24,2,4.66
+Baseline,192,AC Repair,accepted,154,1,7.74
+Baseline,193,Pest Control,accepted,24,1,4.06
+Baseline,194,Plumbing,accepted,190,1,3.03
+Baseline,195,Carpentry,accepted,43,1,3.64
+Baseline,196,Carpentry,accepted,170,3,4.4
+Baseline,197,Painting,accepted,184,1,2.64
+Baseline,198,Cleaning,accepted,70,2,1.59
+Baseline,199,Painting,accepted,6,1,1.6
+Baseline,200,Plumbing,accepted,190,1,2.87
+Baseline,201,Plumbing,accepted,190,1,4.36
+Baseline,202,Painting,accepted,163,1,4.42
+Baseline,203,AC Repair,accepted,116,2,2.85
+Baseline,204,Pest Control,accepted,177,1,4.48
+Baseline,205,Pest Control,accepted,105,1,2.43
+Baseline,206,Painting,accepted,5,2,3.49
+Baseline,207,AC Repair,accepted,159,3,2.49
+Baseline,208,Painting,accepted,184,1,1.65
+Baseline,209,Cleaning,accepted,140,1,2.93
+Baseline,210,Appliance Repair,accepted,115,3,3.68
+Baseline,211,Gardening,accepted,180,1,4.88
+Baseline,212,Appliance Repair,accepted,180,2,2.32
+Baseline,213,Cleaning,accepted,127,1,2.13
+Baseline,214,Pest Control,accepted,159,1,2.33
+Baseline,215,Pest Control,accepted,154,2,73.68
+Baseline,216,Pest Control,accepted,140,2,6.3
+Baseline,217,Painting,accepted,163,1,2.18
+Baseline,218,AC Repair,accepted,61,3,5.69
+Baseline,219,Painting,accepted,175,2,3.86
+Baseline,220,Painting,accepted,62,1,0.87
+Baseline,221,Gardening,accepted,33,3,78.34
+Baseline,222,Electrical,accepted,88,1,0.8
+Baseline,223,Appliance Repair,accepted,72,2,1.58
+Baseline,224,Carpentry,accepted,107,1,2.53
+Baseline,225,Gardening,accepted,109,1,2.01
+Baseline,226,Electrical,accepted,6,1,3.98
+Baseline,227,AC Repair,accepted,190,1,3.49
+Baseline,228,Carpentry,accepted,1,1,0.16
+Baseline,229,Electrical,accepted,55,1,2.15
+Baseline,230,Appliance Repair,accepted,24,1,1.13
+Baseline,231,Plumbing,accepted,136,2,6.52
+Baseline,232,Plumbing,accepted,95,1,1.8
+Baseline,233,Plumbing,accepted,91,1,1.66
+Baseline,234,AC Repair,accepted,175,1,1.26
+Baseline,235,Painting,accepted,5,1,0.32
+Baseline,236,Painting,accepted,154,2,7.52
+Baseline,237,AC Repair,accepted,136,3,5.12
+Baseline,238,AC Repair,accepted,136,3,7.61
+Baseline,239,Appliance Repair,accepted,136,1,1.82
+Baseline,240,Carpentry,accepted,1,2,3.41
+Baseline,241,Carpentry,accepted,43,1,0.85
+Baseline,242,Plumbing,accepted,199,2,1.83
+Baseline,243,Pest Control,accepted,177,1,1.21
+Baseline,244,Electrical,accepted,95,1,4.95
+Baseline,245,Gardening,accepted,14,1,2.14
+Baseline,246,Carpentry,accepted,57,1,0.2
+Baseline,247,Painting,accepted,6,1,1.52
+Baseline,248,Painting,accepted,19,1,0.65
+Baseline,249,Electrical,accepted,95,1,2.26
+Baseline,250,Electrical,accepted,54,1,1.81
+Baseline,251,Painting,accepted,58,2,2.05
+Baseline,252,Appliance Repair,accepted,54,1,1.84
+Baseline,253,Cleaning,accepted,140,1,3.21
+Baseline,254,Electrical,accepted,174,1,1.88
+Baseline,255,Carpentry,accepted,1,2,6.83
+Baseline,256,Electrical,accepted,175,1,0.6
+Baseline,257,Painting,accepted,184,1,2.95
+Baseline,258,Carpentry,accepted,5,1,2.9
+Baseline,259,AC Repair,accepted,28,1,1.04
+Baseline,260,Plumbing,accepted,109,3,75.05
+Baseline,261,Carpentry,accepted,90,3,30.12
+Baseline,262,Painting,accepted,5,1,1.61
+Baseline,263,Electrical,accepted,12,1,1.84
+Baseline,264,Appliance Repair,accepted,31,1,2.12
+Baseline,265,Carpentry,accepted,117,1,1.8
+Baseline,266,Carpentry,accepted,171,1,2.31
+Baseline,267,Gardening,accepted,78,1,1.91
+Baseline,268,Plumbing,accepted,24,1,1.82
+Baseline,269,Appliance Repair,accepted,24,1,2.05
+Baseline,270,AC Repair,accepted,136,1,0.68
+Baseline,271,Cleaning,accepted,58,2,3.1
+Baseline,272,Electrical,accepted,104,1,1.61
+Baseline,273,AC Repair,accepted,19,1,2.1
+Baseline,274,Plumbing,accepted,190,1,2.98
+Baseline,275,Gardening,accepted,147,1,0.32
+Baseline,276,Gardening,accepted,72,2,2.89
+Baseline,277,Plumbing,accepted,80,1,2.19
+Baseline,278,Appliance Repair,accepted,61,1,4.0
+Baseline,279,Gardening,accepted,161,1,2.49
+Baseline,280,Electrical,accepted,194,4,2.0
+Baseline,281,Appliance Repair,accepted,72,2,2.94
+Baseline,282,Electrical,accepted,117,2,7.37
+Baseline,283,Pest Control,accepted,26,1,2.55
+Baseline,284,AC Repair,accepted,164,1,3.02
+Baseline,285,Gardening,accepted,6,3,21.74
+Baseline,286,Gardening,accepted,167,2,5.07
+Baseline,287,Cleaning,accepted,157,1,1.88
+Baseline,288,Painting,accepted,58,2,3.65
+Baseline,289,Plumbing,accepted,130,1,1.68
+Baseline,290,Appliance Repair,accepted,165,1,2.52
+Baseline,291,Electrical,accepted,87,1,1.47
+Baseline,292,Cleaning,accepted,72,2,4.43
+Baseline,293,Electrical,accepted,5,1,0.58
+Baseline,294,Pest Control,accepted,177,1,3.78
+Baseline,295,Plumbing,accepted,109,1,1.55
+Baseline,296,Gardening,accepted,164,1,3.54
+Baseline,297,Carpentry,accepted,26,2,0.27
+Baseline,298,AC Repair,accepted,17,1,6.75
+Baseline,299,Cleaning,accepted,95,2,3.52
+Baseline,300,Painting,accepted,5,2,1.83
+Baseline,301,Pest Control,accepted,177,1,0.38
+Baseline,302,AC Repair,accepted,104,1,1.18
+Baseline,303,Painting,accepted,9,2,2.29
+Baseline,304,Carpentry,accepted,80,2,7.38
+Baseline,305,Electrical,accepted,95,1,1.79
+Baseline,306,Appliance Repair,accepted,23,1,3.19
+Baseline,307,Plumbing,accepted,95,1,3.18
+Baseline,308,Plumbing,accepted,95,1,2.52
+Baseline,309,Carpentry,accepted,90,3,35.2
+Baseline,310,Plumbing,accepted,91,2,4.21
+Baseline,311,AC Repair,accepted,184,1,2.58
+Baseline,312,Pest Control,accepted,177,1,7.01
+Baseline,313,Cleaning,accepted,165,1,2.4
+Baseline,314,Painting,accepted,9,1,1.96
+Baseline,315,AC Repair,accepted,28,1,0.79
+Baseline,316,Cleaning,accepted,95,1,3.71
+Baseline,317,Gardening,accepted,101,2,3.85
+Baseline,318,AC Repair,accepted,154,2,1.55
+Baseline,319,Cleaning,accepted,95,1,1.62
+Baseline,320,Electrical,accepted,104,1,3.05
+Baseline,321,Electrical,accepted,81,1,0.4
+Baseline,322,Painting,accepted,57,1,0.68
+Baseline,323,Plumbing,accepted,24,2,4.92
+Baseline,324,Plumbing,accepted,91,1,2.26
+Baseline,325,Painting,accepted,154,1,0.82
+Baseline,326,Electrical,accepted,45,2,2.61
+Baseline,327,Pest Control,accepted,159,2,5.28
+Baseline,328,Pest Control,accepted,28,2,1.62
+Baseline,329,Cleaning,accepted,95,1,0.42
+Baseline,330,Pest Control,accepted,140,1,1.22
+Baseline,331,Plumbing,accepted,190,1,5.4
+Baseline,332,Cleaning,accepted,58,1,1.82
+Baseline,333,Electrical,accepted,179,1,0.72
+Baseline,334,Plumbing,accepted,190,1,1.96
+Baseline,335,Pest Control,accepted,97,1,1.8
+Baseline,336,Cleaning,accepted,72,1,1.91
+Baseline,337,Carpentry,accepted,80,1,3.67
+Baseline,338,Cleaning,accepted,95,1,1.7
+Baseline,339,Electrical,accepted,6,2,2.55
+Baseline,340,Appliance Repair,accepted,24,1,1.88
+Baseline,341,Gardening,accepted,147,1,0.52
+Baseline,342,Carpentry,accepted,5,1,2.11
+Baseline,343,Cleaning,accepted,157,1,1.75
+Baseline,344,Appliance Repair,accepted,180,1,2.42
+Baseline,345,Electrical,accepted,174,1,1.47
+Baseline,346,Electrical,accepted,95,1,3.92
+Baseline,347,AC Repair,accepted,97,2,5.05
+Baseline,348,Painting,accepted,47,1,1.34
+Baseline,349,Gardening,accepted,164,1,3.47
+Baseline,350,Gardening,accepted,72,3,2.67
+Baseline,351,Appliance Repair,accepted,163,1,1.8
+Baseline,352,Painting,accepted,47,1,1.48
+Baseline,353,Pest Control,accepted,140,2,4.92
+Baseline,354,Appliance Repair,accepted,24,3,6.03
+Baseline,355,Cleaning,accepted,10,2,1.79
+Baseline,356,Pest Control,accepted,140,3,5.38
+Baseline,357,Painting,accepted,163,1,1.21
+Baseline,358,Plumbing,accepted,138,1,1.26
+Baseline,359,Painting,accepted,114,1,0.8
+Baseline,360,Gardening,accepted,58,1,1.84
+Baseline,361,Cleaning,accepted,157,1,3.39
+Baseline,362,Cleaning,accepted,70,1,2.04
+Baseline,363,Painting,accepted,140,1,1.89
+Baseline,364,AC Repair,accepted,61,1,3.34
+Baseline,365,Cleaning,accepted,140,5,94.9
+Baseline,366,AC Repair,accepted,19,3,3.26
+Baseline,367,Painting,accepted,31,2,1.58
+Baseline,368,Electrical,accepted,174,1,0.85
+Baseline,369,Pest Control,accepted,140,2,4.11
+Baseline,370,Electrical,accepted,165,1,4.23
+Baseline,371,Plumbing,accepted,199,1,2.57
+Baseline,372,Cleaning,accepted,164,1,1.51
+Baseline,373,Pest Control,accepted,179,1,2.39
+Baseline,374,Appliance Repair,accepted,72,2,2.06
+Baseline,375,Painting,accepted,154,1,0.9
+Baseline,376,Appliance Repair,accepted,109,3,3.6
+Baseline,377,Carpentry,accepted,80,1,3.14
+Baseline,378,Carpentry,accepted,107,1,1.46
+Baseline,379,Gardening,accepted,62,1,1.76
+Baseline,380,Plumbing,accepted,24,2,5.42
+Baseline,381,Appliance Repair,accepted,24,1,2.36
+Baseline,382,Plumbing,accepted,190,1,5.06
+Baseline,383,Painting,accepted,184,1,2.72
+Baseline,384,Appliance Repair,accepted,23,1,3.14
+Baseline,385,Electrical,accepted,45,3,5.4
+Baseline,386,Cleaning,accepted,95,2,4.06
+Baseline,387,AC Repair,accepted,164,1,1.25
+Baseline,388,Plumbing,accepted,136,2,6.58
+Baseline,389,Cleaning,accepted,146,1,2.49
+Baseline,390,Carpentry,accepted,1,1,3.81
+Baseline,391,Electrical,accepted,6,1,5.35
+Baseline,392,Electrical,accepted,6,1,4.47
+Baseline,393,Carpentry,accepted,117,1,2.38
+Baseline,394,Carpentry,accepted,57,1,1.4
+Baseline,395,Carpentry,accepted,43,1,4.2
+Baseline,396,Pest Control,accepted,127,1,1.23
+Baseline,397,Plumbing,accepted,190,1,1.88
+Baseline,398,Gardening,accepted,180,2,4.64
+Baseline,399,Carpentry,accepted,170,1,0.24
+Baseline,400,Pest Control,accepted,105,1,1.09
+Baseline,401,Gardening,accepted,180,1,4.23
+Baseline,402,Appliance Repair,accepted,128,1,0.5
+Baseline,403,Pest Control,accepted,24,1,5.44
+Baseline,404,Carpentry,accepted,117,1,1.47
+Baseline,405,Pest Control,accepted,177,1,3.25
+Baseline,406,Carpentry,accepted,105,1,0.34
+Baseline,407,Appliance Repair,accepted,128,2,1.44
+Baseline,408,Pest Control,accepted,164,1,0.88
+Baseline,409,Appliance Repair,accepted,72,2,4.26
+Baseline,410,Electrical,accepted,104,1,1.19
+Baseline,411,Cleaning,accepted,19,1,4.12
+Baseline,412,Appliance Repair,accepted,78,4,3.89
+Baseline,413,Plumbing,accepted,80,1,0.72
+Baseline,414,Appliance Repair,accepted,128,1,2.45
+Baseline,415,AC Repair,accepted,154,1,2.36
+Baseline,416,Painting,accepted,199,1,3.34
+Baseline,417,AC Repair,accepted,159,2,1.11
+Baseline,418,Cleaning,accepted,69,4,4.52
+Baseline,419,Carpentry,accepted,170,2,3.38
+Baseline,420,Painting,accepted,184,1,2.47
+Baseline,421,Carpentry,accepted,148,1,0.9
+Baseline,422,Carpentry,accepted,171,1,3.72
+Baseline,423,AC Repair,accepted,14,1,0.94
+Baseline,424,Plumbing,accepted,128,3,3.38
+Baseline,425,Electrical,accepted,6,1,3.55
+Baseline,426,Electrical,accepted,6,1,3.05
+Baseline,427,Plumbing,accepted,58,1,1.66
+Baseline,428,Pest Control,accepted,177,1,2.2
+Baseline,429,Carpentry,accepted,5,1,4.57
+Baseline,430,Pest Control,accepted,177,1,2.5
+Baseline,431,Pest Control,accepted,52,1,2.18
+Baseline,432,Plumbing,accepted,130,1,0.19
+Baseline,433,Carpentry,accepted,43,5,21.51
+Baseline,434,AC Repair,accepted,28,1,3.35
+Baseline,435,Plumbing,accepted,24,5,75.98
+Baseline,436,Pest Control,accepted,88,1,0.51
+Baseline,437,Painting,accepted,47,1,0.97
+Baseline,438,Appliance Repair,accepted,109,1,1.56
+Baseline,439,Pest Control,accepted,69,1,0.76
+Baseline,440,AC Repair,accepted,42,1,1.78
+Baseline,441,Pest Control,accepted,28,4,4.7
+Baseline,442,Appliance Repair,accepted,61,1,2.91
+Baseline,443,AC Repair,accepted,105,1,2.05
+Baseline,444,Plumbing,accepted,190,1,3.74
+Baseline,445,Cleaning,accepted,19,2,5.35
+Baseline,446,AC Repair,accepted,154,1,1.3
+Baseline,447,Painting,accepted,114,1,0.46
+Baseline,448,AC Repair,accepted,154,1,5.24
+Baseline,449,AC Repair,accepted,175,1,1.32
+Baseline,450,Carpentry,accepted,165,4,22.73
+Baseline,451,Cleaning,accepted,165,1,5.32
+Baseline,452,Cleaning,accepted,165,3,21.1
+Baseline,453,Electrical,accepted,95,1,2.58
+Baseline,454,Plumbing,accepted,199,1,1.23
+Baseline,455,AC Repair,accepted,97,1,3.31
+Baseline,456,Painting,accepted,114,2,2.48
+Baseline,457,Pest Control,accepted,177,1,6.08
+Baseline,458,Carpentry,accepted,80,1,2.36
+Baseline,459,Pest Control,accepted,179,1,2.1
+Baseline,460,Carpentry,accepted,90,3,32.45
+Baseline,461,Gardening,accepted,62,2,3.69
+Baseline,462,Cleaning,accepted,157,1,2.57
+Baseline,463,Painting,accepted,31,1,0.74
+Baseline,464,Gardening,accepted,109,1,2.07
+Baseline,465,Appliance Repair,accepted,128,1,2.31
+Baseline,466,AC Repair,accepted,17,1,4.43
+Baseline,467,Carpentry,accepted,170,2,4.17
+Baseline,468,Painting,accepted,114,1,1.69
+Baseline,469,Cleaning,accepted,165,1,1.99
+Baseline,470,Gardening,accepted,6,1,0.47
+Baseline,471,Pest Control,accepted,14,1,0.77
+Baseline,472,Painting,accepted,114,1,1.77
+Baseline,473,Appliance Repair,accepted,23,1,3.25
+Baseline,474,Painting,accepted,175,1,0.18
+Baseline,475,AC Repair,accepted,190,2,4.36
+Baseline,476,Painting,accepted,184,1,1.83
+Baseline,477,Cleaning,accepted,157,2,5.77
+Baseline,478,Carpentry,accepted,114,1,0.33
+Baseline,479,Gardening,accepted,180,1,3.87
+Baseline,480,Painting,accepted,45,1,1.28
+Baseline,481,Carpentry,accepted,117,1,3.5
+Baseline,482,Appliance Repair,accepted,80,1,2.56
+Baseline,483,AC Repair,accepted,14,1,0.6
+Baseline,484,Appliance Repair,accepted,159,2,3.43
+Baseline,485,AC Repair,accepted,104,2,1.52
+Baseline,486,Carpentry,accepted,114,1,1.23
+Baseline,487,Cleaning,accepted,81,1,4.52
+Baseline,488,Electrical,accepted,104,1,1.71
+Baseline,489,Electrical,accepted,82,2,7.02
+Baseline,490,Appliance Repair,accepted,31,1,2.51
+Baseline,491,Painting,accepted,95,3,3.39
+Baseline,492,Appliance Repair,accepted,61,1,3.92
+Baseline,493,Gardening,accepted,180,1,4.42
+Baseline,494,Plumbing,accepted,24,2,5.12
+Baseline,495,AC Repair,accepted,42,1,1.68
+Baseline,496,Painting,accepted,19,1,2.51
+Baseline,497,Pest Control,accepted,164,1,0.4
+Baseline,498,Appliance Repair,accepted,24,1,1.33
+Baseline,499,AC Repair,accepted,97,1,0.06
+Baseline,500,Gardening,accepted,72,1,2.59
+Baseline,501,Painting,accepted,140,1,1.04
+Baseline,502,Carpentry,accepted,171,1,3.21
+Baseline,503,Gardening,accepted,6,3,22.79
+Baseline,504,Painting,accepted,19,1,3.09
+Baseline,505,AC Repair,accepted,61,1,1.61
+Baseline,506,Appliance Repair,accepted,24,1,2.57
+Baseline,507,Appliance Repair,accepted,163,1,4.09
+Baseline,508,Cleaning,accepted,72,1,4.43
+Baseline,509,Painting,accepted,9,2,2.7
+Baseline,510,Painting,accepted,184,1,2.58
+Baseline,511,Carpentry,accepted,57,1,1.18
+Baseline,512,Gardening,accepted,167,2,7.21
+Baseline,513,AC Repair,accepted,159,3,2.39
+Baseline,514,Plumbing,accepted,192,1,1.57
+Baseline,515,Carpentry,accepted,43,1,2.48
+Baseline,516,Carpentry,accepted,117,1,2.56
+Baseline,517,Painting,accepted,175,2,2.38
+Baseline,518,Plumbing,accepted,136,2,6.85
+Baseline,519,Carpentry,accepted,80,1,0.46
+Baseline,520,Pest Control,accepted,14,1,1.34
+Baseline,521,Painting,accepted,31,4,5.09
+Baseline,522,Cleaning,accepted,72,1,2.47
+Baseline,523,Plumbing,accepted,136,2,5.1
+Baseline,524,Pest Control,accepted,24,1,2.62
+Baseline,525,Painting,accepted,6,1,2.84
+Baseline,526,Pest Control,accepted,52,1,1.71
+Baseline,527,Painting,accepted,89,1,0.88
+Baseline,528,Cleaning,accepted,165,1,6.7
+Baseline,529,Plumbing,accepted,192,2,2.56
+Baseline,530,Appliance Repair,accepted,154,2,1.45
+Baseline,531,Gardening,accepted,161,1,1.58
+Baseline,532,Cleaning,accepted,164,1,2.98
+Baseline,533,AC Repair,accepted,154,2,3.82
+Baseline,534,Pest Control,accepted,14,1,1.46
+Baseline,535,Pest Control,accepted,87,1,1.02
+Baseline,536,Cleaning,accepted,157,1,0.7
+Baseline,537,Carpentry,accepted,171,1,3.89
+Baseline,538,Gardening,accepted,167,1,3.16
+Baseline,539,Cleaning,accepted,95,1,2.23
+Baseline,540,Gardening,accepted,101,1,3.18
+Baseline,541,Pest Control,accepted,159,1,1.74
+Baseline,542,Painting,accepted,163,1,1.81
+Baseline,543,Pest Control,accepted,140,1,2.82
+Baseline,544,AC Repair,accepted,19,1,2.19
+Baseline,545,Pest Control,accepted,164,2,2.62
+Baseline,546,Pest Control,accepted,154,2,71.24
+Baseline,547,AC Repair,accepted,154,1,2.87
+Baseline,548,Plumbing,accepted,192,1,1.88
+Baseline,549,Electrical,accepted,82,1,7.15
+Baseline,550,Appliance Repair,accepted,31,2,4.34
+Baseline,551,Painting,accepted,19,1,1.36
+Baseline,552,Electrical,accepted,166,1,0.89
+Baseline,553,Gardening,accepted,147,2,2.0
+Baseline,554,AC Repair,accepted,14,2,3.21
+Baseline,555,AC Repair,accepted,164,1,2.01
+Baseline,556,Plumbing,accepted,175,2,1.54
+Baseline,557,Cleaning,accepted,58,1,3.22
+Baseline,558,Pest Control,accepted,97,3,4.37
+Baseline,559,Cleaning,accepted,81,3,73.99
+Baseline,560,Pest Control,accepted,105,1,0.91
+Baseline,561,AC Repair,accepted,19,1,1.5
+Baseline,562,Electrical,accepted,117,1,2.19
+Baseline,563,Pest Control,accepted,154,2,1.37
+Baseline,564,Gardening,accepted,167,2,4.16
+Baseline,565,AC Repair,accepted,159,1,1.32
+Baseline,566,AC Repair,accepted,184,1,1.27
+Baseline,567,Appliance Repair,accepted,61,1,3.46
+Baseline,568,Gardening,accepted,101,1,2.73
+Baseline,569,Plumbing,accepted,190,1,5.49
+Baseline,570,Painting,accepted,140,2,3.41
+Baseline,571,AC Repair,accepted,14,3,2.11
+Baseline,572,Painting,accepted,199,1,1.88
+Baseline,573,Carpentry,accepted,114,1,0.45
+Baseline,574,Carpentry,accepted,1,1,0.55
+Baseline,575,Cleaning,accepted,140,2,3.16
+Baseline,576,Appliance Repair,accepted,159,1,2.4
+Baseline,577,AC Repair,accepted,97,1,2.6
+Baseline,578,Electrical,accepted,174,1,4.46
+Baseline,579,Appliance Repair,accepted,105,1,0.61
+Baseline,580,AC Repair,accepted,42,1,2.67
+Baseline,581,Electrical,accepted,189,1,0.67
+Baseline,582,Plumbing,accepted,24,1,1.98
+Baseline,583,AC Repair,accepted,190,2,2.52
+Baseline,584,Cleaning,accepted,95,1,1.18
+Baseline,585,Appliance Repair,accepted,163,1,4.37
+Baseline,586,Electrical,accepted,117,1,1.89
+Baseline,587,Carpentry,accepted,43,2,3.35
+Baseline,588,Plumbing,accepted,138,1,1.09
+Baseline,589,Pest Control,accepted,105,1,2.41
+Baseline,590,Carpentry,accepted,117,1,2.81
+Baseline,591,Cleaning,accepted,19,1,0.92
+Baseline,592,Cleaning,accepted,164,1,1.85
+Baseline,593,AC Repair,accepted,154,2,7.17
+Baseline,594,Appliance Repair,accepted,61,1,3.94
+Baseline,595,Plumbing,accepted,140,1,1.41
+Baseline,596,Gardening,accepted,180,1,2.27
+Baseline,597,Cleaning,accepted,69,1,0.87
+Baseline,598,Electrical,accepted,82,1,3.47
+Baseline,599,Carpentry,accepted,1,2,5.57
+Baseline,600,Electrical,accepted,90,1,1.17
+Baseline,601,Cleaning,accepted,140,1,1.09
+Baseline,602,Painting,accepted,89,1,0.8
+Baseline,603,Carpentry,accepted,114,1,0.78
+Baseline,604,Pest Control,accepted,127,1,0.82
+Baseline,605,Cleaning,accepted,58,2,2.33
+Baseline,606,Plumbing,accepted,10,2,3.02
+Baseline,607,AC Repair,accepted,111,1,1.63
+Baseline,608,Appliance Repair,accepted,127,1,2.43
+Baseline,609,Electrical,accepted,82,1,0.22
+Baseline,610,Electrical,accepted,104,1,1.9
+Baseline,611,Pest Control,accepted,6,1,4.97
+Baseline,612,Painting,accepted,58,2,5.31
+Baseline,613,Plumbing,accepted,80,2,3.07
+Baseline,614,Painting,accepted,140,1,3.2
+Baseline,615,Painting,accepted,6,1,1.78
+Baseline,616,Plumbing,accepted,199,1,0.73
+Baseline,617,AC Repair,accepted,105,1,2.1
+Baseline,618,Appliance Repair,accepted,38,3,3.81
+Baseline,619,Cleaning,accepted,95,3,4.37
+Baseline,620,Painting,accepted,57,1,1.09
+Baseline,621,Cleaning,accepted,95,1,1.21
+Baseline,622,Cleaning,accepted,165,1,2.33
+Baseline,623,Pest Control,accepted,140,5,18.33
+Baseline,624,Carpentry,accepted,165,1,2.92
+Baseline,625,Pest Control,accepted,97,2,2.63
+Baseline,626,AC Repair,accepted,105,1,1.88
+Baseline,627,Appliance Repair,accepted,165,1,1.17
+Baseline,628,Painting,accepted,19,1,3.0
+Baseline,629,Carpentry,accepted,43,1,3.45
+Baseline,630,Painting,accepted,199,2,1.96
+Baseline,631,Cleaning,accepted,95,2,1.58
+Baseline,632,Gardening,accepted,24,1,1.35
+Baseline,633,AC Repair,accepted,154,2,3.64
+Baseline,634,Carpentry,accepted,165,2,2.84
+Baseline,635,Plumbing,accepted,138,1,3.17
+Baseline,636,Cleaning,accepted,140,2,4.88
+Baseline,637,Gardening,accepted,161,1,5.6
+Baseline,638,Gardening,accepted,164,2,4.35
+Baseline,639,Appliance Repair,accepted,24,1,2.86
+Baseline,640,Pest Control,accepted,52,1,4.0
+Baseline,641,Plumbing,accepted,130,1,0.91
+Baseline,642,Plumbing,accepted,95,1,2.52
+Baseline,643,Plumbing,accepted,138,2,2.6
+Baseline,644,Plumbing,accepted,95,1,2.45
+Baseline,645,Painting,accepted,140,4,19.91
+Baseline,646,Plumbing,accepted,80,3,3.32
+Baseline,647,Gardening,accepted,101,1,2.47
+Baseline,648,Pest Control,accepted,179,1,1.28
+Baseline,649,Plumbing,accepted,138,1,1.95
+Baseline,650,Cleaning,accepted,165,1,2.74
+Baseline,651,Carpentry,accepted,57,1,0.69
+Baseline,652,AC Repair,accepted,42,2,2.96
+Baseline,653,Pest Control,accepted,14,2,3.34
+Baseline,654,Appliance Repair,accepted,54,1,1.97
+Baseline,655,Carpentry,accepted,171,1,2.81
+Baseline,656,Plumbing,accepted,24,3,2.67
+Baseline,657,Gardening,accepted,170,2,1.17
+Baseline,658,Carpentry,accepted,80,2,5.58
+Baseline,659,Plumbing,accepted,138,1,2.29
+Baseline,660,Plumbing,accepted,24,5,74.49
+Baseline,661,Gardening,accepted,101,1,2.45
+Baseline,662,Plumbing,accepted,136,1,2.48
+Baseline,663,Pest Control,accepted,154,1,1.45
+Baseline,664,AC Repair,accepted,154,1,7.4
+Baseline,665,Painting,accepted,58,1,3.1
+Baseline,666,Appliance Repair,accepted,159,1,2.29
+Baseline,667,Pest Control,accepted,24,1,4.85
+Baseline,668,AC Repair,accepted,104,7,22.24
+Baseline,669,AC Repair,accepted,87,2,1.43
+Baseline,670,Pest Control,accepted,154,2,72.86
+Baseline,671,Painting,accepted,58,1,1.78
+Baseline,672,Cleaning,accepted,157,1,1.75
+Baseline,673,Pest Control,accepted,107,1,1.43
+Baseline,674,Painting,accepted,199,1,0.96
+Baseline,675,Pest Control,accepted,177,1,1.64
+Baseline,676,Carpentry,accepted,105,1,2.87
+Baseline,677,Gardening,accepted,33,3,75.31
+Baseline,678,Cleaning,accepted,72,2,2.97
+Baseline,679,Plumbing,accepted,91,2,5.53
+Baseline,680,Cleaning,accepted,72,1,2.3
+Baseline,681,AC Repair,accepted,97,1,2.95
+Baseline,682,Plumbing,accepted,80,2,3.6
+Baseline,683,Electrical,accepted,6,2,3.8
+Baseline,684,Plumbing,accepted,52,2,2.23
+Baseline,685,Plumbing,accepted,199,5,3.18
+Baseline,686,Gardening,accepted,24,1,4.65
+Baseline,687,Gardening,accepted,72,1,1.5
+Baseline,688,Pest Control,accepted,6,1,1.62
+Baseline,689,Plumbing,accepted,80,2,2.95
+Baseline,690,AC Repair,accepted,61,3,4.74
+Baseline,691,AC Repair,accepted,105,1,1.58
+Baseline,692,Plumbing,accepted,140,1,2.08
+Baseline,693,Carpentry,accepted,5,1,6.64
+Baseline,694,Electrical,accepted,55,3,3.09
+Baseline,695,Plumbing,accepted,91,1,3.08
+Baseline,696,Cleaning,accepted,157,1,2.5
+Baseline,697,Cleaning,accepted,157,1,4.25
+Baseline,698,Plumbing,accepted,10,1,0.65
+Baseline,699,Plumbing,accepted,82,1,0.86
+Baseline,700,AC Repair,accepted,19,1,3.34
+Baseline,701,AC Repair,accepted,19,1,0.65
+Baseline,702,Pest Control,accepted,154,1,2.92
+Baseline,703,Appliance Repair,accepted,163,1,1.03
+Baseline,704,Plumbing,accepted,95,1,2.52
+Baseline,705,Plumbing,accepted,29,1,1.7
+Baseline,706,Painting,accepted,58,2,2.4
+Baseline,707,Cleaning,accepted,58,1,0.85
+Baseline,708,Pest Control,accepted,22,1,1.37
+Baseline,709,Painting,accepted,5,3,5.19
+Baseline,710,Pest Control,accepted,154,2,6.68
+Baseline,711,Pest Control,accepted,107,1,1.14
+Baseline,712,Painting,accepted,52,2,3.38
+Baseline,713,AC Repair,accepted,61,1,1.62
+Baseline,714,Gardening,accepted,127,4,76.01
+Baseline,715,Appliance Repair,accepted,87,1,0.24
+Baseline,716,Gardening,accepted,73,1,0.77
+Baseline,717,Cleaning,accepted,69,4,3.06
+Baseline,718,Gardening,accepted,164,1,3.26
+Baseline,719,Gardening,accepted,164,1,3.03
+Baseline,720,Gardening,accepted,78,1,2.03
+Baseline,721,Painting,accepted,57,1,0.91
+Baseline,722,AC Repair,accepted,184,1,0.88
+Baseline,723,Gardening,accepted,161,5,20.34
+Baseline,724,Carpentry,accepted,171,1,2.59
+Baseline,725,Carpentry,accepted,5,1,4.99
+Baseline,726,Electrical,accepted,95,1,3.76
+Baseline,727,Painting,accepted,140,1,1.77
+Baseline,728,Cleaning,accepted,164,2,2.58
+Baseline,729,Gardening,accepted,101,1,3.12
+Baseline,730,Appliance Repair,accepted,136,1,0.65
+Baseline,731,Cleaning,accepted,72,1,1.22
+Baseline,732,Gardening,accepted,109,1,1.15
+Baseline,733,Pest Control,accepted,179,1,1.79
+Baseline,734,Appliance Repair,accepted,28,2,1.32
+Baseline,735,Appliance Repair,accepted,115,2,2.25
+Baseline,736,Electrical,accepted,5,2,3.28
+Baseline,737,Plumbing,accepted,82,2,2.66
+Baseline,738,Painting,accepted,6,2,2.65
+Baseline,739,Cleaning,accepted,72,1,0.59
+Baseline,740,Painting,accepted,184,1,1.04
+Baseline,741,Electrical,accepted,174,2,4.89
+Baseline,742,Appliance Repair,accepted,61,1,6.04
+Baseline,743,Pest Control,accepted,154,1,2.88
+Baseline,744,AC Repair,accepted,14,1,1.14
+Baseline,745,Cleaning,accepted,88,1,1.96
+Baseline,746,AC Repair,accepted,19,1,1.19
+Baseline,747,Cleaning,accepted,72,2,2.22
+Baseline,748,Appliance Repair,accepted,109,2,2.56
+Baseline,749,Carpentry,accepted,5,1,5.44
+Baseline,750,Carpentry,accepted,165,1,6.43
+Baseline,751,Carpentry,accepted,57,3,6.53
+Baseline,752,Gardening,accepted,14,3,2.52
+Baseline,753,Gardening,accepted,101,1,3.07
+Baseline,754,Appliance Repair,accepted,128,1,4.6
+Baseline,755,Plumbing,accepted,52,1,1.8
+Baseline,756,Pest Control,accepted,105,5,4.64
+Baseline,757,AC Repair,accepted,184,1,1.85
+Baseline,758,AC Repair,accepted,28,1,1.93
+Baseline,759,Electrical,accepted,88,4,3.87
+Baseline,760,Painting,accepted,154,1,1.8
+Baseline,761,Electrical,accepted,117,2,3.62
+Baseline,762,Electrical,accepted,6,1,2.75
+Baseline,763,Plumbing,accepted,130,4,2.06
+Baseline,764,Gardening,accepted,167,2,3.28
+Baseline,765,AC Repair,accepted,105,2,3.63
+Baseline,766,Painting,accepted,31,2,4.65
+Baseline,767,Painting,accepted,52,1,1.6
+Baseline,768,Carpentry,accepted,114,3,2.15
+Baseline,769,Plumbing,accepted,95,1,4.91
+Baseline,770,Electrical,accepted,5,1,2.93
+Baseline,771,Painting,accepted,5,1,1.87
+Baseline,772,Carpentry,accepted,5,1,1.99
+Baseline,773,AC Repair,accepted,97,1,1.19
+Baseline,774,Gardening,accepted,161,2,4.01
+Baseline,775,AC Repair,accepted,180,5,19.91
+Baseline,776,Carpentry,accepted,171,1,4.62
+Baseline,777,Appliance Repair,accepted,31,2,0.72
+Baseline,778,Carpentry,accepted,43,1,1.55
+Baseline,779,Plumbing,accepted,138,2,3.69
+Baseline,780,Carpentry,accepted,5,1,4.88
+Baseline,781,Pest Control,accepted,154,2,74.21
+Baseline,782,Gardening,accepted,24,1,2.99
+Baseline,783,Plumbing,accepted,80,1,1.28
+Baseline,784,AC Repair,accepted,159,1,0.68
+Baseline,785,Pest Control,accepted,105,1,0.36
+Baseline,786,Painting,accepted,184,1,4.85
+Baseline,787,Painting,accepted,184,1,1.26
+Baseline,788,Cleaning,accepted,164,1,1.57
+Baseline,789,Carpentry,accepted,114,1,1.97
+Baseline,790,Electrical,accepted,104,1,1.38
+Baseline,791,Gardening,accepted,58,1,1.54
+Baseline,792,Cleaning,accepted,140,1,1.45
+Baseline,793,Cleaning,accepted,70,1,2.82
+Baseline,794,Electrical,accepted,95,1,2.61
+Baseline,795,Carpentry,accepted,171,1,5.88
+Baseline,796,Gardening,accepted,21,3,1.63
+Baseline,797,Painting,accepted,199,1,1.02
+Baseline,798,AC Repair,accepted,19,1,0.73
+Baseline,799,Plumbing,accepted,140,1,1.34
+Baseline,800,Painting,accepted,31,2,4.62
+Baseline,801,Cleaning,accepted,140,1,1.22
+Baseline,802,Electrical,accepted,95,1,1.64
+Baseline,803,Electrical,accepted,6,1,3.31
+Baseline,804,Electrical,accepted,45,1,1.87
+Baseline,805,Gardening,accepted,58,1,0.88
+Baseline,806,Plumbing,accepted,175,2,1.57
+Baseline,807,AC Repair,accepted,175,1,1.26
+Baseline,808,Gardening,accepted,72,1,0.98
+Baseline,809,Electrical,accepted,174,1,3.99
+Baseline,810,Gardening,accepted,101,1,2.87
+Baseline,811,AC Repair,accepted,42,1,1.45
+Baseline,812,Electrical,accepted,104,1,1.73
+Baseline,813,Electrical,accepted,189,3,4.87
+Baseline,814,Cleaning,accepted,72,1,1.23
+Baseline,815,Cleaning,accepted,81,2,3.59
+Baseline,816,AC Repair,accepted,104,1,1.61
+Baseline,817,Cleaning,accepted,19,1,4.48
+Baseline,818,Cleaning,accepted,81,2,8.98
+Baseline,819,Painting,accepted,19,1,2.58
+Baseline,820,Gardening,accepted,72,2,2.78
+Baseline,821,Plumbing,accepted,58,1,3.75
+Baseline,822,Pest Control,accepted,6,4,72.68
+Baseline,823,Pest Control,accepted,177,1,5.05
+Baseline,824,Electrical,accepted,82,1,2.8
+Baseline,825,Plumbing,accepted,12,1,2.07
+Baseline,826,Cleaning,accepted,72,2,2.0
+Baseline,827,Painting,accepted,6,2,6.39
+Baseline,828,Electrical,accepted,194,2,1.95
+Baseline,829,Cleaning,accepted,70,1,2.03
+Baseline,830,Appliance Repair,accepted,78,1,1.34
+Baseline,831,Pest Control,accepted,52,1,1.3
+Baseline,832,Cleaning,accepted,165,1,3.78
+Baseline,833,Electrical,accepted,12,1,0.7
+Baseline,834,AC Repair,accepted,180,1,2.75
+Baseline,835,Plumbing,accepted,10,1,1.95
+Baseline,836,Appliance Repair,accepted,163,1,4.94
+Baseline,837,Plumbing,accepted,138,1,1.44
+Baseline,838,Painting,accepted,58,1,2.67
+Baseline,839,Gardening,accepted,72,1,2.22
+Baseline,840,Pest Control,accepted,24,1,4.21
+Baseline,841,Plumbing,accepted,190,1,3.16
+Baseline,842,Electrical,accepted,61,2,2.98
+Baseline,843,Cleaning,accepted,140,1,0.71
+Baseline,844,Electrical,accepted,6,1,5.78
+Baseline,845,Pest Control,accepted,164,1,1.76
+Baseline,846,Cleaning,accepted,164,1,2.54
+Baseline,847,Carpentry,accepted,5,1,1.83
+Baseline,848,Plumbing,accepted,190,1,2.23
+Baseline,849,Appliance Repair,accepted,147,1,1.03
+Baseline,850,Gardening,accepted,180,1,4.76
+Baseline,851,Pest Control,accepted,87,1,0.24
+Baseline,852,Pest Control,accepted,24,1,5.72
+Baseline,853,Gardening,accepted,14,1,1.32
+Baseline,854,AC Repair,accepted,164,3,3.77
+Baseline,855,Electrical,accepted,81,3,3.47
+Baseline,856,Appliance Repair,accepted,165,1,0.61
+Baseline,857,Plumbing,accepted,52,7,21.66
+Baseline,858,Gardening,accepted,170,1,0.9
+Baseline,859,Cleaning,accepted,165,1,6.11
+Baseline,860,Carpentry,accepted,80,2,7.54
+Baseline,861,Carpentry,accepted,171,2,5.66
+Baseline,862,Carpentry,accepted,171,1,4.27
+Baseline,863,Carpentry,accepted,5,1,0.6
+Baseline,864,Pest Control,accepted,26,2,2.63
+Baseline,865,Gardening,accepted,161,1,5.11
+Baseline,866,Painting,accepted,6,1,1.8
+Baseline,867,Cleaning,accepted,88,1,2.07
+Baseline,868,Carpentry,accepted,43,1,3.99
+Baseline,869,Plumbing,accepted,130,1,1.87
+Baseline,870,Pest Control,accepted,88,1,0.91
+Baseline,871,Electrical,accepted,12,1,1.67
+Baseline,872,Plumbing,accepted,109,3,74.29
+Baseline,873,Painting,accepted,45,1,0.44
+Baseline,874,Gardening,accepted,109,1,1.24
+Baseline,875,Plumbing,accepted,52,1,1.25
+Baseline,876,Appliance Repair,accepted,136,2,2.7
+Baseline,877,Gardening,accepted,24,1,1.26
+Baseline,878,AC Repair,accepted,111,3,3.79
+Baseline,879,Painting,accepted,89,1,1.51
+Baseline,880,Electrical,accepted,95,1,2.76
+Baseline,881,Plumbing,accepted,128,3,4.17
+Baseline,882,Plumbing,accepted,29,2,3.77
+Baseline,883,Plumbing,accepted,58,1,1.27
+Baseline,884,Electrical,accepted,5,1,2.51
+Baseline,885,AC Repair,accepted,61,3,5.29
+Baseline,886,Cleaning,accepted,165,1,2.72
+Baseline,887,Pest Control,accepted,6,1,3.95
+Baseline,888,AC Repair,accepted,136,1,1.74
+Baseline,889,Electrical,accepted,174,1,1.89
+Baseline,890,Pest Control,accepted,177,1,3.58
+Baseline,891,Electrical,accepted,189,4,4.02
+Baseline,892,Electrical,accepted,82,1,0.92
+Baseline,893,Electrical,accepted,45,1,0.69
+Baseline,894,Carpentry,accepted,171,2,5.25
+Baseline,895,Plumbing,accepted,190,2,2.44
+Baseline,896,Carpentry,accepted,80,1,2.47
+Baseline,897,Plumbing,accepted,136,2,2.04
+Baseline,898,Cleaning,accepted,140,1,1.25
+Baseline,899,AC Repair,accepted,97,1,0.8
+Baseline,900,Pest Control,accepted,52,1,3.78
+Baseline,901,Carpentry,accepted,114,1,2.31
+Baseline,902,Gardening,accepted,180,1,1.85
+Baseline,903,Plumbing,accepted,91,1,1.94
+Baseline,904,Carpentry,accepted,165,2,4.66
+Baseline,905,Painting,accepted,9,1,1.86
+Baseline,906,Carpentry,accepted,165,1,1.4
+Baseline,907,AC Repair,accepted,159,3,21.47
+Baseline,908,Carpentry,accepted,107,1,0.78
+Baseline,909,AC Repair,accepted,17,2,4.81
+Baseline,910,Carpentry,accepted,90,3,3.02
+Baseline,911,Appliance Repair,accepted,128,1,5.62
+Baseline,912,AC Repair,accepted,136,3,6.7
+Baseline,913,Pest Control,accepted,6,2,6.38
+Baseline,914,Painting,accepted,140,1,2.75
+Baseline,915,Gardening,accepted,101,2,2.85
+Baseline,916,Plumbing,accepted,91,1,0.39
+Baseline,917,Plumbing,accepted,109,1,0.97
+Baseline,918,AC Repair,accepted,190,2,2.49
+Baseline,919,Cleaning,accepted,70,1,1.58
+Baseline,920,Painting,accepted,114,1,1.01
+Baseline,921,Gardening,accepted,24,2,5.59
+Baseline,922,Gardening,accepted,21,1,0.77
+Baseline,923,Plumbing,accepted,140,2,3.41
+Baseline,924,Appliance Repair,accepted,80,1,2.33
+Baseline,925,AC Repair,accepted,116,2,3.84
+Baseline,926,Pest Control,accepted,140,1,2.24
+Baseline,927,Appliance Repair,accepted,127,1,1.04
+Baseline,928,Appliance Repair,accepted,136,1,3.78
+Baseline,929,Electrical,accepted,117,2,6.59
+Baseline,930,Pest Control,accepted,24,1,4.18
+Baseline,931,Appliance Repair,accepted,80,2,1.85
+Baseline,932,Painting,accepted,58,1,4.24
+Baseline,933,Carpentry,accepted,57,1,1.64
+Baseline,934,Pest Control,accepted,6,2,5.69
+Baseline,935,Painting,accepted,57,1,4.03
+Baseline,936,Plumbing,accepted,136,2,3.56
+Baseline,937,Gardening,accepted,14,1,0.98
+Baseline,938,Appliance Repair,accepted,34,1,1.87
+Baseline,939,Cleaning,accepted,165,1,2.87
+Baseline,940,Electrical,accepted,1,1,0.73
+Baseline,941,Appliance Repair,accepted,128,1,2.8
+Baseline,942,Electrical,accepted,104,1,1.41
+Baseline,943,Painting,accepted,184,1,1.77
+Baseline,944,Gardening,accepted,109,1,1.71
+Baseline,945,AC Repair,accepted,154,1,5.46
+Baseline,946,Plumbing,accepted,190,1,3.85
+Baseline,947,Electrical,accepted,5,1,2.14
+Baseline,948,Electrical,accepted,55,4,6.57
+Baseline,949,AC Repair,accepted,97,1,0.93
+Baseline,950,AC Repair,accepted,184,1,1.49
+Baseline,951,Carpentry,accepted,1,2,4.0
+Baseline,952,Gardening,accepted,58,2,2.59
+Baseline,953,Electrical,accepted,45,3,6.65
+Baseline,954,Cleaning,accepted,165,1,6.85
+Baseline,955,Pest Control,accepted,26,1,1.23
+Baseline,956,Electrical,accepted,55,2,3.43
+Baseline,957,Carpentry,accepted,57,1,2.87
+Baseline,958,AC Repair,accepted,111,1,2.06
+Baseline,959,Pest Control,accepted,6,1,0.56
+Baseline,960,Electrical,accepted,5,1,0.34
+Baseline,961,Cleaning,accepted,165,1,5.47
+Baseline,962,Electrical,accepted,176,1,1.0
+Baseline,963,Electrical,accepted,117,1,3.03
+Baseline,964,Plumbing,accepted,28,2,3.53
+Baseline,965,Pest Control,accepted,24,1,5.18
+Baseline,966,Painting,accepted,10,1,2.17
+Baseline,967,Electrical,accepted,20,1,0.54
+Baseline,968,Cleaning,accepted,88,1,2.66
+Baseline,969,Carpentry,accepted,43,1,4.15
+Baseline,970,Carpentry,accepted,5,1,6.12
+Baseline,971,Pest Control,accepted,26,2,2.11
+Baseline,972,Plumbing,accepted,130,2,5.28
+Baseline,973,Painting,accepted,89,2,1.6
+Baseline,974,Electrical,accepted,82,1,0.67
+Baseline,975,Gardening,accepted,6,1,0.83
+Baseline,976,Electrical,accepted,167,1,2.31
+Baseline,977,Appliance Repair,accepted,165,1,0.5
+Baseline,978,AC Repair,accepted,154,1,3.48
+Baseline,979,Gardening,accepted,78,1,1.37
+Baseline,980,Plumbing,accepted,91,1,1.47
+Baseline,981,Painting,accepted,175,2,2.93
+Baseline,982,Gardening,accepted,73,3,3.04
+Baseline,983,Appliance Repair,accepted,109,1,2.17
+Baseline,984,Gardening,accepted,6,1,0.66
+Baseline,985,Gardening,accepted,180,1,6.2
+Baseline,986,Electrical,accepted,166,1,1.42
+Baseline,987,Electrical,accepted,20,2,1.81
+Baseline,988,AC Repair,accepted,154,2,7.69
+Baseline,989,Electrical,accepted,165,1,1.72
+Baseline,990,Painting,accepted,163,3,5.69
+Baseline,991,Appliance Repair,accepted,128,1,3.87
+Baseline,992,Appliance Repair,accepted,80,1,2.98
+Baseline,993,Gardening,accepted,62,1,1.97
+Baseline,994,Cleaning,accepted,70,1,1.54
+Baseline,995,Electrical,accepted,165,1,6.15
+Baseline,996,Appliance Repair,accepted,40,1,1.88
+Baseline,997,Electrical,accepted,54,1,2.15
+Baseline,998,Gardening,accepted,147,4,2.56
+Baseline,999,Gardening,accepted,73,1,0.85
+Baseline,1000,Pest Control,accepted,107,1,1.04
