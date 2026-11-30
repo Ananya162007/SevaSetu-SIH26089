@@ -25,7 +25,7 @@ import {
 
 import "./AdminDashboard.css";
 
-const API = "http://127.0.0.1:8000";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 const HOUSEHOLD_PAGE_SIZE = 20;
 
 async function apiRequest(endpoint, options = {}) {
