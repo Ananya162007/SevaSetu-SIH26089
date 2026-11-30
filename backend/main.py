@@ -1,4 +1,9 @@
 import os
+
+from backend.database.database import SessionLocal
+from backend.models.user import User, UserRole, AccountStatus
+from backend.core.security import hash_password
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -18,6 +23,57 @@ app = FastAPI(
     description="Intelligent Service Discovery and Fair Workforce Allocation Platform",
     version="1.0.0"
 )
+
+# SECURE ADMIN ACCOUNT INITIALIZATION
+
+def initialize_admin():
+
+    admin_name = os.getenv("ADMIN_NAME")
+    admin_email = os.getenv("ADMIN_EMAIL")
+    admin_password = os.getenv("ADMIN_PASSWORD")
+
+    # Skip if credentials are not configured
+    if not all([admin_name, admin_email, admin_password]):
+        print("Admin initialization skipped: credentials not configured.")
+        return
+
+    db = SessionLocal()
+
+    try:
+        email = admin_email.strip().lower()
+
+        existing_user = db.query(User).filter(
+            User.email == email
+        ).first()
+
+        if existing_user:
+            print("Admin account already exists. No changes made.")
+            return
+
+        if len(admin_password) < 8:
+            raise ValueError("Admin password must contain at least 8 characters.")
+
+        admin = User(
+            full_name=admin_name.strip(),
+            email=email,
+            phone=None,
+            hashed_password=hash_password(admin_password),
+            role=UserRole.ADMIN,
+            status=AccountStatus.ACTIVE,
+            is_verified=True
+        )
+
+        db.add(admin)
+        db.commit()
+
+        print("ADMIN ACCOUNT CREATED SUCCESSFULLY!")
+
+    except Exception:
+        db.rollback()
+        raise
+
+    finally:
+        db.close()
 
 
 # CORS CONFIGURATION
@@ -76,3 +132,8 @@ def health_check():
         "service_management": "enabled",
         "worker_management": "enabled"
     }
+# INITIALIZE ADMIN ON BACKEND STARTUP
+
+@app.on_event("startup")
+def startup_event():
+    initialize_admin()   
