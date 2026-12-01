@@ -1,3 +1,5 @@
+
+import os
 from pathlib import Path
 
 from sqlalchemy import create_engine
@@ -9,15 +11,42 @@ BASE_DIR = Path(__file__).resolve().parent
 
 DATABASE_PATH = BASE_DIR / "sih_platform.db"
 
-DATABASE_URL = f"sqlite:///{DATABASE_PATH.as_posix()}"
 
+# Database configuration
+DATABASE_URL = os.getenv("DATABASE_URL")
 
-# Database engine
-engine = create_engine(
-    DATABASE_URL,
-    connect_args={"check_same_thread": False},
-    echo=False
-)
+if DATABASE_URL:
+    # Support Neon PostgreSQL
+    if DATABASE_URL.startswith("postgres://"):
+        DATABASE_URL = DATABASE_URL.replace(
+            "postgres://",
+            "postgresql+psycopg://",
+            1
+        )
+    elif DATABASE_URL.startswith("postgresql://"):
+        DATABASE_URL = DATABASE_URL.replace(
+            "postgresql://",
+            "postgresql+psycopg://",
+            1
+        )
+
+    engine = create_engine(
+        DATABASE_URL,
+        pool_pre_ping=True,
+        pool_size=2,
+        max_overflow=0,
+        echo=False
+    )
+
+else:
+    # Local development continues using SQLite
+    DATABASE_URL = f"sqlite:///{DATABASE_PATH.as_posix()}"
+
+    engine = create_engine(
+        DATABASE_URL,
+        connect_args={"check_same_thread": False},
+        echo=False
+    )
 
 
 # Database session
@@ -47,11 +76,10 @@ def get_db():
 def create_database():
     Base.metadata.create_all(bind=engine)
 
+
 # Import models before creating tables
 def initialize_database():
     from backend.models import Service
-
-    # Import all models and create database tables
     from backend import models
 
     Base.metadata.create_all(bind=engine)
@@ -105,7 +133,6 @@ def initialize_database():
         }
     ]
 
-    # Insert missing services without creating duplicates
     db = SessionLocal()
 
     try:

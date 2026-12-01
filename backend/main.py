@@ -1,6 +1,6 @@
 import os
 
-from backend.database.database import SessionLocal
+from backend.database.database import SessionLocal, initialize_database
 from backend.models.user import User, UserRole, AccountStatus
 from backend.core.security import hash_password
 
@@ -136,4 +136,5 @@ def health_check():
 
 @app.on_event("startup")
 def startup_event():
-    initialize_admin()   
+    initialize_database()
+    initialize_admin()
