@@ -1,4 +1,4 @@
-from typing import Optional
+from typing import Optional, List
 
 from pydantic import BaseModel, Field
 
@@ -19,6 +19,8 @@ class RegisterRequest(BaseModel):
     role: UserRole
 
     city: Optional[str] = Field(default=None, max_length=100)
+
+    skills: Optional[List[str]] = None
 
 
 # Login request
