@@ -22,7 +22,14 @@ router = APIRouter(
 
 # AI prediction to database service name mapping
 SERVICE_NAME_MAPPING = {
+    "ac repair": "AC Technician",
+    "appliance repair": "Appliance Repair",
     "carpentry": "Carpenter",
+    "cleaning": "Cleaner",
+    "electrical": "Electrician",
+    "painting": "Painter",
+    "pest control": "Pest Control",
+    "plumbing": "Plumber",
 }
 
 
