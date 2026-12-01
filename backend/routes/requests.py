@@ -13,12 +13,14 @@ from backend.core.permissions import require_customer
 
 from ai_engine.classification.classifier import classify_service
 
-router = 
-APIRouter(
+
+router = APIRouter(
     prefix="/requests",
     tags=["Customer Service Requests"]
 )
-# Map AI prediction labels to database service names
+
+
+# AI prediction to database service name mapping
 SERVICE_NAME_MAPPING = {
     "carpentry": "Carpenter",
 }
@@ -54,16 +56,15 @@ def create_service_request(
                 }
             )
 
-       # Convert AI prediction into the database service name
-database_service_name = SERVICE_NAME_MAPPING.get(
-    predicted_service.strip().lower(),
-    predicted_service.strip()
-)
+        database_service_name = SERVICE_NAME_MAPPING.get(
+            predicted_service.strip().lower(),
+            predicted_service.strip()
+        )
 
-service = db.query(Service).filter(
-    Service.service_name == database_service_name,
-    Service.is_active == True
-).first()
+        service = db.query(Service).filter(
+            Service.service_name == database_service_name,
+            Service.is_active == True
+        ).first()
 
     # MANUAL SERVICE SELECTION
     else:
