@@ -12,12 +12,29 @@ from backend.models.service import Service
 
 SERVICE_SKILL_MAPPING = {
     "plumbing": "plumber",
+    "plumber": "plumber",
+
     "electrical": "electrician",
+    "electrical work": "electrician",
+    "electrician": "electrician",
+
     "carpentry": "carpenter",
+    "carpenter": "carpenter",
+
     "cleaning": "cleaner",
+    "cleaner": "cleaner",
+
     "painting": "painter",
+    "painter": "painter",
+
     "ac repair": "ac technician",
-    "gardening": "gardener"
+    "ac technician": "ac technician",
+
+    "gardening": "gardener",
+    "gardener": "gardener",
+
+    "pest control": "pest control",
+    "appliance repair": "appliance repair",
 }
 
 
