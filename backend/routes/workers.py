@@ -50,6 +50,18 @@ class WorkerProfileUpdate(BaseModel):
         5, 10, 15, 20, 30
     ] | None = None
 
+    latitude: float | None = Field(
+        default=None,
+        ge=-90,
+        le=90
+    )
+
+    longitude: float | None = Field(
+        default=None,
+        ge=-180,
+        le=180
+    )
+
 
 # ==========================================
 # WORKER SKILLS UPDATE SCHEMA
@@ -112,6 +124,8 @@ def get_my_profile(
         "max_service_distance": profile.max_service_distance or 15,
         "bio": profile.bio,
         "service_area": profile.service_area,
+        "latitude": profile.latitude,
+        "longitude": profile.longitude,
         "is_available": profile.is_available,
         "verification_status": profile.verification_status.value,
         "completed_jobs": profile.completed_jobs,
@@ -191,10 +205,15 @@ def update_my_profile(
                 detail="Maximum working distance cannot be empty."
             )
 
-        profile.max_service_distance = updates[
+                profile.max_service_distance = updates[
             "max_service_distance"
         ]
 
+    if "latitude" in updates:
+        profile.latitude = updates["latitude"]
+
+    if "longitude" in updates:
+        profile.longitude = updates["longitude"]
     db.commit()
 
     db.refresh(profile)
@@ -205,7 +224,9 @@ def update_my_profile(
         "full_name": current_user.full_name,
         "city": profile.city,
         "experience_years": profile.experience_years,
-        "max_service_distance": profile.max_service_distance
+        "max_service_distance": profile.max_service_distance,
+        "latitude": profile.latitude,
+        "longitude": profile.longitude
     }
 
 
