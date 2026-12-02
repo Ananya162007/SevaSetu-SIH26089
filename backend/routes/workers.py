@@ -205,7 +205,7 @@ def update_my_profile(
                 detail="Maximum working distance cannot be empty."
             )
 
-                profile.max_service_distance = updates[
+        profile.max_service_distance = updates[
             "max_service_distance"
         ]
 
@@ -214,6 +214,7 @@ def update_my_profile(
 
     if "longitude" in updates:
         profile.longitude = updates["longitude"]
+
     db.commit()
 
     db.refresh(profile)
