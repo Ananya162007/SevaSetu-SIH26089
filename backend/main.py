@@ -77,11 +77,11 @@ def initialize_admin():
 
 
 # CORS CONFIGURATION
-
 allowed_origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "https://sevasetu-frontend-z2vf.onrender.com",
+    "https://sevasetu-frontend-eight.vercel.app",
     os.getenv("FRONTEND_URL"),
 ]
 
