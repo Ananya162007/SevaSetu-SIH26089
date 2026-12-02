@@ -1,179 +1,179 @@
 algorithm,request_id,service_name,status,worker_id,offers_sent,distance_km
-Proposed,1,Electrical,accepted,171,2,3.31
-Proposed,2,Cleaning,accepted,70,3,128.36
+Proposed,1,Electrical,accepted,171,1,3.31
+Proposed,2,Cleaning,unmatched,,2,
 Proposed,3,AC Repair,accepted,17,1,1.23
 Proposed,4,Carpentry,accepted,26,1,5.18
-Proposed,5,AC Repair,accepted,25,3,21.3
-Proposed,6,AC Repair,accepted,105,2,4.52
+Proposed,5,AC Repair,accepted,104,3,21.24
+Proposed,6,AC Repair,accepted,105,1,4.52
 Proposed,7,Pest Control,accepted,22,1,1.72
-Proposed,8,Appliance Repair,accepted,70,2,2.79
-Proposed,9,Carpentry,accepted,26,2,82.1
+Proposed,8,Appliance Repair,accepted,70,4,2.79
+Proposed,9,Carpentry,accepted,1,2,8.51
 Proposed,10,Cleaning,accepted,81,1,5.78
 Proposed,11,Painting,accepted,174,1,2.23
 Proposed,12,Electrical,accepted,45,1,4.48
 Proposed,13,AC Repair,accepted,19,1,2.2
 Proposed,14,Plumbing,accepted,136,1,6.37
 Proposed,15,AC Repair,accepted,111,1,3.99
-Proposed,16,Appliance Repair,accepted,78,3,1.32
+Proposed,16,Appliance Repair,accepted,87,3,5.87
 Proposed,17,Painting,accepted,163,1,1.92
-Proposed,18,Gardening,accepted,180,1,1.48
+Proposed,18,Gardening,accepted,167,1,3.28
 Proposed,19,Plumbing,accepted,91,1,1.35
 Proposed,20,Plumbing,accepted,199,1,0.55
 Proposed,21,Gardening,accepted,78,1,3.07
-Proposed,22,Carpentry,accepted,26,2,83.96
-Proposed,23,Painting,accepted,140,1,5.64
-Proposed,24,AC Repair,accepted,42,2,3.63
+Proposed,22,Carpentry,accepted,1,2,7.59
+Proposed,23,Painting,accepted,52,1,2.88
+Proposed,24,AC Repair,accepted,87,2,4.52
 Proposed,25,Cleaning,accepted,81,1,7.37
 Proposed,26,Plumbing,accepted,136,1,5.0
 Proposed,27,Cleaning,accepted,165,2,5.8
 Proposed,28,AC Repair,accepted,105,1,0.55
-Proposed,29,Carpentry,accepted,26,2,83.96
+Proposed,29,Carpentry,unmatched,,2,
 Proposed,30,Electrical,accepted,45,1,6.89
 Proposed,31,Carpentry,accepted,171,1,0.81
 Proposed,32,Carpentry,accepted,117,2,2.43
-Proposed,33,Carpentry,accepted,165,1,6.2
+Proposed,33,Carpentry,accepted,43,1,6.01
 Proposed,34,Carpentry,accepted,57,1,1.84
-Proposed,35,Cleaning,accepted,19,1,0.88
+Proposed,35,Cleaning,accepted,72,1,0.59
 Proposed,36,Electrical,accepted,88,1,3.12
 Proposed,37,Appliance Repair,accepted,61,1,5.68
-Proposed,38,Electrical,accepted,167,1,2.02
+Proposed,38,Electrical,accepted,176,2,6.04
 Proposed,39,Painting,accepted,6,1,2.49
-Proposed,40,Painting,accepted,199,1,2.38
+Proposed,40,Painting,accepted,199,2,2.38
 Proposed,41,Appliance Repair,accepted,154,1,3.43
 Proposed,42,Cleaning,accepted,140,2,5.11
 Proposed,43,Electrical,accepted,45,1,4.33
 Proposed,44,AC Repair,accepted,97,2,4.01
-Proposed,45,Appliance Repair,accepted,23,1,6.02
+Proposed,45,Appliance Repair,accepted,90,1,0.98
 Proposed,46,Gardening,accepted,180,1,1.54
-Proposed,47,Painting,accepted,199,2,6.47
-Proposed,48,Appliance Repair,accepted,154,1,7.66
+Proposed,47,Painting,accepted,21,2,7.01
+Proposed,48,Appliance Repair,accepted,109,1,5.95
 Proposed,49,Appliance Repair,accepted,61,1,4.63
 Proposed,50,Pest Control,accepted,177,1,0.57
-Proposed,51,Painting,accepted,95,3,1.69
-Proposed,52,Carpentry,accepted,26,2,82.14
+Proposed,51,Painting,accepted,95,1,1.69
+Proposed,52,Carpentry,accepted,1,2,3.82
 Proposed,53,Electrical,accepted,54,1,5.9
 Proposed,54,Cleaning,accepted,140,2,5.02
-Proposed,55,Electrical,accepted,88,2,6.04
+Proposed,55,Electrical,accepted,166,1,1.69
 Proposed,56,Carpentry,accepted,57,1,4.03
 Proposed,57,Plumbing,accepted,12,1,4.52
 Proposed,58,Pest Control,accepted,24,1,2.34
-Proposed,59,Painting,accepted,140,1,1.28
-Proposed,60,Appliance Repair,accepted,127,1,7.41
-Proposed,61,Electrical,accepted,167,1,3.75
+Proposed,59,Painting,accepted,184,1,5.07
+Proposed,60,Appliance Repair,accepted,28,1,2.26
+Proposed,61,Electrical,accepted,90,1,5.71
 Proposed,62,Gardening,accepted,62,1,2.59
-Proposed,63,Electrical,accepted,88,6,83.59
-Proposed,64,Pest Control,accepted,107,2,4.58
+Proposed,63,Electrical,unmatched,,5,
+Proposed,64,Pest Control,accepted,107,1,4.58
 Proposed,65,Cleaning,accepted,127,2,2.26
 Proposed,66,Carpentry,accepted,171,1,3.1
 Proposed,67,Pest Control,accepted,24,1,2.51
 Proposed,68,AC Repair,accepted,19,1,3.97
-Proposed,69,Electrical,accepted,167,1,3.84
-Proposed,70,Cleaning,accepted,146,1,0.6
+Proposed,69,Electrical,accepted,189,1,1.44
+Proposed,70,Cleaning,accepted,95,1,3.03
 Proposed,71,Electrical,accepted,55,2,4.36
-Proposed,72,Painting,accepted,174,1,4.73
-Proposed,73,AC Repair,accepted,104,3,5.14
+Proposed,72,Painting,accepted,31,1,3.05
+Proposed,73,AC Repair,accepted,104,2,5.14
 Proposed,74,Cleaning,accepted,81,1,5.43
-Proposed,75,Cleaning,accepted,19,1,3.51
-Proposed,76,Plumbing,accepted,128,2,1.03
+Proposed,75,Cleaning,accepted,72,1,4.23
+Proposed,76,Plumbing,accepted,130,1,2.44
 Proposed,77,Plumbing,accepted,136,1,2.03
-Proposed,78,Painting,accepted,140,1,4.46
+Proposed,78,Painting,accepted,52,1,0.83
 Proposed,79,Appliance Repair,accepted,127,1,0.82
-Proposed,80,Carpentry,accepted,26,3,204.77
+Proposed,80,Carpentry,accepted,170,3,6.28
 Proposed,81,Pest Control,accepted,140,3,5.71
 Proposed,82,Electrical,accepted,45,1,2.2
 Proposed,83,Appliance Repair,accepted,61,1,0.55
-Proposed,84,Carpentry,accepted,26,2,83.24
+Proposed,84,Carpentry,accepted,1,2,4.64
 Proposed,85,Appliance Repair,accepted,154,1,5.74
-Proposed,86,Electrical,accepted,90,1,4.66
-Proposed,87,Electrical,accepted,165,1,5.3
-Proposed,88,AC Repair,accepted,17,3,6.77
-Proposed,89,Cleaning,accepted,70,3,123.35
+Proposed,86,Electrical,accepted,5,2,1.33
+Proposed,87,Electrical,accepted,165,2,5.3
+Proposed,88,AC Repair,accepted,17,1,6.77
+Proposed,89,Cleaning,unmatched,,2,
 Proposed,90,Electrical,accepted,45,1,4.95
-Proposed,91,Plumbing,accepted,12,1,4.53
-Proposed,92,Electrical,accepted,165,1,3.91
+Proposed,91,Plumbing,accepted,192,1,1.39
+Proposed,92,Electrical,accepted,6,1,3.17
 Proposed,93,Plumbing,accepted,82,1,0.97
-Proposed,94,Plumbing,accepted,52,1,3.59
-Proposed,95,Pest Control,accepted,24,4,75.39
-Proposed,96,Carpentry,accepted,165,1,7.74
+Proposed,94,Plumbing,accepted,91,1,3.86
+Proposed,95,Pest Control,unmatched,,1,
+Proposed,96,Carpentry,accepted,43,1,6.75
 Proposed,97,Cleaning,accepted,127,2,2.58
-Proposed,98,Electrical,accepted,165,1,5.84
+Proposed,98,Electrical,accepted,6,1,5.55
 Proposed,99,Electrical,accepted,54,1,6.26
-Proposed,100,Gardening,accepted,127,2,7.57
-Proposed,101,AC Repair,accepted,180,1,16.34
+Proposed,100,Gardening,accepted,14,2,7.18
+Proposed,101,AC Repair,accepted,180,2,16.34
 Proposed,102,Carpentry,accepted,171,1,3.84
-Proposed,103,Gardening,accepted,101,2,2.6
+Proposed,103,Gardening,accepted,101,1,2.6
 Proposed,104,AC Repair,accepted,111,1,2.66
 Proposed,105,Gardening,accepted,161,1,5.59
 Proposed,106,Cleaning,accepted,81,1,7.51
-Proposed,107,Gardening,accepted,167,2,6.79
-Proposed,108,Appliance Repair,accepted,127,1,4.47
+Proposed,107,Gardening,accepted,167,1,6.79
+Proposed,108,Appliance Repair,accepted,28,2,6.88
 Proposed,109,Cleaning,accepted,81,1,2.7
-Proposed,110,AC Repair,accepted,97,1,3.33
+Proposed,110,AC Repair,accepted,164,1,2.33
 Proposed,111,Pest Control,accepted,177,1,2.81
-Proposed,112,AC Repair,accepted,25,2,5.71
-Proposed,113,Painting,accepted,95,3,3.68
+Proposed,112,AC Repair,accepted,25,1,5.71
+Proposed,113,Painting,accepted,95,4,3.68
 Proposed,114,AC Repair,accepted,42,2,3.22
 Proposed,115,Electrical,accepted,55,2,4.49
-Proposed,116,Plumbing,accepted,24,1,2.01
-Proposed,117,Appliance Repair,accepted,165,1,1.85
+Proposed,116,Plumbing,accepted,82,2,3.15
+Proposed,117,Appliance Repair,accepted,154,1,4.48
 Proposed,118,Carpentry,accepted,80,1,6.82
-Proposed,119,AC Repair,accepted,180,2,19.91
-Proposed,120,Carpentry,accepted,26,1,5.81
-Proposed,121,Gardening,accepted,164,1,3.64
+Proposed,119,AC Repair,accepted,25,2,22.54
+Proposed,120,Carpentry,accepted,44,2,4.52
+Proposed,121,Gardening,accepted,101,1,4.1
 Proposed,122,Electrical,accepted,54,1,5.68
-Proposed,123,Pest Control,accepted,127,1,5.25
-Proposed,124,Cleaning,accepted,81,4,71.03
+Proposed,123,Pest Control,accepted,179,1,4.23
+Proposed,124,Cleaning,unmatched,,2,
 Proposed,125,AC Repair,accepted,17,1,5.57
 Proposed,126,Carpentry,accepted,171,1,3.49
 Proposed,127,Electrical,accepted,88,1,1.98
-Proposed,128,Electrical,accepted,104,1,0.15
+Proposed,128,Electrical,accepted,176,1,6.16
 Proposed,129,Carpentry,accepted,80,2,3.98
 Proposed,130,AC Repair,accepted,19,1,2.82
 Proposed,131,AC Repair,accepted,17,1,2.04
-Proposed,132,Appliance Repair,accepted,154,2,3.19
+Proposed,132,Appliance Repair,accepted,154,4,3.19
 Proposed,133,Carpentry,accepted,90,3,6.84
-Proposed,134,Appliance Repair,accepted,127,1,4.99
-Proposed,135,Cleaning,accepted,146,2,6.04
-Proposed,136,AC Repair,accepted,105,2,5.46
-Proposed,137,Carpentry,accepted,26,2,77.09
-Proposed,138,AC Repair,accepted,42,2,2.79
-Proposed,139,Electrical,accepted,45,1,7.24
-Proposed,140,Plumbing,accepted,140,1,0.58
+Proposed,134,Appliance Repair,accepted,34,1,0.73
+Proposed,135,Cleaning,accepted,146,1,6.04
+Proposed,136,AC Repair,accepted,105,1,5.46
+Proposed,137,Carpentry,unmatched,,2,
+Proposed,138,AC Repair,accepted,87,2,6.9
+Proposed,139,Electrical,accepted,45,2,7.24
+Proposed,140,Plumbing,accepted,52,1,3.41
 Proposed,141,Carpentry,accepted,171,1,0.76
 Proposed,142,Pest Control,accepted,177,1,2.58
-Proposed,143,Cleaning,accepted,19,1,4.36
+Proposed,143,Cleaning,accepted,72,1,4.59
 Proposed,144,Plumbing,accepted,138,1,2.75
 Proposed,145,Electrical,accepted,176,1,0.36
 Proposed,146,Carpentry,accepted,171,1,0.63
-Proposed,147,Electrical,accepted,88,1,3.84
-Proposed,148,Gardening,accepted,180,1,3.92
-Proposed,149,Appliance Repair,accepted,70,2,2.15
+Proposed,147,Electrical,accepted,175,2,5.58
+Proposed,148,Gardening,accepted,180,2,3.92
+Proposed,149,Appliance Repair,accepted,28,2,4.86
 Proposed,150,Cleaning,accepted,81,1,7.89
-Proposed,151,Pest Control,accepted,88,3,122.12
-Proposed,152,Electrical,accepted,167,1,2.97
+Proposed,151,Pest Control,unmatched,,1,
+Proposed,152,Electrical,accepted,159,1,2.65
 Proposed,153,Gardening,accepted,78,1,1.97
 Proposed,154,Electrical,accepted,165,1,8.42
-Proposed,155,Gardening,accepted,180,1,5.06
+Proposed,155,Gardening,accepted,167,1,4.19
 Proposed,156,Painting,accepted,163,1,1.65
-Proposed,157,Appliance Repair,accepted,127,1,6.04
-Proposed,158,Electrical,accepted,45,1,4.67
-Proposed,159,Appliance Repair,accepted,61,1,3.33
+Proposed,157,Appliance Repair,accepted,70,1,2.23
+Proposed,158,Electrical,accepted,174,1,2.78
+Proposed,159,Appliance Repair,accepted,128,1,2.34
 Proposed,160,Gardening,accepted,180,1,1.39
 Proposed,161,Plumbing,accepted,136,1,3.93
-Proposed,162,Electrical,accepted,165,1,1.7
+Proposed,162,Electrical,accepted,165,2,1.7
 Proposed,163,Cleaning,accepted,157,1,0.67
-Proposed,164,Pest Control,accepted,164,2,5.19
-Proposed,165,Gardening,accepted,62,1,3.58
+Proposed,164,Pest Control,accepted,69,2,2.15
+Proposed,165,Gardening,accepted,73,1,5.44
 Proposed,166,Electrical,accepted,54,1,2.68
 Proposed,167,Pest Control,accepted,177,1,3.97
-Proposed,168,Carpentry,accepted,26,1,1.45
+Proposed,168,Carpentry,accepted,142,1,1.27
 Proposed,169,Carpentry,accepted,171,1,4.94
-Proposed,170,Appliance Repair,accepted,154,1,2.61
+Proposed,170,Appliance Repair,accepted,109,1,0.1
 Proposed,171,Carpentry,accepted,171,1,5.24
-Proposed,172,Electrical,accepted,54,1,7.73
-Proposed,173,AC Repair,accepted,87,2,3.11
+Proposed,172,Electrical,accepted,54,2,7.73
+Proposed,173,AC Repair,accepted,14,2,2.28
 Proposed,174,Plumbing,accepted,52,2,4.69
-Proposed,175,Electrical,accepted,54,1,5.46
+Proposed,175,Electrical,accepted,54,3,5.46
 Proposed,176,Electrical,accepted,45,1,6.63
 Proposed,177,Painting,accepted,58,1,1.54
 Proposed,178,Painting,accepted,47,1,4.76
@@ -181,165 +181,165 @@ Proposed,179,Gardening,accepted,62,1,2.58
 Proposed,180,Appliance Repair,accepted,127,1,4.13
 Proposed,181,Cleaning,accepted,127,2,1.05
 Proposed,182,AC Repair,accepted,42,2,2.43
-Proposed,183,Painting,accepted,199,1,1.77
-Proposed,184,Electrical,accepted,104,1,1.63
+Proposed,183,Painting,accepted,58,1,3.42
+Proposed,184,Electrical,accepted,189,1,3.0
 Proposed,185,Gardening,accepted,161,1,5.83
-Proposed,186,Electrical,accepted,5,3,0.93
-Proposed,187,Appliance Repair,accepted,165,1,2.83
-Proposed,188,Plumbing,accepted,136,1,6.3
-Proposed,189,Pest Control,accepted,164,1,6.51
-Proposed,190,Plumbing,accepted,136,1,3.89
-Proposed,191,Plumbing,accepted,24,2,4.66
-Proposed,192,AC Repair,accepted,180,1,20.73
+Proposed,186,Electrical,accepted,5,1,0.93
+Proposed,187,Appliance Repair,accepted,24,1,3.35
+Proposed,188,Plumbing,accepted,136,2,6.3
+Proposed,189,Pest Control,accepted,107,1,5.55
+Proposed,190,Plumbing,accepted,190,1,3.17
+Proposed,191,Plumbing,accepted,82,2,6.49
+Proposed,192,AC Repair,accepted,17,4,8.09
 Proposed,193,Pest Control,accepted,24,1,4.06
-Proposed,194,Plumbing,accepted,136,1,4.01
-Proposed,195,Carpentry,accepted,165,1,3.99
-Proposed,196,Carpentry,accepted,170,4,4.4
-Proposed,197,Painting,accepted,184,2,2.64
+Proposed,194,Plumbing,accepted,190,1,3.03
+Proposed,195,Carpentry,accepted,43,1,3.64
+Proposed,196,Carpentry,accepted,170,3,4.4
+Proposed,197,Painting,accepted,184,1,2.64
 Proposed,198,Cleaning,accepted,70,1,1.59
-Proposed,199,Painting,accepted,6,1,1.6
+Proposed,199,Painting,accepted,6,2,1.6
 Proposed,200,Plumbing,accepted,136,1,4.95
 Proposed,201,Plumbing,accepted,136,1,6.56
-Proposed,202,Painting,accepted,6,1,4.43
-Proposed,203,AC Repair,accepted,25,2,4.63
+Proposed,202,Painting,accepted,163,1,4.42
+Proposed,203,AC Repair,accepted,104,1,2.99
 Proposed,204,Pest Control,accepted,177,1,4.48
 Proposed,205,Pest Control,accepted,107,1,2.77
-Proposed,206,Painting,accepted,140,1,3.69
-Proposed,207,AC Repair,accepted,180,3,3.62
-Proposed,208,Painting,accepted,140,1,5.55
-Proposed,209,Cleaning,accepted,140,1,2.93
-Proposed,210,Appliance Repair,accepted,127,1,4.08
-Proposed,211,Gardening,accepted,180,1,4.88
+Proposed,206,Painting,accepted,22,2,4.75
+Proposed,207,AC Repair,accepted,184,4,3.01
+Proposed,208,Painting,accepted,184,1,1.65
+Proposed,209,Cleaning,accepted,157,1,4.24
+Proposed,210,Appliance Repair,accepted,28,2,3.71
+Proposed,211,Gardening,accepted,167,1,5.17
 Proposed,212,Appliance Repair,accepted,159,2,5.71
 Proposed,213,Cleaning,accepted,70,1,4.71
 Proposed,214,Pest Control,accepted,22,1,4.82
-Proposed,215,Pest Control,accepted,127,2,128.83
+Proposed,215,Pest Control,unmatched,,1,
 Proposed,216,Pest Control,accepted,22,1,7.49
 Proposed,217,Painting,accepted,163,1,2.18
 Proposed,218,AC Repair,accepted,164,3,5.69
 Proposed,219,Painting,accepted,199,2,4.66
-Proposed,220,Painting,accepted,174,1,2.63
-Proposed,221,Gardening,accepted,180,3,117.72
+Proposed,220,Painting,accepted,174,2,2.63
+Proposed,221,Gardening,unmatched,,2,
 Proposed,222,Electrical,accepted,88,1,0.8
-Proposed,223,Appliance Repair,accepted,40,1,3.19
-Proposed,224,Carpentry,accepted,105,3,3.2
-Proposed,225,Gardening,accepted,109,3,2.01
-Proposed,226,Electrical,accepted,165,1,4.03
+Proposed,223,Appliance Repair,accepted,40,2,3.19
+Proposed,224,Carpentry,accepted,142,3,6.9
+Proposed,225,Gardening,accepted,109,1,2.01
+Proposed,226,Electrical,accepted,6,1,3.98
 Proposed,227,AC Repair,accepted,19,1,3.77
 Proposed,228,Carpentry,accepted,171,1,4.95
-Proposed,229,Electrical,accepted,54,1,3.07
-Proposed,230,Appliance Repair,accepted,165,2,2.39
+Proposed,229,Electrical,accepted,55,1,2.15
+Proposed,230,Appliance Repair,accepted,109,2,3.6
 Proposed,231,Plumbing,accepted,136,1,6.52
-Proposed,232,Plumbing,accepted,146,1,4.18
+Proposed,232,Plumbing,accepted,130,1,4.35
 Proposed,233,Plumbing,accepted,91,1,1.66
 Proposed,234,AC Repair,accepted,87,2,4.31
 Proposed,235,Painting,accepted,140,1,2.41
 Proposed,236,Painting,accepted,6,2,7.76
-Proposed,237,AC Repair,accepted,25,3,97.22
-Proposed,238,AC Repair,accepted,111,4,122.1
-Proposed,239,Appliance Repair,accepted,31,1,2.69
+Proposed,237,AC Repair,accepted,136,3,5.12
+Proposed,238,AC Repair,accepted,136,3,7.61
+Proposed,239,Appliance Repair,accepted,31,2,2.69
 Proposed,240,Carpentry,accepted,1,2,3.41
-Proposed,241,Carpentry,accepted,165,1,2.23
+Proposed,241,Carpentry,accepted,43,1,0.85
 Proposed,242,Plumbing,accepted,12,1,3.3
 Proposed,243,Pest Control,accepted,177,1,1.21
-Proposed,244,Electrical,accepted,61,2,6.09
-Proposed,245,Gardening,accepted,14,2,2.14
+Proposed,244,Electrical,accepted,61,1,6.09
+Proposed,245,Gardening,accepted,33,2,5.8
 Proposed,246,Carpentry,accepted,57,1,0.2
-Proposed,247,Painting,accepted,6,1,1.52
-Proposed,248,Painting,accepted,174,1,3.2
+Proposed,247,Painting,accepted,6,2,1.52
+Proposed,248,Painting,accepted,174,2,3.2
 Proposed,249,Electrical,accepted,61,2,4.44
 Proposed,250,Electrical,accepted,54,1,1.81
-Proposed,251,Painting,accepted,58,2,2.05
-Proposed,252,Appliance Repair,accepted,54,1,1.84
-Proposed,253,Cleaning,accepted,140,1,3.21
-Proposed,254,Electrical,accepted,174,2,1.88
-Proposed,255,Carpentry,accepted,57,3,122.83
-Proposed,256,Electrical,accepted,175,2,0.6
-Proposed,257,Painting,accepted,140,1,3.36
+Proposed,251,Painting,accepted,58,1,2.05
+Proposed,252,Appliance Repair,accepted,128,1,2.85
+Proposed,253,Cleaning,accepted,140,2,3.21
+Proposed,254,Electrical,accepted,117,2,5.96
+Proposed,255,Carpentry,accepted,1,2,6.83
+Proposed,256,Electrical,accepted,175,1,0.6
+Proposed,257,Painting,accepted,184,1,2.95
 Proposed,258,Carpentry,accepted,5,1,2.9
 Proposed,259,AC Repair,accepted,111,1,4.33
-Proposed,260,Plumbing,accepted,146,3,204.26
-Proposed,261,Carpentry,accepted,26,2,82.11
-Proposed,262,Painting,accepted,184,2,2.63
-Proposed,263,Electrical,accepted,171,2,3.35
-Proposed,264,Appliance Repair,accepted,31,2,2.12
+Proposed,260,Plumbing,unmatched,,2,
+Proposed,261,Carpentry,unmatched,,2,
+Proposed,262,Painting,accepted,52,1,2.75
+Proposed,263,Electrical,accepted,20,1,3.38
+Proposed,264,Appliance Repair,accepted,38,1,4.02
 Proposed,265,Carpentry,accepted,117,2,1.8
 Proposed,266,Carpentry,accepted,171,1,2.31
 Proposed,267,Gardening,accepted,78,1,1.91
-Proposed,268,Plumbing,accepted,24,1,1.82
+Proposed,268,Plumbing,accepted,138,1,3.68
 Proposed,269,Appliance Repair,accepted,154,1,3.69
 Proposed,270,AC Repair,accepted,19,1,5.17
 Proposed,271,Cleaning,accepted,58,4,3.1
-Proposed,272,Electrical,accepted,104,2,1.61
-Proposed,273,AC Repair,accepted,19,1,2.1
+Proposed,272,Electrical,accepted,189,2,3.88
+Proposed,273,AC Repair,accepted,190,1,2.65
 Proposed,274,Plumbing,accepted,136,1,3.73
-Proposed,275,Gardening,accepted,127,2,6.2
-Proposed,276,Gardening,accepted,72,2,2.89
-Proposed,277,Plumbing,accepted,140,2,5.77
-Proposed,278,Appliance Repair,accepted,61,1,4.0
+Proposed,275,Gardening,accepted,147,2,0.32
+Proposed,276,Gardening,accepted,72,3,2.89
+Proposed,277,Plumbing,accepted,91,1,3.96
+Proposed,278,Appliance Repair,accepted,128,1,4.49
 Proposed,279,Gardening,accepted,161,1,2.49
-Proposed,280,Electrical,accepted,171,2,4.35
-Proposed,281,Appliance Repair,accepted,40,2,6.52
+Proposed,280,Electrical,accepted,166,1,4.82
+Proposed,281,Appliance Repair,accepted,38,1,3.95
 Proposed,282,Electrical,accepted,117,3,7.37
-Proposed,283,Pest Control,accepted,164,1,4.28
-Proposed,284,AC Repair,accepted,105,2,5.55
-Proposed,285,Gardening,accepted,78,4,37.86
-Proposed,286,Gardening,accepted,167,2,5.07
+Proposed,283,Pest Control,accepted,26,1,2.55
+Proposed,284,AC Repair,accepted,164,2,3.02
+Proposed,285,Gardening,accepted,6,4,21.74
+Proposed,286,Gardening,accepted,167,1,5.07
 Proposed,287,Cleaning,accepted,157,1,1.88
-Proposed,288,Painting,accepted,58,2,3.65
-Proposed,289,Plumbing,accepted,130,2,1.68
-Proposed,290,Appliance Repair,accepted,154,1,4.28
-Proposed,291,Electrical,accepted,88,1,6.18
-Proposed,292,Cleaning,accepted,72,2,4.43
+Proposed,288,Painting,accepted,21,2,5.19
+Proposed,289,Plumbing,accepted,29,1,5.33
+Proposed,290,Appliance Repair,accepted,165,1,2.52
+Proposed,291,Electrical,accepted,20,1,3.42
+Proposed,292,Cleaning,accepted,72,1,4.43
 Proposed,293,Electrical,accepted,90,1,3.13
 Proposed,294,Pest Control,accepted,177,1,3.78
-Proposed,295,Plumbing,accepted,82,1,3.57
-Proposed,296,Gardening,accepted,164,1,3.54
-Proposed,297,Carpentry,accepted,26,1,0.27
-Proposed,298,AC Repair,accepted,180,1,17.44
-Proposed,299,Cleaning,accepted,95,2,3.52
-Proposed,300,Painting,accepted,52,3,3.25
+Proposed,295,Plumbing,accepted,82,2,3.57
+Proposed,296,Gardening,accepted,164,2,3.54
+Proposed,297,Carpentry,accepted,114,1,2.67
+Proposed,298,AC Repair,accepted,25,2,20.09
+Proposed,299,Cleaning,accepted,10,2,5.1
+Proposed,300,Painting,accepted,22,2,2.7
 Proposed,301,Pest Control,accepted,177,1,0.38
-Proposed,302,AC Repair,accepted,25,1,1.71
+Proposed,302,AC Repair,accepted,116,1,1.42
 Proposed,303,Painting,accepted,89,1,3.52
-Proposed,304,Carpentry,accepted,80,2,7.38
-Proposed,305,Electrical,accepted,61,3,5.39
+Proposed,304,Carpentry,accepted,80,1,7.38
+Proposed,305,Electrical,accepted,61,4,5.39
 Proposed,306,Appliance Repair,accepted,23,1,3.19
-Proposed,307,Plumbing,accepted,146,1,5.74
-Proposed,308,Plumbing,accepted,10,2,2.96
-Proposed,309,Carpentry,accepted,57,4,126.38
-Proposed,310,Plumbing,accepted,91,3,4.21
-Proposed,311,AC Repair,accepted,180,1,3.23
+Proposed,307,Plumbing,accepted,130,1,3.75
+Proposed,308,Plumbing,accepted,10,3,2.96
+Proposed,309,Carpentry,unmatched,,2,
+Proposed,310,Plumbing,accepted,91,1,4.21
+Proposed,311,AC Repair,accepted,25,2,5.67
 Proposed,312,Pest Control,accepted,177,1,7.01
 Proposed,313,Cleaning,accepted,81,1,2.43
 Proposed,314,Painting,accepted,89,2,5.0
 Proposed,315,AC Repair,accepted,111,1,4.92
-Proposed,316,Cleaning,accepted,164,1,3.77
-Proposed,317,Gardening,accepted,101,2,3.85
-Proposed,318,AC Repair,accepted,154,2,1.55
+Proposed,316,Cleaning,accepted,95,1,3.71
+Proposed,317,Gardening,accepted,101,1,3.85
+Proposed,318,AC Repair,accepted,104,2,22.23
 Proposed,319,Cleaning,accepted,146,1,3.34
 Proposed,320,Electrical,accepted,90,1,3.53
-Proposed,321,Electrical,accepted,81,3,0.4
-Proposed,322,Painting,accepted,174,1,3.27
+Proposed,321,Electrical,accepted,82,3,1.31
+Proposed,322,Painting,accepted,57,1,0.68
 Proposed,323,Plumbing,accepted,24,2,4.92
 Proposed,324,Plumbing,accepted,91,1,2.26
 Proposed,325,Painting,accepted,6,1,1.61
 Proposed,326,Electrical,accepted,45,1,2.61
-Proposed,327,Pest Control,accepted,22,1,6.5
-Proposed,328,Pest Control,accepted,28,4,1.62
+Proposed,327,Pest Control,accepted,22,2,6.5
+Proposed,328,Pest Control,accepted,28,3,1.62
 Proposed,329,Cleaning,accepted,95,1,0.42
 Proposed,330,Pest Control,accepted,52,2,2.94
 Proposed,331,Plumbing,accepted,136,1,7.67
 Proposed,332,Cleaning,accepted,70,1,2.96
-Proposed,333,Electrical,accepted,175,3,1.6
+Proposed,333,Electrical,accepted,179,1,0.72
 Proposed,334,Plumbing,accepted,190,2,1.96
-Proposed,335,Pest Control,accepted,164,1,4.75
+Proposed,335,Pest Control,accepted,69,1,6.46
 Proposed,336,Cleaning,accepted,19,1,2.22
 Proposed,337,Carpentry,accepted,80,1,3.67
 Proposed,338,Cleaning,accepted,146,1,3.53
-Proposed,339,Electrical,accepted,6,2,2.55
-Proposed,340,Appliance Repair,accepted,24,3,1.88
-Proposed,341,Gardening,accepted,127,2,6.6
+Proposed,339,Electrical,accepted,6,1,2.55
+Proposed,340,Appliance Repair,accepted,109,1,4.28
+Proposed,341,Gardening,accepted,33,2,7.78
 Proposed,342,Carpentry,accepted,5,1,2.11
 Proposed,343,Cleaning,accepted,157,1,1.75
 Proposed,344,Appliance Repair,accepted,176,3,3.46
@@ -347,158 +347,158 @@ Proposed,345,Electrical,accepted,45,1,5.03
 Proposed,346,Electrical,accepted,54,2,8.49
 Proposed,347,AC Repair,accepted,97,1,5.05
 Proposed,348,Painting,accepted,47,1,1.34
-Proposed,349,Gardening,accepted,164,1,3.47
-Proposed,350,Gardening,accepted,72,3,2.67
+Proposed,349,Gardening,accepted,164,2,3.47
+Proposed,350,Gardening,accepted,72,4,2.67
 Proposed,351,Appliance Repair,accepted,154,1,4.01
 Proposed,352,Painting,accepted,47,1,1.48
 Proposed,353,Pest Control,accepted,22,1,6.58
-Proposed,354,Appliance Repair,accepted,154,1,7.21
-Proposed,355,Cleaning,accepted,10,3,1.79
+Proposed,354,Appliance Repair,accepted,154,2,7.21
+Proposed,355,Cleaning,accepted,10,1,1.79
 Proposed,356,Pest Control,accepted,140,3,5.38
 Proposed,357,Painting,accepted,163,1,1.21
 Proposed,358,Plumbing,accepted,138,1,1.26
-Proposed,359,Painting,accepted,47,1,2.52
+Proposed,359,Painting,accepted,89,1,2.0
 Proposed,360,Gardening,accepted,78,1,3.48
 Proposed,361,Cleaning,accepted,157,1,3.39
 Proposed,362,Cleaning,accepted,70,1,2.04
 Proposed,363,Painting,accepted,140,1,1.89
-Proposed,364,AC Repair,accepted,97,1,3.75
-Proposed,365,Cleaning,accepted,70,3,123.82
+Proposed,364,AC Repair,accepted,97,2,3.75
+Proposed,365,Cleaning,unmatched,,2,
 Proposed,366,AC Repair,accepted,19,1,3.26
-Proposed,367,Painting,accepted,57,2,2.85
+Proposed,367,Painting,accepted,31,1,1.58
 Proposed,368,Electrical,accepted,45,1,3.04
 Proposed,369,Pest Control,accepted,22,1,5.79
-Proposed,370,Electrical,accepted,165,1,4.23
-Proposed,371,Plumbing,accepted,199,1,2.57
-Proposed,372,Cleaning,accepted,164,1,1.51
-Proposed,373,Pest Control,accepted,88,2,3.27
-Proposed,374,Appliance Repair,accepted,40,2,5.89
+Proposed,370,Electrical,accepted,6,1,4.38
+Proposed,371,Plumbing,accepted,12,1,4.76
+Proposed,372,Cleaning,accepted,146,2,4.34
+Proposed,373,Pest Control,accepted,179,1,2.39
+Proposed,374,Appliance Repair,accepted,40,1,5.89
 Proposed,375,Painting,accepted,6,1,1.53
-Proposed,376,Appliance Repair,accepted,165,2,3.78
+Proposed,376,Appliance Repair,accepted,165,3,3.78
 Proposed,377,Carpentry,accepted,80,1,3.14
 Proposed,378,Carpentry,accepted,114,2,4.42
 Proposed,379,Gardening,accepted,62,1,1.76
 Proposed,380,Plumbing,accepted,24,2,5.42
 Proposed,381,Appliance Repair,accepted,154,1,4.0
 Proposed,382,Plumbing,accepted,136,1,7.35
-Proposed,383,Painting,accepted,140,1,5.99
+Proposed,383,Painting,accepted,52,1,2.97
 Proposed,384,Appliance Repair,accepted,23,1,3.14
 Proposed,385,Electrical,accepted,45,1,5.4
-Proposed,386,Cleaning,accepted,95,2,4.06
-Proposed,387,AC Repair,accepted,97,1,2.62
+Proposed,386,Cleaning,accepted,95,1,4.06
+Proposed,387,AC Repair,accepted,105,1,5.46
 Proposed,388,Plumbing,accepted,136,1,6.58
-Proposed,389,Cleaning,accepted,146,1,2.49
+Proposed,389,Cleaning,accepted,95,1,3.53
 Proposed,390,Carpentry,accepted,171,1,3.84
-Proposed,391,Electrical,accepted,165,1,5.46
-Proposed,392,Electrical,accepted,165,1,4.94
+Proposed,391,Electrical,accepted,6,1,5.35
+Proposed,392,Electrical,accepted,6,1,4.47
 Proposed,393,Carpentry,accepted,117,2,2.38
 Proposed,394,Carpentry,accepted,57,1,1.4
-Proposed,395,Carpentry,accepted,165,1,5.98
-Proposed,396,Pest Control,accepted,127,1,1.23
+Proposed,395,Carpentry,accepted,43,1,4.2
+Proposed,396,Pest Control,accepted,179,1,6.31
 Proposed,397,Plumbing,accepted,136,1,4.13
-Proposed,398,Gardening,accepted,180,1,4.64
+Proposed,398,Gardening,accepted,180,2,4.64
 Proposed,399,Carpentry,accepted,57,1,4.04
-Proposed,400,Pest Control,accepted,164,1,5.88
+Proposed,400,Pest Control,accepted,107,1,5.52
 Proposed,401,Gardening,accepted,180,1,4.23
-Proposed,402,Appliance Repair,accepted,61,1,4.42
+Proposed,402,Appliance Repair,accepted,128,1,0.5
 Proposed,403,Pest Control,accepted,24,1,5.44
 Proposed,404,Carpentry,accepted,57,1,6.09
 Proposed,405,Pest Control,accepted,177,1,3.25
-Proposed,406,Carpentry,accepted,26,1,5.59
+Proposed,406,Carpentry,accepted,44,1,4.54
 Proposed,407,Appliance Repair,accepted,61,1,3.96
-Proposed,408,Pest Control,accepted,164,1,0.88
-Proposed,409,Appliance Repair,accepted,40,1,5.5
-Proposed,410,Electrical,accepted,104,2,1.19
+Proposed,408,Pest Control,accepted,69,2,6.19
+Proposed,409,Appliance Repair,accepted,40,2,5.5
+Proposed,410,Electrical,accepted,189,2,3.59
 Proposed,411,Cleaning,accepted,19,1,4.12
-Proposed,412,Appliance Repair,accepted,78,4,3.89
+Proposed,412,Appliance Repair,accepted,87,4,5.49
 Proposed,413,Plumbing,accepted,52,1,1.79
 Proposed,414,Appliance Repair,accepted,61,1,4.77
 Proposed,415,AC Repair,accepted,17,1,2.8
 Proposed,416,Painting,accepted,199,1,3.34
-Proposed,417,AC Repair,accepted,25,1,2.5
-Proposed,418,Cleaning,accepted,146,3,4.9
+Proposed,417,AC Repair,accepted,104,2,1.86
+Proposed,418,Cleaning,accepted,146,4,4.9
 Proposed,419,Carpentry,accepted,57,1,4.06
 Proposed,420,Painting,accepted,184,2,2.47
-Proposed,421,Carpentry,accepted,26,1,3.48
+Proposed,421,Carpentry,accepted,148,1,0.9
 Proposed,422,Carpentry,accepted,171,1,3.72
-Proposed,423,AC Repair,accepted,14,2,0.94
-Proposed,424,Plumbing,accepted,128,3,3.38
-Proposed,425,Electrical,accepted,165,1,3.74
-Proposed,426,Electrical,accepted,6,2,3.05
-Proposed,427,Plumbing,accepted,12,1,2.7
+Proposed,423,AC Repair,accepted,14,1,0.94
+Proposed,424,Plumbing,accepted,29,1,4.79
+Proposed,425,Electrical,accepted,6,1,3.55
+Proposed,426,Electrical,accepted,6,1,3.05
+Proposed,427,Plumbing,accepted,192,1,2.95
 Proposed,428,Pest Control,accepted,177,1,2.2
 Proposed,429,Carpentry,accepted,5,1,4.57
 Proposed,430,Pest Control,accepted,177,1,2.5
 Proposed,431,Pest Control,accepted,52,1,2.18
-Proposed,432,Plumbing,accepted,146,1,3.21
-Proposed,433,Carpentry,accepted,57,4,94.92
+Proposed,432,Plumbing,accepted,130,1,0.19
+Proposed,433,Carpentry,accepted,43,5,21.51
 Proposed,434,AC Repair,accepted,111,1,6.97
-Proposed,435,Plumbing,accepted,146,3,201.95
+Proposed,435,Plumbing,unmatched,,2,
 Proposed,436,Pest Control,accepted,88,1,0.51
 Proposed,437,Painting,accepted,47,1,0.97
 Proposed,438,Appliance Repair,accepted,154,1,3.32
-Proposed,439,Pest Control,accepted,107,1,1.67
-Proposed,440,AC Repair,accepted,111,1,3.48
-Proposed,441,Pest Control,accepted,28,4,4.7
+Proposed,439,Pest Control,accepted,69,1,0.76
+Proposed,440,AC Repair,accepted,42,1,1.78
+Proposed,441,Pest Control,accepted,28,5,4.7
 Proposed,442,Appliance Repair,accepted,61,1,2.91
 Proposed,443,AC Repair,accepted,105,1,2.05
 Proposed,444,Plumbing,accepted,136,1,5.98
 Proposed,445,Cleaning,accepted,19,1,5.35
-Proposed,446,AC Repair,accepted,154,2,1.3
-Proposed,447,Painting,accepted,47,1,2.31
+Proposed,446,AC Repair,accepted,116,2,21.36
+Proposed,447,Painting,accepted,47,2,2.31
 Proposed,448,AC Repair,accepted,25,3,22.14
 Proposed,449,AC Repair,accepted,111,1,1.72
-Proposed,450,Carpentry,accepted,165,6,22.73
+Proposed,450,Carpentry,accepted,165,4,22.73
 Proposed,451,Cleaning,accepted,81,1,5.46
-Proposed,452,Cleaning,accepted,70,3,36.47
+Proposed,452,Cleaning,accepted,165,4,21.1
 Proposed,453,Electrical,accepted,54,1,6.56
 Proposed,454,Plumbing,accepted,199,2,1.23
 Proposed,455,AC Repair,accepted,97,1,3.31
-Proposed,456,Painting,accepted,95,3,3.43
+Proposed,456,Painting,accepted,114,3,2.48
 Proposed,457,Pest Control,accepted,177,1,6.08
 Proposed,458,Carpentry,accepted,80,1,2.36
-Proposed,459,Pest Control,accepted,127,1,4.2
-Proposed,460,Carpentry,accepted,26,2,81.24
-Proposed,461,Gardening,accepted,62,1,3.69
-Proposed,462,Cleaning,accepted,157,1,2.57
+Proposed,459,Pest Control,accepted,179,1,2.1
+Proposed,460,Carpentry,unmatched,,2,
+Proposed,461,Gardening,accepted,73,1,5.53
+Proposed,462,Cleaning,accepted,140,1,2.86
 Proposed,463,Painting,accepted,174,1,1.09
 Proposed,464,Gardening,accepted,161,1,2.82
 Proposed,465,Appliance Repair,accepted,61,1,2.47
 Proposed,466,AC Repair,accepted,17,1,4.43
-Proposed,467,Carpentry,accepted,117,2,5.81
-Proposed,468,Painting,accepted,47,1,3.26
+Proposed,467,Carpentry,accepted,170,2,4.17
+Proposed,468,Painting,accepted,9,1,2.14
 Proposed,469,Cleaning,accepted,81,1,3.41
-Proposed,470,Gardening,accepted,161,1,6.27
-Proposed,471,Pest Control,accepted,127,1,3.5
-Proposed,472,Painting,accepted,47,1,3.55
+Proposed,470,Gardening,accepted,6,1,0.47
+Proposed,471,Pest Control,accepted,14,1,0.77
+Proposed,472,Painting,accepted,89,1,4.53
 Proposed,473,Appliance Repair,accepted,23,1,3.25
-Proposed,474,Painting,accepted,58,1,2.37
+Proposed,474,Painting,accepted,58,2,2.37
 Proposed,475,AC Repair,accepted,190,2,4.36
-Proposed,476,Painting,accepted,140,1,3.01
+Proposed,476,Painting,accepted,140,2,3.01
 Proposed,477,Cleaning,accepted,157,2,5.77
 Proposed,478,Carpentry,accepted,26,1,2.3
 Proposed,479,Gardening,accepted,180,1,3.87
-Proposed,480,Painting,accepted,62,4,1.55
+Proposed,480,Painting,accepted,62,2,1.55
 Proposed,481,Carpentry,accepted,117,2,3.5
-Proposed,482,Appliance Repair,accepted,23,1,4.07
-Proposed,483,AC Repair,accepted,14,2,0.6
-Proposed,484,Appliance Repair,accepted,159,2,3.43
+Proposed,482,Appliance Repair,accepted,23,2,4.07
+Proposed,483,AC Repair,accepted,87,1,1.73
+Proposed,484,Appliance Repair,accepted,159,1,3.43
 Proposed,485,AC Repair,accepted,104,2,1.52
-Proposed,486,Carpentry,accepted,26,1,3.66
+Proposed,486,Carpentry,accepted,142,1,3.73
 Proposed,487,Cleaning,accepted,81,1,4.52
-Proposed,488,Electrical,accepted,167,1,4.56
-Proposed,489,Electrical,accepted,165,1,7.34
-Proposed,490,Appliance Repair,accepted,31,1,2.51
-Proposed,491,Painting,accepted,89,1,4.79
+Proposed,488,Electrical,accepted,159,1,2.16
+Proposed,489,Electrical,accepted,165,2,7.34
+Proposed,490,Appliance Repair,accepted,38,1,4.62
+Proposed,491,Painting,accepted,89,2,4.79
 Proposed,492,Appliance Repair,accepted,61,1,3.92
 Proposed,493,Gardening,accepted,180,1,4.42
 Proposed,494,Plumbing,accepted,24,2,5.12
-Proposed,495,AC Repair,accepted,111,1,5.99
-Proposed,496,Painting,accepted,174,1,4.16
-Proposed,497,Pest Control,accepted,164,1,0.4
-Proposed,498,Appliance Repair,accepted,165,2,3.48
-Proposed,499,AC Repair,accepted,97,1,0.06
-Proposed,500,Gardening,accepted,62,1,4.34
+Proposed,495,AC Repair,accepted,42,1,1.68
+Proposed,496,Painting,accepted,31,1,3.6
+Proposed,497,Pest Control,accepted,107,1,4.67
+Proposed,498,Appliance Repair,accepted,24,2,1.33
+Proposed,499,AC Repair,accepted,105,1,3.06
+Proposed,500,Gardening,accepted,73,1,2.6
 Proposed,501,Painting,accepted,140,1,1.04
 Proposed,502,Carpentry,accepted,171,1,3.21
 Proposed,503,Gardening,accepted,161,3,23.92
@@ -507,108 +507,108 @@ Proposed,505,AC Repair,accepted,105,1,3.75
 Proposed,506,Appliance Repair,accepted,165,2,3.87
 Proposed,507,Appliance Repair,accepted,154,1,6.42
 Proposed,508,Cleaning,accepted,19,1,4.68
-Proposed,509,Painting,accepted,89,2,5.29
+Proposed,509,Painting,accepted,29,1,5.6
 Proposed,510,Painting,accepted,184,2,2.58
 Proposed,511,Carpentry,accepted,57,1,1.18
 Proposed,512,Gardening,accepted,167,2,7.21
-Proposed,513,AC Repair,accepted,25,1,2.55
-Proposed,514,Plumbing,accepted,199,1,3.42
+Proposed,513,AC Repair,accepted,25,3,2.55
+Proposed,514,Plumbing,accepted,192,1,1.57
 Proposed,515,Carpentry,accepted,43,1,2.48
 Proposed,516,Carpentry,accepted,57,1,4.77
-Proposed,517,Painting,accepted,21,3,3.01
+Proposed,517,Painting,accepted,21,1,3.01
 Proposed,518,Plumbing,accepted,136,1,6.85
 Proposed,519,Carpentry,accepted,80,1,0.46
-Proposed,520,Pest Control,accepted,127,1,4.07
-Proposed,521,Painting,accepted,31,4,5.09
+Proposed,520,Pest Control,accepted,87,1,2.46
+Proposed,521,Painting,accepted,31,2,5.09
 Proposed,522,Cleaning,accepted,19,1,3.22
 Proposed,523,Plumbing,accepted,136,1,5.1
 Proposed,524,Pest Control,accepted,24,1,2.62
 Proposed,525,Painting,accepted,6,1,2.84
 Proposed,526,Pest Control,accepted,52,1,1.71
-Proposed,527,Painting,accepted,89,1,0.88
+Proposed,527,Painting,accepted,47,1,2.74
 Proposed,528,Cleaning,accepted,81,1,6.91
 Proposed,529,Plumbing,accepted,12,1,3.06
 Proposed,530,Appliance Repair,accepted,154,1,1.45
 Proposed,531,Gardening,accepted,161,1,1.58
-Proposed,532,Cleaning,accepted,164,1,2.98
-Proposed,533,AC Repair,accepted,180,2,19.13
-Proposed,534,Pest Control,accepted,14,2,1.46
-Proposed,535,Pest Control,accepted,87,2,1.02
+Proposed,532,Cleaning,accepted,95,1,3.26
+Proposed,533,AC Repair,accepted,116,2,18.6
+Proposed,534,Pest Control,accepted,87,2,3.74
+Proposed,535,Pest Control,accepted,87,1,1.02
 Proposed,536,Cleaning,accepted,157,1,0.7
 Proposed,537,Carpentry,accepted,171,1,3.89
-Proposed,538,Gardening,accepted,180,1,4.94
-Proposed,539,Cleaning,accepted,164,1,2.42
+Proposed,538,Gardening,accepted,167,1,3.16
+Proposed,539,Cleaning,accepted,95,1,2.23
 Proposed,540,Gardening,accepted,101,1,3.18
-Proposed,541,Pest Control,accepted,22,1,6.71
+Proposed,541,Pest Control,accepted,52,1,6.66
 Proposed,542,Painting,accepted,163,1,1.81
-Proposed,543,Pest Control,accepted,52,2,4.14
+Proposed,543,Pest Control,accepted,52,1,4.14
 Proposed,544,AC Repair,accepted,19,1,2.19
-Proposed,545,Pest Control,accepted,164,1,2.62
-Proposed,546,Pest Control,accepted,127,2,125.13
+Proposed,545,Pest Control,accepted,164,3,2.62
+Proposed,546,Pest Control,unmatched,,1,
 Proposed,547,AC Repair,accepted,154,2,2.87
-Proposed,548,Plumbing,accepted,12,1,4.78
-Proposed,549,Electrical,accepted,165,1,7.64
-Proposed,550,Appliance Repair,accepted,31,1,4.34
+Proposed,548,Plumbing,accepted,192,1,1.88
+Proposed,549,Electrical,accepted,6,1,7.18
+Proposed,550,Appliance Repair,accepted,38,1,6.65
 Proposed,551,Painting,accepted,174,1,3.08
-Proposed,552,Electrical,accepted,88,1,4.69
+Proposed,552,Electrical,accepted,166,1,0.89
 Proposed,553,Gardening,accepted,78,1,2.86
 Proposed,554,AC Repair,accepted,111,1,4.14
-Proposed,555,AC Repair,accepted,97,1,2.56
-Proposed,556,Plumbing,accepted,12,1,1.85
+Proposed,555,AC Repair,accepted,97,2,2.56
+Proposed,556,Plumbing,accepted,175,1,1.54
 Proposed,557,Cleaning,accepted,70,1,4.66
-Proposed,558,Pest Control,accepted,97,4,4.37
-Proposed,559,Cleaning,accepted,70,3,122.85
-Proposed,560,Pest Control,accepted,69,4,4.65
+Proposed,558,Pest Control,accepted,26,3,5.25
+Proposed,559,Cleaning,unmatched,,2,
+Proposed,560,Pest Control,accepted,69,2,4.65
 Proposed,561,AC Repair,accepted,19,1,1.5
 Proposed,562,Electrical,accepted,174,2,2.25
 Proposed,563,Pest Control,accepted,154,2,1.37
-Proposed,564,Gardening,accepted,167,2,4.16
-Proposed,565,AC Repair,accepted,180,3,5.21
-Proposed,566,AC Repair,accepted,180,2,3.63
+Proposed,564,Gardening,accepted,167,1,4.16
+Proposed,565,AC Repair,accepted,116,3,1.63
+Proposed,566,AC Repair,accepted,104,1,2.43
 Proposed,567,Appliance Repair,accepted,61,1,3.46
 Proposed,568,Gardening,accepted,101,1,2.73
 Proposed,569,Plumbing,accepted,190,2,5.49
 Proposed,570,Painting,accepted,140,1,3.41
 Proposed,571,AC Repair,accepted,14,3,2.11
-Proposed,572,Painting,accepted,199,1,1.88
-Proposed,573,Carpentry,accepted,114,2,0.45
+Proposed,572,Painting,accepted,21,1,3.92
+Proposed,573,Carpentry,accepted,44,1,1.41
 Proposed,574,Carpentry,accepted,1,2,0.55
-Proposed,575,Cleaning,accepted,140,2,3.16
+Proposed,575,Cleaning,accepted,140,1,3.16
 Proposed,576,Appliance Repair,accepted,159,1,2.4
-Proposed,577,AC Repair,accepted,97,1,2.6
+Proposed,577,AC Repair,accepted,105,1,4.66
 Proposed,578,Electrical,accepted,45,1,7.29
 Proposed,579,Appliance Repair,accepted,61,1,4.73
-Proposed,580,AC Repair,accepted,42,2,2.67
-Proposed,581,Electrical,accepted,159,2,0.95
-Proposed,582,Plumbing,accepted,24,1,1.98
+Proposed,580,AC Repair,accepted,42,3,2.67
+Proposed,581,Electrical,accepted,189,1,0.67
+Proposed,582,Plumbing,accepted,24,2,1.98
 Proposed,583,AC Repair,accepted,19,1,4.7
-Proposed,584,Cleaning,accepted,146,1,1.63
+Proposed,584,Cleaning,accepted,95,1,1.18
 Proposed,585,Appliance Repair,accepted,154,1,7.26
 Proposed,586,Electrical,accepted,45,1,2.9
-Proposed,587,Carpentry,accepted,43,2,3.35
+Proposed,587,Carpentry,accepted,43,1,3.35
 Proposed,588,Plumbing,accepted,138,1,1.09
 Proposed,589,Pest Control,accepted,107,1,2.86
 Proposed,590,Carpentry,accepted,117,2,2.81
 Proposed,591,Cleaning,accepted,19,1,0.92
-Proposed,592,Cleaning,accepted,164,1,1.85
-Proposed,593,AC Repair,accepted,180,1,16.64
+Proposed,592,Cleaning,accepted,95,1,2.66
+Proposed,593,AC Repair,accepted,180,4,16.64
 Proposed,594,Appliance Repair,accepted,61,1,3.94
-Proposed,595,Plumbing,accepted,140,1,1.41
+Proposed,595,Plumbing,accepted,52,1,2.96
 Proposed,596,Gardening,accepted,180,1,2.27
-Proposed,597,Cleaning,accepted,146,1,4.33
-Proposed,598,Electrical,accepted,6,2,4.44
-Proposed,599,Carpentry,accepted,26,2,83.28
+Proposed,597,Cleaning,accepted,10,2,1.4
+Proposed,598,Electrical,accepted,6,1,4.44
+Proposed,599,Carpentry,accepted,1,2,5.57
 Proposed,600,Electrical,accepted,90,1,1.17
 Proposed,601,Cleaning,accepted,140,1,1.09
 Proposed,602,Painting,accepted,47,1,2.1
-Proposed,603,Carpentry,accepted,26,1,2.46
+Proposed,603,Carpentry,accepted,142,1,2.61
 Proposed,604,Pest Control,accepted,127,1,0.82
 Proposed,605,Cleaning,accepted,127,2,6.29
-Proposed,606,Plumbing,accepted,146,1,3.97
+Proposed,606,Plumbing,accepted,130,1,3.62
 Proposed,607,AC Repair,accepted,111,1,1.63
-Proposed,608,Appliance Repair,accepted,127,1,2.43
-Proposed,609,Electrical,accepted,81,3,1.85
-Proposed,610,Electrical,accepted,90,1,4.14
+Proposed,608,Appliance Repair,accepted,34,1,6.8
+Proposed,609,Electrical,accepted,82,3,0.22
+Proposed,610,Electrical,accepted,176,1,4.48
 Proposed,611,Pest Control,accepted,24,1,5.04
 Proposed,612,Painting,accepted,58,2,5.31
 Proposed,613,Plumbing,accepted,80,4,3.07
@@ -616,224 +616,224 @@ Proposed,614,Painting,accepted,140,1,3.2
 Proposed,615,Painting,accepted,6,1,1.78
 Proposed,616,Plumbing,accepted,199,1,0.73
 Proposed,617,AC Repair,accepted,105,1,2.1
-Proposed,618,Appliance Repair,accepted,40,2,6.26
-Proposed,619,Cleaning,accepted,95,3,4.37
+Proposed,618,Appliance Repair,accepted,40,1,6.26
+Proposed,619,Cleaning,accepted,95,1,4.37
 Proposed,620,Painting,accepted,174,1,1.8
 Proposed,621,Cleaning,accepted,95,1,1.21
 Proposed,622,Cleaning,accepted,165,2,2.33
 Proposed,623,Pest Control,accepted,22,4,19.39
 Proposed,624,Carpentry,accepted,165,1,2.92
-Proposed,625,Pest Control,accepted,164,1,5.49
+Proposed,625,Pest Control,accepted,107,1,6.13
 Proposed,626,AC Repair,accepted,105,1,1.88
 Proposed,627,Appliance Repair,accepted,154,1,2.62
 Proposed,628,Painting,accepted,174,1,3.54
 Proposed,629,Carpentry,accepted,43,1,3.45
 Proposed,630,Painting,accepted,199,1,1.96
-Proposed,631,Cleaning,accepted,95,2,1.58
+Proposed,631,Cleaning,accepted,95,1,1.58
 Proposed,632,Gardening,accepted,109,3,1.72
-Proposed,633,AC Repair,accepted,180,2,19.55
+Proposed,633,AC Repair,accepted,104,2,21.15
 Proposed,634,Carpentry,accepted,165,2,2.84
 Proposed,635,Plumbing,accepted,138,1,3.17
-Proposed,636,Cleaning,accepted,140,2,4.88
+Proposed,636,Cleaning,accepted,81,2,18.78
 Proposed,637,Gardening,accepted,161,1,5.6
 Proposed,638,Gardening,accepted,164,2,4.35
 Proposed,639,Appliance Repair,accepted,154,1,4.58
 Proposed,640,Pest Control,accepted,52,1,4.0
-Proposed,641,Plumbing,accepted,146,1,3.83
-Proposed,642,Plumbing,accepted,146,1,5.05
+Proposed,641,Plumbing,accepted,29,1,4.77
+Proposed,642,Plumbing,accepted,130,1,4.86
 Proposed,643,Plumbing,accepted,138,2,2.6
-Proposed,644,Plumbing,accepted,146,1,4.85
+Proposed,644,Plumbing,accepted,130,1,2.81
 Proposed,645,Painting,accepted,140,3,19.91
-Proposed,646,Plumbing,accepted,52,2,3.56
+Proposed,646,Plumbing,accepted,52,1,3.56
 Proposed,647,Gardening,accepted,101,1,2.47
 Proposed,648,Pest Control,accepted,179,1,1.28
 Proposed,649,Plumbing,accepted,138,1,1.95
 Proposed,650,Cleaning,accepted,81,1,4.23
 Proposed,651,Carpentry,accepted,57,1,0.69
-Proposed,652,AC Repair,accepted,111,1,5.04
-Proposed,653,Pest Control,accepted,127,1,4.44
+Proposed,652,AC Repair,accepted,87,1,4.15
+Proposed,653,Pest Control,accepted,88,2,3.75
 Proposed,654,Appliance Repair,accepted,54,1,1.97
 Proposed,655,Carpentry,accepted,171,1,2.81
-Proposed,656,Plumbing,accepted,24,2,2.67
-Proposed,657,Gardening,accepted,62,1,4.96
+Proposed,656,Plumbing,accepted,24,1,2.67
+Proposed,657,Gardening,accepted,62,2,4.96
 Proposed,658,Carpentry,accepted,80,2,5.58
 Proposed,659,Plumbing,accepted,138,1,2.29
-Proposed,660,Plumbing,accepted,146,3,201.04
+Proposed,660,Plumbing,unmatched,,2,
 Proposed,661,Gardening,accepted,101,1,2.45
 Proposed,662,Plumbing,accepted,136,1,2.48
 Proposed,663,Pest Control,accepted,24,1,2.12
-Proposed,664,AC Repair,accepted,180,1,20.19
+Proposed,664,AC Repair,accepted,17,1,7.71
 Proposed,665,Painting,accepted,58,1,3.1
-Proposed,666,Appliance Repair,accepted,159,1,2.29
+Proposed,666,Appliance Repair,accepted,23,1,5.31
 Proposed,667,Pest Control,accepted,24,1,4.85
-Proposed,668,AC Repair,accepted,111,5,56.32
-Proposed,669,AC Repair,accepted,87,2,1.43
-Proposed,670,Pest Control,accepted,127,2,127.96
+Proposed,668,AC Repair,accepted,104,3,22.24
+Proposed,669,AC Repair,accepted,87,1,1.43
+Proposed,670,Pest Control,unmatched,,1,
 Proposed,671,Painting,accepted,58,1,1.78
 Proposed,672,Cleaning,accepted,157,1,1.75
 Proposed,673,Pest Control,accepted,107,1,1.43
 Proposed,674,Painting,accepted,199,1,0.96
 Proposed,675,Pest Control,accepted,177,1,1.64
-Proposed,676,Carpentry,accepted,26,1,4.29
-Proposed,677,Gardening,accepted,180,3,114.76
+Proposed,676,Carpentry,accepted,114,2,4.03
+Proposed,677,Gardening,unmatched,,2,
 Proposed,678,Cleaning,accepted,72,2,2.97
-Proposed,679,Plumbing,accepted,91,2,5.53
+Proposed,679,Plumbing,accepted,91,1,5.53
 Proposed,680,Cleaning,accepted,19,1,2.97
 Proposed,681,AC Repair,accepted,105,1,3.16
-Proposed,682,Plumbing,accepted,140,2,3.94
-Proposed,683,Electrical,accepted,6,2,3.8
+Proposed,682,Plumbing,accepted,140,3,3.94
+Proposed,683,Electrical,accepted,6,1,3.8
 Proposed,684,Plumbing,accepted,52,1,2.23
-Proposed,685,Plumbing,accepted,199,2,3.18
+Proposed,685,Plumbing,accepted,199,3,3.18
 Proposed,686,Gardening,accepted,6,2,4.89
-Proposed,687,Gardening,accepted,62,1,2.94
+Proposed,687,Gardening,accepted,73,1,4.1
 Proposed,688,Pest Control,accepted,154,2,3.76
 Proposed,689,Plumbing,accepted,52,2,3.96
-Proposed,690,AC Repair,accepted,61,4,4.74
+Proposed,690,AC Repair,accepted,61,3,4.74
 Proposed,691,AC Repair,accepted,105,1,1.58
-Proposed,692,Plumbing,accepted,140,1,2.08
+Proposed,692,Plumbing,accepted,140,2,2.08
 Proposed,693,Carpentry,accepted,5,1,6.64
 Proposed,694,Electrical,accepted,55,2,3.09
-Proposed,695,Plumbing,accepted,140,1,3.21
-Proposed,696,Cleaning,accepted,157,1,2.5
+Proposed,695,Plumbing,accepted,91,1,3.08
+Proposed,696,Cleaning,accepted,140,1,2.66
 Proposed,697,Cleaning,accepted,157,1,4.25
-Proposed,698,Plumbing,accepted,146,1,3.07
+Proposed,698,Plumbing,accepted,29,1,5.31
 Proposed,699,Plumbing,accepted,82,1,0.86
 Proposed,700,AC Repair,accepted,19,1,3.34
 Proposed,701,AC Repair,accepted,19,1,0.65
 Proposed,702,Pest Control,accepted,24,1,3.02
 Proposed,703,Appliance Repair,accepted,154,1,6.55
-Proposed,704,Plumbing,accepted,146,1,4.67
-Proposed,705,Plumbing,accepted,128,2,2.07
+Proposed,704,Plumbing,accepted,130,1,5.11
+Proposed,705,Plumbing,accepted,130,1,2.17
 Proposed,706,Painting,accepted,58,2,2.4
-Proposed,707,Cleaning,accepted,88,3,3.6
+Proposed,707,Cleaning,accepted,58,3,0.85
 Proposed,708,Pest Control,accepted,22,1,1.37
 Proposed,709,Painting,accepted,22,4,6.35
 Proposed,710,Pest Control,accepted,154,2,6.68
 Proposed,711,Pest Control,accepted,107,1,1.14
-Proposed,712,Painting,accepted,140,1,5.57
+Proposed,712,Painting,accepted,52,2,3.38
 Proposed,713,AC Repair,accepted,105,1,3.61
-Proposed,714,Gardening,accepted,180,3,114.17
-Proposed,715,Appliance Repair,accepted,127,1,6.51
-Proposed,716,Gardening,accepted,62,1,5.22
+Proposed,714,Gardening,unmatched,,2,
+Proposed,715,Appliance Repair,accepted,87,2,0.24
+Proposed,716,Gardening,accepted,73,1,0.77
 Proposed,717,Cleaning,accepted,69,5,3.06
 Proposed,718,Gardening,accepted,164,1,3.26
 Proposed,719,Gardening,accepted,164,1,3.03
-Proposed,720,Gardening,accepted,78,1,2.03
+Proposed,720,Gardening,accepted,33,1,3.76
 Proposed,721,Painting,accepted,174,1,1.77
-Proposed,722,AC Repair,accepted,25,1,4.0
-Proposed,723,Gardening,accepted,161,3,20.34
+Proposed,722,AC Repair,accepted,25,2,4.0
+Proposed,723,Gardening,accepted,161,4,20.34
 Proposed,724,Carpentry,accepted,171,1,2.59
 Proposed,725,Carpentry,accepted,5,1,4.99
-Proposed,726,Electrical,accepted,61,1,4.93
+Proposed,726,Electrical,accepted,61,2,4.93
 Proposed,727,Painting,accepted,140,1,1.77
-Proposed,728,Cleaning,accepted,146,2,3.55
+Proposed,728,Cleaning,accepted,164,2,2.58
 Proposed,729,Gardening,accepted,101,1,3.12
-Proposed,730,Appliance Repair,accepted,31,1,4.8
+Proposed,730,Appliance Repair,accepted,40,2,8.39
 Proposed,731,Cleaning,accepted,19,1,1.64
 Proposed,732,Gardening,accepted,109,2,1.15
-Proposed,733,Pest Control,accepted,127,1,4.21
-Proposed,734,Appliance Repair,accepted,28,1,1.32
-Proposed,735,Appliance Repair,accepted,127,1,3.08
+Proposed,733,Pest Control,accepted,179,1,1.79
+Proposed,734,Appliance Repair,accepted,34,2,4.6
+Proposed,735,Appliance Repair,accepted,115,1,2.25
 Proposed,736,Electrical,accepted,90,1,4.05
 Proposed,737,Plumbing,accepted,82,2,2.66
 Proposed,738,Painting,accepted,6,1,2.65
 Proposed,739,Cleaning,accepted,19,1,0.85
-Proposed,740,Painting,accepted,140,1,4.56
+Proposed,740,Painting,accepted,184,1,1.04
 Proposed,741,Electrical,accepted,45,1,5.06
 Proposed,742,Appliance Repair,accepted,61,1,6.04
 Proposed,743,Pest Control,accepted,24,1,3.37
-Proposed,744,AC Repair,accepted,111,1,4.59
+Proposed,744,AC Repair,accepted,87,1,3.25
 Proposed,745,Cleaning,accepted,70,1,5.5
 Proposed,746,AC Repair,accepted,19,1,1.19
 Proposed,747,Cleaning,accepted,72,2,2.22
-Proposed,748,Appliance Repair,accepted,165,2,5.47
+Proposed,748,Appliance Repair,accepted,109,2,2.56
 Proposed,749,Carpentry,accepted,5,1,5.44
-Proposed,750,Carpentry,accepted,165,1,6.43
+Proposed,750,Carpentry,accepted,165,2,6.43
 Proposed,751,Carpentry,accepted,57,1,6.53
-Proposed,752,Gardening,accepted,78,2,4.5
+Proposed,752,Gardening,accepted,78,3,4.5
 Proposed,753,Gardening,accepted,101,1,3.07
-Proposed,754,Appliance Repair,accepted,128,2,4.6
-Proposed,755,Plumbing,accepted,52,2,1.8
+Proposed,754,Appliance Repair,accepted,54,2,6.41
+Proposed,755,Plumbing,accepted,52,1,1.8
 Proposed,756,Pest Control,accepted,105,6,4.64
-Proposed,757,AC Repair,accepted,25,1,4.15
+Proposed,757,AC Repair,accepted,104,1,2.54
 Proposed,758,AC Repair,accepted,111,1,5.92
-Proposed,759,Electrical,accepted,88,1,3.87
+Proposed,759,Electrical,accepted,20,2,4.99
 Proposed,760,Painting,accepted,6,1,1.98
 Proposed,761,Electrical,accepted,117,3,3.62
-Proposed,762,Electrical,accepted,165,1,2.84
-Proposed,763,Plumbing,accepted,130,3,2.06
-Proposed,764,Gardening,accepted,167,2,3.28
-Proposed,765,AC Repair,accepted,105,2,3.63
+Proposed,762,Electrical,accepted,6,1,2.75
+Proposed,763,Plumbing,accepted,130,1,2.06
+Proposed,764,Gardening,accepted,167,1,3.28
+Proposed,765,AC Repair,accepted,105,1,3.63
 Proposed,766,Painting,accepted,174,1,4.94
-Proposed,767,Painting,accepted,140,1,4.1
-Proposed,768,Carpentry,accepted,114,3,2.15
-Proposed,769,Plumbing,accepted,146,1,7.62
-Proposed,770,Electrical,accepted,167,1,3.75
+Proposed,767,Painting,accepted,52,1,1.6
+Proposed,768,Carpentry,accepted,44,2,2.81
+Proposed,769,Plumbing,accepted,130,1,5.82
+Proposed,770,Electrical,accepted,176,2,3.69
 Proposed,771,Painting,accepted,184,3,1.96
 Proposed,772,Carpentry,accepted,5,1,1.99
-Proposed,773,AC Repair,accepted,97,1,1.19
+Proposed,773,AC Repair,accepted,105,1,3.87
 Proposed,774,Gardening,accepted,161,1,4.01
-Proposed,775,AC Repair,accepted,25,3,20.92
+Proposed,775,AC Repair,accepted,104,3,20.87
 Proposed,776,Carpentry,accepted,171,1,4.62
-Proposed,777,Appliance Repair,accepted,40,1,3.98
-Proposed,778,Carpentry,accepted,43,2,1.55
+Proposed,777,Appliance Repair,accepted,38,1,1.64
+Proposed,778,Carpentry,accepted,43,1,1.55
 Proposed,779,Plumbing,accepted,138,2,3.69
 Proposed,780,Carpentry,accepted,5,1,4.88
-Proposed,781,Pest Control,accepted,127,2,128.12
-Proposed,782,Gardening,accepted,180,5,18.43
-Proposed,783,Plumbing,accepted,140,2,5.27
-Proposed,784,AC Repair,accepted,25,1,2.32
-Proposed,785,Pest Control,accepted,164,1,6.42
+Proposed,781,Pest Control,unmatched,,1,
+Proposed,782,Gardening,accepted,167,5,15.5
+Proposed,783,Plumbing,accepted,140,3,5.27
+Proposed,784,AC Repair,accepted,104,1,2.1
+Proposed,785,Pest Control,accepted,164,2,6.42
 Proposed,786,Painting,accepted,184,2,4.85
-Proposed,787,Painting,accepted,184,2,1.26
-Proposed,788,Cleaning,accepted,164,1,1.57
-Proposed,789,Carpentry,accepted,26,1,2.73
+Proposed,787,Painting,accepted,52,1,2.68
+Proposed,788,Cleaning,accepted,95,1,2.49
+Proposed,789,Carpentry,accepted,148,1,4.44
 Proposed,790,Electrical,accepted,90,1,4.41
 Proposed,791,Gardening,accepted,78,1,1.79
 Proposed,792,Cleaning,accepted,140,1,1.45
 Proposed,793,Cleaning,accepted,70,1,2.82
-Proposed,794,Electrical,accepted,55,2,3.85
+Proposed,794,Electrical,accepted,61,2,6.27
 Proposed,795,Carpentry,accepted,171,1,5.88
-Proposed,796,Gardening,accepted,14,3,4.81
+Proposed,796,Gardening,accepted,14,5,4.81
 Proposed,797,Painting,accepted,199,1,1.02
 Proposed,798,AC Repair,accepted,19,1,0.73
-Proposed,799,Plumbing,accepted,140,1,1.34
+Proposed,799,Plumbing,accepted,52,1,3.27
 Proposed,800,Painting,accepted,174,1,5.02
 Proposed,801,Cleaning,accepted,140,1,1.22
 Proposed,802,Electrical,accepted,95,4,1.64
-Proposed,803,Electrical,accepted,6,2,3.31
+Proposed,803,Electrical,accepted,6,1,3.31
 Proposed,804,Electrical,accepted,45,1,1.87
 Proposed,805,Gardening,accepted,78,1,1.51
-Proposed,806,Plumbing,accepted,199,3,5.03
+Proposed,806,Plumbing,accepted,175,2,1.57
 Proposed,807,AC Repair,accepted,111,1,2.76
 Proposed,808,Gardening,accepted,73,2,2.36
 Proposed,809,Electrical,accepted,174,2,3.99
 Proposed,810,Gardening,accepted,101,1,2.87
 Proposed,811,AC Repair,accepted,111,1,6.24
 Proposed,812,Electrical,accepted,167,1,3.34
-Proposed,813,Electrical,accepted,167,3,7.1
+Proposed,813,Electrical,accepted,176,3,6.44
 Proposed,814,Cleaning,accepted,19,1,1.99
 Proposed,815,Cleaning,accepted,81,1,3.59
-Proposed,816,AC Repair,accepted,25,1,1.72
+Proposed,816,AC Repair,accepted,104,1,1.61
 Proposed,817,Cleaning,accepted,19,1,4.48
 Proposed,818,Cleaning,accepted,81,1,8.98
-Proposed,819,Painting,accepted,57,2,4.33
-Proposed,820,Gardening,accepted,72,3,2.78
+Proposed,819,Painting,accepted,19,2,2.58
+Proposed,820,Gardening,accepted,72,4,2.78
 Proposed,821,Plumbing,accepted,12,1,4.45
-Proposed,822,Pest Control,accepted,127,2,124.15
+Proposed,822,Pest Control,unmatched,,1,
 Proposed,823,Pest Control,accepted,177,1,5.05
-Proposed,824,Electrical,accepted,6,2,3.85
-Proposed,825,Plumbing,accepted,12,1,2.07
+Proposed,824,Electrical,accepted,6,1,3.85
+Proposed,825,Plumbing,accepted,199,1,2.44
 Proposed,826,Cleaning,accepted,72,2,2.0
 Proposed,827,Painting,accepted,6,2,6.39
-Proposed,828,Electrical,accepted,88,1,4.91
+Proposed,828,Electrical,accepted,194,2,1.95
 Proposed,829,Cleaning,accepted,70,1,2.03
-Proposed,830,Appliance Repair,accepted,127,1,5.43
+Proposed,830,Appliance Repair,accepted,115,2,2.23
 Proposed,831,Pest Control,accepted,52,1,1.3
 Proposed,832,Cleaning,accepted,81,1,5.33
-Proposed,833,Electrical,accepted,171,2,3.67
-Proposed,834,AC Repair,accepted,180,1,2.75
-Proposed,835,Plumbing,accepted,146,1,4.2
+Proposed,833,Electrical,accepted,166,1,3.39
+Proposed,834,AC Repair,accepted,180,3,2.75
+Proposed,835,Plumbing,accepted,130,1,4.96
 Proposed,836,Appliance Repair,accepted,24,3,5.36
 Proposed,837,Plumbing,accepted,138,1,1.44
 Proposed,838,Painting,accepted,58,1,2.67
@@ -842,21 +842,21 @@ Proposed,840,Pest Control,accepted,24,1,4.21
 Proposed,841,Plumbing,accepted,136,1,4.96
 Proposed,842,Electrical,accepted,61,1,2.98
 Proposed,843,Cleaning,accepted,140,1,0.71
-Proposed,844,Electrical,accepted,165,1,5.94
-Proposed,845,Pest Control,accepted,164,1,1.76
-Proposed,846,Cleaning,accepted,164,1,2.54
+Proposed,844,Electrical,accepted,6,1,5.78
+Proposed,845,Pest Control,accepted,107,1,3.15
+Proposed,846,Cleaning,accepted,95,1,2.95
 Proposed,847,Carpentry,accepted,5,1,1.83
 Proposed,848,Plumbing,accepted,136,1,2.91
-Proposed,849,Appliance Repair,accepted,127,1,5.44
+Proposed,849,Appliance Repair,accepted,147,1,1.03
 Proposed,850,Gardening,accepted,180,1,4.76
 Proposed,851,Pest Control,accepted,87,1,0.24
 Proposed,852,Pest Control,accepted,24,1,5.72
-Proposed,853,Gardening,accepted,78,1,4.65
+Proposed,853,Gardening,accepted,78,2,4.65
 Proposed,854,AC Repair,accepted,164,3,3.77
-Proposed,855,Electrical,accepted,165,1,3.92
-Proposed,856,Appliance Repair,accepted,165,1,0.61
-Proposed,857,Plumbing,accepted,12,7,49.66
-Proposed,858,Gardening,accepted,62,1,6.78
+Proposed,855,Electrical,accepted,165,2,3.92
+Proposed,856,Appliance Repair,accepted,154,1,3.11
+Proposed,857,Plumbing,accepted,52,5,21.66
+Proposed,858,Gardening,accepted,170,1,0.9
 Proposed,859,Cleaning,accepted,165,2,6.11
 Proposed,860,Carpentry,accepted,80,2,7.54
 Proposed,861,Carpentry,accepted,171,1,5.66
@@ -866,54 +866,54 @@ Proposed,864,Pest Control,accepted,107,2,6.18
 Proposed,865,Gardening,accepted,161,1,5.11
 Proposed,866,Painting,accepted,6,1,1.8
 Proposed,867,Cleaning,accepted,127,2,3.72
-Proposed,868,Carpentry,accepted,165,1,4.34
-Proposed,869,Plumbing,accepted,146,1,2.45
-Proposed,870,Pest Control,accepted,88,1,0.91
-Proposed,871,Electrical,accepted,88,1,4.44
-Proposed,872,Plumbing,accepted,146,3,203.0
+Proposed,868,Carpentry,accepted,43,1,3.99
+Proposed,869,Plumbing,accepted,130,1,1.87
+Proposed,870,Pest Control,accepted,179,1,3.39
+Proposed,871,Electrical,accepted,166,1,2.23
+Proposed,872,Plumbing,unmatched,,2,
 Proposed,873,Painting,accepted,174,1,3.89
 Proposed,874,Gardening,accepted,161,1,3.44
 Proposed,875,Plumbing,accepted,52,1,1.25
-Proposed,876,Appliance Repair,accepted,40,2,6.61
-Proposed,877,Gardening,accepted,161,1,4.88
+Proposed,876,Appliance Repair,accepted,72,3,2.75
+Proposed,877,Gardening,accepted,6,1,2.9
 Proposed,878,AC Repair,accepted,111,1,3.79
-Proposed,879,Painting,accepted,89,1,1.51
+Proposed,879,Painting,accepted,89,2,1.51
 Proposed,880,Electrical,accepted,54,1,5.72
-Proposed,881,Plumbing,accepted,146,1,4.27
-Proposed,882,Plumbing,accepted,146,1,4.1
-Proposed,883,Plumbing,accepted,12,1,2.24
+Proposed,881,Plumbing,accepted,128,2,4.17
+Proposed,882,Plumbing,accepted,29,2,3.77
+Proposed,883,Plumbing,accepted,12,2,2.24
 Proposed,884,Electrical,accepted,90,1,3.17
-Proposed,885,AC Repair,accepted,164,3,5.42
+Proposed,885,AC Repair,accepted,61,3,5.29
 Proposed,886,Cleaning,accepted,81,1,3.61
 Proposed,887,Pest Control,accepted,24,1,4.0
 Proposed,888,AC Repair,accepted,19,1,4.45
 Proposed,889,Electrical,accepted,45,1,4.16
 Proposed,890,Pest Control,accepted,177,1,3.58
 Proposed,891,Electrical,accepted,90,1,4.82
-Proposed,892,Electrical,accepted,6,2,2.37
+Proposed,892,Electrical,accepted,6,1,2.37
 Proposed,893,Electrical,accepted,45,1,0.69
 Proposed,894,Carpentry,accepted,171,1,5.25
 Proposed,895,Plumbing,accepted,190,2,2.44
 Proposed,896,Carpentry,accepted,80,1,2.47
 Proposed,897,Plumbing,accepted,136,1,2.04
 Proposed,898,Cleaning,accepted,140,1,1.25
-Proposed,899,AC Repair,accepted,97,1,0.8
-Proposed,900,Pest Control,accepted,22,1,4.71
-Proposed,901,Carpentry,accepted,26,1,4.8
+Proposed,899,AC Repair,accepted,105,1,2.25
+Proposed,900,Pest Control,accepted,52,1,3.78
+Proposed,901,Carpentry,accepted,26,2,4.8
 Proposed,902,Gardening,accepted,180,1,1.85
 Proposed,903,Plumbing,accepted,91,1,1.94
-Proposed,904,Carpentry,accepted,165,1,4.66
-Proposed,905,Painting,accepted,47,1,5.19
-Proposed,906,Carpentry,accepted,165,1,1.4
-Proposed,907,AC Repair,accepted,25,4,24.32
-Proposed,908,Carpentry,accepted,26,1,6.59
+Proposed,904,Carpentry,accepted,165,2,4.66
+Proposed,905,Painting,accepted,9,1,1.86
+Proposed,906,Carpentry,accepted,165,2,1.4
+Proposed,907,AC Repair,accepted,104,2,23.82
+Proposed,908,Carpentry,accepted,142,2,6.72
 Proposed,909,AC Repair,accepted,17,1,4.81
 Proposed,910,Carpentry,accepted,90,3,3.02
 Proposed,911,Appliance Repair,accepted,61,1,5.96
-Proposed,912,AC Repair,accepted,25,3,95.29
+Proposed,912,AC Repair,accepted,136,3,6.7
 Proposed,913,Pest Control,accepted,6,3,6.38
 Proposed,914,Painting,accepted,140,1,2.75
-Proposed,915,Gardening,accepted,101,2,2.85
+Proposed,915,Gardening,accepted,101,1,2.85
 Proposed,916,Plumbing,accepted,91,1,0.39
 Proposed,917,Plumbing,accepted,24,1,2.93
 Proposed,918,AC Repair,accepted,190,2,2.49
@@ -921,15 +921,15 @@ Proposed,919,Cleaning,accepted,70,1,1.58
 Proposed,920,Painting,accepted,47,1,2.06
 Proposed,921,Gardening,accepted,6,2,6.47
 Proposed,922,Gardening,accepted,78,1,2.69
-Proposed,923,Plumbing,accepted,140,1,3.41
-Proposed,924,Appliance Repair,accepted,159,2,5.14
-Proposed,925,AC Repair,accepted,25,2,6.57
-Proposed,926,Pest Control,accepted,52,2,2.36
+Proposed,923,Plumbing,accepted,52,2,4.59
+Proposed,924,Appliance Repair,accepted,176,1,4.51
+Proposed,925,AC Repair,accepted,104,2,5.03
+Proposed,926,Pest Control,accepted,52,1,2.36
 Proposed,927,Appliance Repair,accepted,127,1,1.04
-Proposed,928,Appliance Repair,accepted,40,1,5.05
+Proposed,928,Appliance Repair,accepted,38,1,5.02
 Proposed,929,Electrical,accepted,45,1,6.75
 Proposed,930,Pest Control,accepted,24,1,4.18
-Proposed,931,Appliance Repair,accepted,23,1,6.58
+Proposed,931,Appliance Repair,accepted,23,3,6.58
 Proposed,932,Painting,accepted,199,1,4.47
 Proposed,933,Carpentry,accepted,57,1,1.64
 Proposed,934,Pest Control,accepted,154,2,6.04
@@ -938,18 +938,18 @@ Proposed,936,Plumbing,accepted,136,1,3.56
 Proposed,937,Gardening,accepted,78,1,3.9
 Proposed,938,Appliance Repair,accepted,127,1,2.78
 Proposed,939,Cleaning,accepted,81,1,3.92
-Proposed,940,Electrical,accepted,88,1,6.95
+Proposed,940,Electrical,accepted,20,1,2.45
 Proposed,941,Appliance Repair,accepted,61,1,6.44
-Proposed,942,Electrical,accepted,167,1,3.99
-Proposed,943,Painting,accepted,184,2,1.77
-Proposed,944,Gardening,accepted,109,2,1.71
+Proposed,942,Electrical,accepted,90,1,5.5
+Proposed,943,Painting,accepted,184,1,1.77
+Proposed,944,Gardening,accepted,6,2,4.76
 Proposed,945,AC Repair,accepted,154,2,5.46
 Proposed,946,Plumbing,accepted,190,2,3.85
 Proposed,947,Electrical,accepted,90,1,2.7
 Proposed,948,Electrical,accepted,54,1,6.92
-Proposed,949,AC Repair,accepted,97,1,0.93
-Proposed,950,AC Repair,accepted,180,2,4.1
-Proposed,951,Carpentry,accepted,26,2,81.61
+Proposed,949,AC Repair,accepted,97,2,0.93
+Proposed,950,AC Repair,accepted,104,1,3.53
+Proposed,951,Carpentry,accepted,1,2,4.0
 Proposed,952,Gardening,accepted,78,1,4.07
 Proposed,953,Electrical,accepted,45,1,6.65
 Proposed,954,Cleaning,accepted,81,1,7.5
@@ -964,16 +964,16 @@ Proposed,962,Electrical,accepted,176,1,1.0
 Proposed,963,Electrical,accepted,174,2,4.01
 Proposed,964,Plumbing,accepted,12,2,3.81
 Proposed,965,Pest Control,accepted,24,1,5.18
-Proposed,966,Painting,accepted,89,1,2.46
-Proposed,967,Electrical,accepted,171,1,2.94
+Proposed,966,Painting,accepted,47,1,5.19
+Proposed,967,Electrical,accepted,20,1,0.54
 Proposed,968,Cleaning,accepted,70,1,5.01
 Proposed,969,Carpentry,accepted,43,1,4.15
 Proposed,970,Carpentry,accepted,5,1,6.12
 Proposed,971,Pest Control,accepted,107,2,5.3
-Proposed,972,Plumbing,accepted,146,1,6.7
-Proposed,973,Painting,accepted,89,1,1.6
+Proposed,972,Plumbing,accepted,130,1,5.28
+Proposed,973,Painting,accepted,47,1,4.45
 Proposed,974,Electrical,accepted,81,3,1.79
-Proposed,975,Gardening,accepted,161,1,7.47
+Proposed,975,Gardening,accepted,6,1,0.83
 Proposed,976,Electrical,accepted,167,1,2.31
 Proposed,977,Appliance Repair,accepted,165,1,0.5
 Proposed,978,AC Repair,accepted,17,1,3.72
@@ -982,20 +982,20 @@ Proposed,980,Plumbing,accepted,91,1,1.47
 Proposed,981,Painting,accepted,21,3,4.61
 Proposed,982,Gardening,accepted,73,2,3.04
 Proposed,983,Appliance Repair,accepted,154,1,3.38
-Proposed,984,Gardening,accepted,161,1,7.32
+Proposed,984,Gardening,accepted,6,1,0.66
 Proposed,985,Gardening,accepted,180,1,6.2
-Proposed,986,Electrical,accepted,88,1,4.48
-Proposed,987,Electrical,accepted,88,1,6.56
-Proposed,988,AC Repair,accepted,180,1,15.52
-Proposed,989,Electrical,accepted,165,1,1.72
+Proposed,986,Electrical,accepted,175,2,3.78
+Proposed,987,Electrical,accepted,171,1,3.62
+Proposed,988,AC Repair,accepted,104,1,17.51
+Proposed,989,Electrical,accepted,165,2,1.72
 Proposed,990,Painting,accepted,163,2,5.69
 Proposed,991,Appliance Repair,accepted,61,1,6.24
-Proposed,992,Appliance Repair,accepted,23,1,3.71
+Proposed,992,Appliance Repair,accepted,23,2,3.71
 Proposed,993,Gardening,accepted,62,1,1.97
 Proposed,994,Cleaning,accepted,70,1,1.54
-Proposed,995,Electrical,accepted,165,1,6.15
+Proposed,995,Electrical,accepted,165,2,6.15
 Proposed,996,Appliance Repair,accepted,40,1,1.88
 Proposed,997,Electrical,accepted,54,1,2.15
-Proposed,998,Gardening,accepted,127,2,4.21
-Proposed,999,Gardening,accepted,62,1,5.3
+Proposed,998,Gardening,accepted,33,2,5.7
+Proposed,999,Gardening,accepted,73,1,0.85
 Proposed,1000,Pest Control,accepted,107,1,1.04
